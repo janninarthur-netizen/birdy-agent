@@ -19,6 +19,10 @@ export async function onRequestGet({ request, env }) {
   const force = new URL(request.url).searchParams.get("force") === "1" && (await autorise(request, env));
   const cleJour = "rappel:" + aujourdhui;
   if (!force && (await env.DEMANDES.get(cleJour))) return json(200, { ok: true, deja: true });
+  // GitHub retarde parfois ses tâches programmées de plusieurs heures : le rappel ne part
+  // qu'entre 7 h et 13 h (heure de Paris). Un appel en dehors de ce créneau ne fait rien.
+  const heure = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", hourCycle: "h23" }).formatToParts(new Date()).find((p) => p.type === "hour").value);
+  if (!force && (heure < 7 || heure >= 13)) return json(200, { ok: true, hors_creneau: true, heure });
 
   const toutes = await lister(env, 500);
   const ouvertes = toutes.filter((d) => OUVERTS.includes(d.statut));
