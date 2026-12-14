@@ -1,8 +1,9 @@
 // POST /api/acces : connexion au suivi sans le code (« code oublié »).
 //  { "action": "oubli" }  -> envoie un lien de connexion à usage unique sur le téléphone du conseiller (ntfy), valable 15 min.
 //  { "jeton": "…" }       -> échange ce lien contre une session de 30 jours (en-tête « x-suivi-session » ensuite).
+//  { "action": "changer", "code": "…" } -> (déjà connecté) remplace le code d'accès ; seule son empreinte est gardée.
 // Le lien part uniquement vers NTFY_TOPIC, là où arrivent déjà toutes les demandes : même niveau de confiance.
-import { jeton } from "../../lib/demandes.js";
+import { jeton, autorise, empreinte } from "../../lib/demandes.js";
 
 const json = (status, body) => Response.json(body, { status, headers: { "cache-control": "no-store", "x-robots-tag": "noindex" } });
 
@@ -23,6 +24,15 @@ export async function onRequestPost({ request, env }) {
         "Si vous n’avez rien demandé, ignorez ce message.",
       actions: [{ action: "view", label: "Me connecter", url: lien }],
     }) });
+    return json(200, { ok: true });
+  }
+
+  if (b && b.action === "changer") {
+    if (!(await autorise(request, env))) return json(401, { erreur: "non_autorise" });
+    const code = typeof b.code === "string" ? b.code : "";
+    if (code.length < 8 || code.length > 64) return json(400, { erreur: "longueur" });
+    const sel = jeton(16);
+    await env.DEMANDES.put("acces:code", sel + ":" + (await empreinte(sel, code)));
     return json(200, { ok: true });
   }
 

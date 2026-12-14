@@ -71,7 +71,7 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
 </head>
 <body>
 <header class="top"><a class="logo" href="/"><img src="/favicon-96.png" alt=""><span><b>BIRDY AGENT</b><small>Suivi des demandes</small></span></a>
-<button class="btn" id="sortir" hidden>Se déconnecter</button></header>
+<button class="btn" id="changer" hidden>Changer le code</button> <button class="btn" id="sortir" hidden>Se déconnecter</button></header>
 <main class="in" id="app">
   <form class="carte login" id="login">
     <h1>Espace conseiller</h1>
@@ -116,7 +116,7 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
     document.getElementById("lmsg").textContent = msg || "";
     document.getElementById("login").addEventListener("submit", entrer);
     document.getElementById("oubli").addEventListener("click", oubli);
-    document.getElementById("sortir").hidden = true;
+    document.getElementById("sortir").hidden = true; document.getElementById("changer").hidden = true;
   }
   // Code oublié : un lien de connexion part sur le téléphone du conseiller (notification habituelle)
   function oubli() {
@@ -149,7 +149,7 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
       if (r.s === 401) { CODE = ""; SESSION = ""; try { sessionStorage.removeItem("birdy-suivi"); localStorage.removeItem("birdy-suivi-session"); } catch (e) {} return connexion(document.getElementById("code") ? "Code incorrect." : ""); }
       if (r.s !== 200) return connexion("Erreur, réessayez.");
       try { if (CODE) sessionStorage.setItem("birdy-suivi", CODE); } catch (e) {}
-      document.getElementById("sortir").hidden = false;
+      document.getElementById("sortir").hidden = false; document.getElementById("changer").hidden = false;
       data = r.j.demandes; tableau();
       var id = new URLSearchParams(location.search).get("id");
       if (id && !sel) ouvrir(id);
@@ -274,6 +274,20 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
       if (ch.statut) tableau();
     });
   }
+  // Changer le code d'accès (une fois connecté, par le code ou par le lien reçu sur le téléphone)
+  document.getElementById("changer").addEventListener("click", function () {
+    var n1 = prompt("Nouveau code d’accès (8 caractères minimum) :");
+    if (n1 === null) return;
+    n1 = n1.trim();
+    if (n1.length < 8) return alert("Le code doit faire au moins 8 caractères.");
+    var n2 = prompt("Retapez le nouveau code pour confirmer :");
+    if (n2 === null) return;
+    if (n2.trim() !== n1) return alert("Les deux codes ne sont pas identiques. Rien n’a été changé.");
+    api("POST", "/api/acces", { action: "changer", code: n1 }).then(function (r) {
+      if (r.s === 200) { CODE = n1; try { sessionStorage.setItem("birdy-suivi", CODE); } catch (e) {} alert("C’est fait : votre nouveau code est enregistré. L’ancien ne fonctionne plus."); }
+      else alert("Le code n’a pas pu être changé. Reconnectez-vous puis réessayez.");
+    });
+  });
   document.getElementById("sortir").addEventListener("click", function () { try { sessionStorage.removeItem("birdy-suivi"); localStorage.removeItem("birdy-suivi-session"); } catch (e) {} CODE = ""; SESSION = ""; sel = null; connexion(); });
   document.getElementById("login").addEventListener("submit", entrer);
   document.getElementById("oubli").addEventListener("click", oubli);
