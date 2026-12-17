@@ -84,6 +84,8 @@ footer strong{display:block;font:700 15px/1.2 var(--brand);letter-spacing:.16em;
 footer .links{display:flex;gap:16px;flex-wrap:wrap}
 footer .links a{color:#CFE2D8}
 footer .tel{font:700 24px/1 var(--display);color:var(--white);letter-spacing:.03em;user-select:all}
+footer .contact{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+footer .mail{color:#CFE2D8;font-size:15px}
 
 @media (max-width:860px){.grid{grid-template-columns:1fr}.box{position:static}}
 @media (max-width:560px){.logo span{display:none}.top nav a:not(.btn){display:none}.band{padding-block:40px}}

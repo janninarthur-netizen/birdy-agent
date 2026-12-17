@@ -32,7 +32,7 @@ FAQ = [
 ]
 extra = pages.ld({"@context": "https://schema.org", "@type": "AboutPage", "name": "À propos de Birdy Agent", "url": S + "a-propos/",
                   "inLanguage": "fr-FR", "dateModified": date.today().isoformat(),
-                  "mainEntity": {"@type": "TravelAgency", "@id": S + "#agence", "name": "Birdy Agent", "url": S, "telephone": "+33616213447",
+                  "mainEntity": {"@type": "TravelAgency", "@id": S + "#agence", "name": "Birdy Agent", "url": S, "telephone": "+33616213447", "email": "contact@birdyagent.com",
                                  "slogan": "Le golf sur mesure", "logo": S + "logo.webp", "sameAs": ["https://www.parcours-voyages.fr/"]}})
 extra += pages.ld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
     {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in FAQ]})
@@ -76,7 +76,7 @@ out += f"""<main>
   </div>
   <aside class="box">
     <h2>Nous contacter</h2>
-    <p>Par téléphone ou sur WhatsApp, au même numéro.</p>
+    <p>Par téléphone ou sur WhatsApp, au même numéro, ou par e-mail à <a href="mailto:contact@birdyagent.com">contact@birdyagent.com</a>.</p>
     <a class="btn gold" href="/voyages/#organiser">Organiser mon séjour</a>
     <p class="call">Ou appelez-nous<br><b>{TEL}</b></p>
   </aside>
