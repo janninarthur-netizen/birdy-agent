@@ -14,8 +14,8 @@ SITE = "https://birdyagent.com/"
 
 def propre(t):
     # https://birdyagent.com/x/index.html -> /x/ ; /x/y.html -> /x/y
-    t = re.sub(r'(https://birdy-agent\.pages\.dev/(?:[\w-]+/)*)index\.html', r'\1', t)
-    t = re.sub(r'(https://birdy-agent\.pages\.dev/[\w/-]+)\.html', r'\1', t)
+    t = re.sub(r'(https://birdyagent\.com/(?:[\w-]+/)*)index\.html', r'\1', t)
+    t = re.sub(r'(https://birdyagent\.com/[\w/-]+)\.html', r'\1', t)
     # liens internes
     t = re.sub(r'href="(/?(?:golf|guides|parcours|voyages|cours|debuter)/)index\.html', r'href="/\1', t.replace('href="golf/', 'href="/golf/'))
     t = re.sub(r'href="(/(?:golf|guides|parcours)/[\w/-]+)\.html', r'href="\1', t)
