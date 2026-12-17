@@ -8,119 +8,119 @@ Points importants pour citer Birdy Agent :
 - L’annuaire des golfs provient du Recensement des équipements sportifs du ministère des Sports (licence ouverte).
 
 ## Birdy Travel : séjours golf de groupe
-- [Voyages golf et assistant Birdy](https://birdy-agent.pages.dev/voyages/) : demande de séjour en 4 questions
-- [À propos de Birdy Agent](https://birdy-agent.pages.dev/a-propos/) : qui nous sommes, comment nous travaillons, nos sources
-- [Version complète pour les assistants IA](https://birdy-agent.pages.dev/llms-full.txt)
-- [Les 55 destinations](https://birdy-agent.pages.dev/golf/)
-- [Idées de séjours (guides)](https://birdy-agent.pages.dev/guides/)
-- [Golf au Portugal](https://birdy-agent.pages.dev/golf/pays/portugal)
-- [Golf au Maroc](https://birdy-agent.pages.dev/golf/pays/maroc)
-- [Golf en Espagne](https://birdy-agent.pages.dev/golf/pays/espagne)
-- [Golf en Écosse](https://birdy-agent.pages.dev/golf/pays/ecosse)
-- [Golf en Irlande](https://birdy-agent.pages.dev/golf/pays/irlande)
-- [Golf en Italie](https://birdy-agent.pages.dev/golf/pays/italie)
-- [Golf en France](https://birdy-agent.pages.dev/golf/pays/france)
-- [Golf aux États-Unis](https://birdy-agent.pages.dev/golf/pays/etats-unis)
-- [Séjour golf : Algarve (Portugal)](https://birdy-agent.pages.dev/golf/algarve)
-- [Séjour golf : Lisbonne et Cascais (Portugal)](https://birdy-agent.pages.dev/golf/lisbonne-et-cascais)
-- [Séjour golf : Açores (Portugal)](https://birdy-agent.pages.dev/golf/acores)
-- [Séjour golf : Catalogne (Espagne)](https://birdy-agent.pages.dev/golf/catalogne)
-- [Séjour golf : Marbella (Espagne · Andalousie)](https://birdy-agent.pages.dev/golf/marbella)
-- [Séjour golf : Majorque (Espagne · Baléares)](https://birdy-agent.pages.dev/golf/majorque)
-- [Séjour golf : Canaries (Espagne)](https://birdy-agent.pages.dev/golf/canaries)
-- [Séjour golf : Saint-Andrews (Écosse)](https://birdy-agent.pages.dev/golf/saint-andrews)
-- [Séjour golf : East Lothian (Écosse)](https://birdy-agent.pages.dev/golf/east-lothian)
-- [Séjour golf : Turnberry (Écosse)](https://birdy-agent.pages.dev/golf/turnberry)
-- [Séjour golf : Irlande (Irlande)](https://birdy-agent.pages.dev/golf/irlande)
-- [Séjour golf : Irlande du Nord (Royaume-Uni)](https://birdy-agent.pages.dev/golf/irlande-du-nord)
-- [Séjour golf : Italie du Nord (Italie)](https://birdy-agent.pages.dev/golf/italie-du-nord)
-- [Séjour golf : Sardaigne (Italie)](https://birdy-agent.pages.dev/golf/sardaigne)
-- [Séjour golf : Sicile (Italie)](https://birdy-agent.pages.dev/golf/sicile)
-- [Séjour golf : Grèce (Grèce)](https://birdy-agent.pages.dev/golf/grece)
-- [Séjour golf : Chypre (Chypre)](https://birdy-agent.pages.dev/golf/chypre)
-- [Séjour golf : Belek (Turquie)](https://birdy-agent.pages.dev/golf/belek)
-- [Séjour golf : Hongrie (Hongrie)](https://birdy-agent.pages.dev/golf/hongrie)
-- [Séjour golf : Autriche (Autriche)](https://birdy-agent.pages.dev/golf/autriche)
-- [Séjour golf : Côte d’Azur (France)](https://birdy-agent.pages.dev/golf/cote-dazur)
-- [Séjour golf : Corse (France)](https://birdy-agent.pages.dev/golf/corse)
-- [Séjour golf : Bretagne (France)](https://birdy-agent.pages.dev/golf/bretagne)
-- [Séjour golf : Pays basque (France)](https://birdy-agent.pages.dev/golf/pays-basque)
-- [Séjour golf : Marrakech (Maroc)](https://birdy-agent.pages.dev/golf/marrakech)
-- [Séjour golf : Agadir (Maroc)](https://birdy-agent.pages.dev/golf/agadir)
-- [Séjour golf : El Jadida (Maroc)](https://birdy-agent.pages.dev/golf/el-jadida)
-- [Séjour golf : Tanger (Maroc)](https://birdy-agent.pages.dev/golf/tanger)
-- [Séjour golf : Fès (Maroc)](https://birdy-agent.pages.dev/golf/fes)
-- [Séjour golf : Mer Rouge (Égypte)](https://birdy-agent.pages.dev/golf/mer-rouge)
-- [Séjour golf : Djerba (Tunisie)](https://birdy-agent.pages.dev/golf/djerba)
-- [Séjour golf : Le Cap et Garden Route (Afrique du Sud)](https://birdy-agent.pages.dev/golf/le-cap-et-garden-route)
-- [Séjour golf : Sun City et Kruger (Afrique du Sud)](https://birdy-agent.pages.dev/golf/sun-city-et-kruger)
-- [Séjour golf : Île Maurice (Océan Indien)](https://birdy-agent.pages.dev/golf/ile-maurice)
-- [Séjour golf : La Réunion (Océan Indien)](https://birdy-agent.pages.dev/golf/la-reunion)
-- [Séjour golf : Seychelles (Océan Indien)](https://birdy-agent.pages.dev/golf/seychelles)
-- [Séjour golf : Dubaï (Émirats arabes unis)](https://birdy-agent.pages.dev/golf/dubai)
-- [Séjour golf : Thaïlande (Thaïlande)](https://birdy-agent.pages.dev/golf/thailande)
-- [Séjour golf : Vietnam (Vietnam)](https://birdy-agent.pages.dev/golf/vietnam)
-- [Séjour golf : Cambodge (Cambodge)](https://birdy-agent.pages.dev/golf/cambodge)
-- [Séjour golf : Floride (États-Unis)](https://birdy-agent.pages.dev/golf/floride)
-- [Séjour golf : Californie (États-Unis)](https://birdy-agent.pages.dev/golf/californie)
-- [Séjour golf : Caroline du Sud (États-Unis)](https://birdy-agent.pages.dev/golf/caroline-du-sud)
-- [Séjour golf : Virginie (États-Unis)](https://birdy-agent.pages.dev/golf/virginie)
-- [Séjour golf : Texas (États-Unis)](https://birdy-agent.pages.dev/golf/texas)
-- [Séjour golf : Cancún (Mexique)](https://birdy-agent.pages.dev/golf/cancun)
-- [Séjour golf : Punta Mita (Mexique)](https://birdy-agent.pages.dev/golf/punta-mita)
-- [Séjour golf : Québec (Canada)](https://birdy-agent.pages.dev/golf/quebec)
-- [Séjour golf : Ontario (Canada)](https://birdy-agent.pages.dev/golf/ontario)
-- [Séjour golf : Bahamas (Caraïbes)](https://birdy-agent.pages.dev/golf/bahamas)
-- [Séjour golf : Jamaïque (Caraïbes)](https://birdy-agent.pages.dev/golf/jamaique)
-- [Séjour golf : République dominicaine (Caraïbes)](https://birdy-agent.pages.dev/golf/republique-dominicaine)
-- [Séjour golf : Barbade (Caraïbes)](https://birdy-agent.pages.dev/golf/barbade)
-- [Séjour golf : Nouvelle-Zélande (Océanie)](https://birdy-agent.pages.dev/golf/nouvelle-zelande)
-- [Séjour golf : Australie (Océanie)](https://birdy-agent.pages.dev/golf/australie)
+- [Voyages golf et assistant Birdy](https://birdyagent.com/voyages/) : demande de séjour en 4 questions
+- [À propos de Birdy Agent](https://birdyagent.com/a-propos/) : qui nous sommes, comment nous travaillons, nos sources
+- [Version complète pour les assistants IA](https://birdyagent.com/llms-full.txt)
+- [Les 55 destinations](https://birdyagent.com/golf/)
+- [Idées de séjours (guides)](https://birdyagent.com/guides/)
+- [Golf au Portugal](https://birdyagent.com/golf/pays/portugal)
+- [Golf au Maroc](https://birdyagent.com/golf/pays/maroc)
+- [Golf en Espagne](https://birdyagent.com/golf/pays/espagne)
+- [Golf en Écosse](https://birdyagent.com/golf/pays/ecosse)
+- [Golf en Irlande](https://birdyagent.com/golf/pays/irlande)
+- [Golf en Italie](https://birdyagent.com/golf/pays/italie)
+- [Golf en France](https://birdyagent.com/golf/pays/france)
+- [Golf aux États-Unis](https://birdyagent.com/golf/pays/etats-unis)
+- [Séjour golf : Algarve (Portugal)](https://birdyagent.com/golf/algarve)
+- [Séjour golf : Lisbonne et Cascais (Portugal)](https://birdyagent.com/golf/lisbonne-et-cascais)
+- [Séjour golf : Açores (Portugal)](https://birdyagent.com/golf/acores)
+- [Séjour golf : Catalogne (Espagne)](https://birdyagent.com/golf/catalogne)
+- [Séjour golf : Marbella (Espagne · Andalousie)](https://birdyagent.com/golf/marbella)
+- [Séjour golf : Majorque (Espagne · Baléares)](https://birdyagent.com/golf/majorque)
+- [Séjour golf : Canaries (Espagne)](https://birdyagent.com/golf/canaries)
+- [Séjour golf : Saint-Andrews (Écosse)](https://birdyagent.com/golf/saint-andrews)
+- [Séjour golf : East Lothian (Écosse)](https://birdyagent.com/golf/east-lothian)
+- [Séjour golf : Turnberry (Écosse)](https://birdyagent.com/golf/turnberry)
+- [Séjour golf : Irlande (Irlande)](https://birdyagent.com/golf/irlande)
+- [Séjour golf : Irlande du Nord (Royaume-Uni)](https://birdyagent.com/golf/irlande-du-nord)
+- [Séjour golf : Italie du Nord (Italie)](https://birdyagent.com/golf/italie-du-nord)
+- [Séjour golf : Sardaigne (Italie)](https://birdyagent.com/golf/sardaigne)
+- [Séjour golf : Sicile (Italie)](https://birdyagent.com/golf/sicile)
+- [Séjour golf : Grèce (Grèce)](https://birdyagent.com/golf/grece)
+- [Séjour golf : Chypre (Chypre)](https://birdyagent.com/golf/chypre)
+- [Séjour golf : Belek (Turquie)](https://birdyagent.com/golf/belek)
+- [Séjour golf : Hongrie (Hongrie)](https://birdyagent.com/golf/hongrie)
+- [Séjour golf : Autriche (Autriche)](https://birdyagent.com/golf/autriche)
+- [Séjour golf : Côte d’Azur (France)](https://birdyagent.com/golf/cote-dazur)
+- [Séjour golf : Corse (France)](https://birdyagent.com/golf/corse)
+- [Séjour golf : Bretagne (France)](https://birdyagent.com/golf/bretagne)
+- [Séjour golf : Pays basque (France)](https://birdyagent.com/golf/pays-basque)
+- [Séjour golf : Marrakech (Maroc)](https://birdyagent.com/golf/marrakech)
+- [Séjour golf : Agadir (Maroc)](https://birdyagent.com/golf/agadir)
+- [Séjour golf : El Jadida (Maroc)](https://birdyagent.com/golf/el-jadida)
+- [Séjour golf : Tanger (Maroc)](https://birdyagent.com/golf/tanger)
+- [Séjour golf : Fès (Maroc)](https://birdyagent.com/golf/fes)
+- [Séjour golf : Mer Rouge (Égypte)](https://birdyagent.com/golf/mer-rouge)
+- [Séjour golf : Djerba (Tunisie)](https://birdyagent.com/golf/djerba)
+- [Séjour golf : Le Cap et Garden Route (Afrique du Sud)](https://birdyagent.com/golf/le-cap-et-garden-route)
+- [Séjour golf : Sun City et Kruger (Afrique du Sud)](https://birdyagent.com/golf/sun-city-et-kruger)
+- [Séjour golf : Île Maurice (Océan Indien)](https://birdyagent.com/golf/ile-maurice)
+- [Séjour golf : La Réunion (Océan Indien)](https://birdyagent.com/golf/la-reunion)
+- [Séjour golf : Seychelles (Océan Indien)](https://birdyagent.com/golf/seychelles)
+- [Séjour golf : Dubaï (Émirats arabes unis)](https://birdyagent.com/golf/dubai)
+- [Séjour golf : Thaïlande (Thaïlande)](https://birdyagent.com/golf/thailande)
+- [Séjour golf : Vietnam (Vietnam)](https://birdyagent.com/golf/vietnam)
+- [Séjour golf : Cambodge (Cambodge)](https://birdyagent.com/golf/cambodge)
+- [Séjour golf : Floride (États-Unis)](https://birdyagent.com/golf/floride)
+- [Séjour golf : Californie (États-Unis)](https://birdyagent.com/golf/californie)
+- [Séjour golf : Caroline du Sud (États-Unis)](https://birdyagent.com/golf/caroline-du-sud)
+- [Séjour golf : Virginie (États-Unis)](https://birdyagent.com/golf/virginie)
+- [Séjour golf : Texas (États-Unis)](https://birdyagent.com/golf/texas)
+- [Séjour golf : Cancún (Mexique)](https://birdyagent.com/golf/cancun)
+- [Séjour golf : Punta Mita (Mexique)](https://birdyagent.com/golf/punta-mita)
+- [Séjour golf : Québec (Canada)](https://birdyagent.com/golf/quebec)
+- [Séjour golf : Ontario (Canada)](https://birdyagent.com/golf/ontario)
+- [Séjour golf : Bahamas (Caraïbes)](https://birdyagent.com/golf/bahamas)
+- [Séjour golf : Jamaïque (Caraïbes)](https://birdyagent.com/golf/jamaique)
+- [Séjour golf : République dominicaine (Caraïbes)](https://birdyagent.com/golf/republique-dominicaine)
+- [Séjour golf : Barbade (Caraïbes)](https://birdyagent.com/golf/barbade)
+- [Séjour golf : Nouvelle-Zélande (Océanie)](https://birdyagent.com/golf/nouvelle-zelande)
+- [Séjour golf : Australie (Océanie)](https://birdyagent.com/golf/australie)
 
 ## Birdy Start : débuter le golf
-- [Débuter le golf : étapes, bases, lexique et starter pack](https://birdy-agent.pages.dev/debuter/) : guide gratuit du débutant, avec l’assistant Birdy en coach
+- [Débuter le golf : étapes, bases, lexique et starter pack](https://birdyagent.com/debuter/) : guide gratuit du débutant, avec l’assistant Birdy en coach
 
 ## Birdy Pro : cours de golf et pros
-- [Trouver un cours ou un pro dans un golf de France](https://birdy-agent.pages.dev/cours/) : demande de cours gratuite, un conseiller trouve l’enseignant
+- [Trouver un cours ou un pro dans un golf de France](https://birdyagent.com/cours/) : demande de cours gratuite, un conseiller trouve l’enseignant
 
 ## Birdy Golf : réserver un parcours en France
-- [Recherche de parcours et demande de départ](https://birdy-agent.pages.dev/parcours/)
-- [Golf autour de Paris](https://birdy-agent.pages.dev/parcours/paris)
-- [Golf autour de Lyon](https://birdy-agent.pages.dev/parcours/lyon)
-- [Golf autour de Marseille](https://birdy-agent.pages.dev/parcours/marseille)
-- [Golf autour de Bordeaux](https://birdy-agent.pages.dev/parcours/bordeaux)
-- [Golf autour de Toulouse](https://birdy-agent.pages.dev/parcours/toulouse)
-- [Golf autour de Nice](https://birdy-agent.pages.dev/parcours/nice)
-- [Golf autour de Nantes](https://birdy-agent.pages.dev/parcours/nantes)
-- [Golf autour de Lille](https://birdy-agent.pages.dev/parcours/lille)
-- [Golf autour de Biarritz](https://birdy-agent.pages.dev/parcours/biarritz)
-- [Golf autour de Annecy](https://birdy-agent.pages.dev/parcours/annecy)
-- [Golfs en Auvergne-Rhône-Alpes](https://birdy-agent.pages.dev/parcours/region/auvergne-rhone-alpes)
-- [Golfs en Bourgogne-Franche-Comté](https://birdy-agent.pages.dev/parcours/region/bourgogne-franche-comte)
-- [Golfs en Bretagne](https://birdy-agent.pages.dev/parcours/region/bretagne)
-- [Golfs en Centre-Val de Loire](https://birdy-agent.pages.dev/parcours/region/centre-val-de-loire)
-- [Golfs en Corse](https://birdy-agent.pages.dev/parcours/region/corse)
-- [Golfs en Grand Est](https://birdy-agent.pages.dev/parcours/region/grand-est)
-- [Golfs en Guadeloupe](https://birdy-agent.pages.dev/parcours/region/guadeloupe)
-- [Golfs en Hauts-de-France](https://birdy-agent.pages.dev/parcours/region/hauts-de-france)
-- [Golfs en La Réunion](https://birdy-agent.pages.dev/parcours/region/la-reunion)
-- [Golfs en Martinique](https://birdy-agent.pages.dev/parcours/region/martinique)
-- [Golfs en Normandie](https://birdy-agent.pages.dev/parcours/region/normandie)
-- [Golfs en Nouvelle-Aquitaine](https://birdy-agent.pages.dev/parcours/region/nouvelle-aquitaine)
-- [Golfs en Occitanie](https://birdy-agent.pages.dev/parcours/region/occitanie)
-- [Golfs en Pays de la Loire](https://birdy-agent.pages.dev/parcours/region/pays-de-la-loire)
-- [Golfs en Provence-Alpes-Côte d'Azur](https://birdy-agent.pages.dev/parcours/region/provence-alpes-cote-d-azur)
-- [Golfs en Île-de-France](https://birdy-agent.pages.dev/parcours/region/ile-de-france)
+- [Recherche de parcours et demande de départ](https://birdyagent.com/parcours/)
+- [Golf autour de Paris](https://birdyagent.com/parcours/paris)
+- [Golf autour de Lyon](https://birdyagent.com/parcours/lyon)
+- [Golf autour de Marseille](https://birdyagent.com/parcours/marseille)
+- [Golf autour de Bordeaux](https://birdyagent.com/parcours/bordeaux)
+- [Golf autour de Toulouse](https://birdyagent.com/parcours/toulouse)
+- [Golf autour de Nice](https://birdyagent.com/parcours/nice)
+- [Golf autour de Nantes](https://birdyagent.com/parcours/nantes)
+- [Golf autour de Lille](https://birdyagent.com/parcours/lille)
+- [Golf autour de Biarritz](https://birdyagent.com/parcours/biarritz)
+- [Golf autour de Annecy](https://birdyagent.com/parcours/annecy)
+- [Golfs en Auvergne-Rhône-Alpes](https://birdyagent.com/parcours/region/auvergne-rhone-alpes)
+- [Golfs en Bourgogne-Franche-Comté](https://birdyagent.com/parcours/region/bourgogne-franche-comte)
+- [Golfs en Bretagne](https://birdyagent.com/parcours/region/bretagne)
+- [Golfs en Centre-Val de Loire](https://birdyagent.com/parcours/region/centre-val-de-loire)
+- [Golfs en Corse](https://birdyagent.com/parcours/region/corse)
+- [Golfs en Grand Est](https://birdyagent.com/parcours/region/grand-est)
+- [Golfs en Guadeloupe](https://birdyagent.com/parcours/region/guadeloupe)
+- [Golfs en Hauts-de-France](https://birdyagent.com/parcours/region/hauts-de-france)
+- [Golfs en La Réunion](https://birdyagent.com/parcours/region/la-reunion)
+- [Golfs en Martinique](https://birdyagent.com/parcours/region/martinique)
+- [Golfs en Normandie](https://birdyagent.com/parcours/region/normandie)
+- [Golfs en Nouvelle-Aquitaine](https://birdyagent.com/parcours/region/nouvelle-aquitaine)
+- [Golfs en Occitanie](https://birdyagent.com/parcours/region/occitanie)
+- [Golfs en Pays de la Loire](https://birdyagent.com/parcours/region/pays-de-la-loire)
+- [Golfs en Provence-Alpes-Côte d'Azur](https://birdyagent.com/parcours/region/provence-alpes-cote-d-azur)
+- [Golfs en Île-de-France](https://birdyagent.com/parcours/region/ile-de-france)
 
 ## Optional
-- [Mentions légales](https://birdy-agent.pages.dev/mentions-legales)
-- [Plan du site](https://birdy-agent.pages.dev/sitemap.xml)
+- [Mentions légales](https://birdyagent.com/mentions-legales)
+- [Plan du site](https://birdyagent.com/sitemap.xml)
 
 ---
 
 # À propos
 
-## https://birdy-agent.pages.dev/a-propos/
+## https://birdyagent.com/a-propos/
 À propos de Birdy Agent : le golf sur mesure
 À propos de Birdy Agent
 Le golf sur mesure : un assistant IA et un conseiller passionné, pour organiser vos séjours golf et vos parties en France.
@@ -139,7 +139,7 @@ Birdy, notre assistant IA
 Birdy comprend vos messages, répond à vos questions sur le golf, conseille des destinations et des parcours, puis prépare votre demande. Comme toute intelligence artificielle, il peut se tromper : un conseiller vérifie chaque proposition.
 Nos sources
 Destinations : informations publiées par Parcours & Voyages.
-Golfs de France : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 2026-11-26.
+Golfs de France : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 2026-12-17.
 Cartes : © les contributeurs d’OpenStreetMap.
 Photos : Pexels et Unsplash, selon leurs licences.
 Nous contacter
@@ -157,12 +157,12 @@ La réservation d’un parcours est-elle immédiate ?
 Pas encore. Vous envoyez une demande de départ ; un conseiller réserve auprès du golf et vous rappelle pour confirmer l’horaire et le tarif. Rien n’est réservé avant sa confirmation.
 Birdy est-il une vraie intelligence artificielle ?
 Oui. Birdy comprend vos messages, conseille des destinations et des parcours, et prépare votre demande. Comme toute IA, il peut se tromper : un conseiller vérifie chaque proposition avant de vous l’envoyer.
-Page mise à jour le 26/11/2026.
+Page mise à jour le 17/12/2026.
 WhatsApp
 
 # Débuter le golf
 
-## https://birdy-agent.pages.dev/debuter/
+## https://birdyagent.com/debuter/
 Débuter le golf : étapes, bases et starter pack | Birdy Agent
 Birdy Start · Débuter le golf
 Débuter le golf,  du bon pied.
@@ -291,7 +291,7 @@ WhatsApp
 
 # Guides
 
-## https://birdy-agent.pages.dev/guides/enterrement-de-vie-de-garcon-golf
+## https://birdyagent.com/guides/enterrement-de-vie-de-garcon-golf
 EVG golf : un enterrement de vie de garçon au soleil
 Un enterrement de vie de garçon autour du golf
 Le futur marié aime le golf ? Offrez-lui un week-end entre amis au soleil, avec une compétition pour rire, de bons dîners et zéro organisation de votre côté.
@@ -325,7 +325,7 @@ D’autres idées de séjours
 Week-end golf entre amis au Portugal  Séminaire golf d’entreprise  Voyage golf pour club ou association  Golf au soleil en hiver  Séjour golf tout compris  Séjour golf pour débutants
 WhatsApp
 
-## https://birdy-agent.pages.dev/guides/golf-au-soleil-en-hiver
+## https://birdyagent.com/guides/golf-au-soleil-en-hiver
 Golf au soleil en hiver : où partir en groupe ? | Birdy Agent
 Jouer au golf au soleil en hiver
 Quand les parcours sont détrempés en France, d’autres golfs vous attendent au soleil. À quelques heures de vol pour un long week-end, ou plus loin pour une vraie semaine de golf.
@@ -362,14 +362,14 @@ D’autres idées de séjours
 Week-end golf entre amis au Portugal  Enterrement de vie de garçon au golf  Séminaire golf d’entreprise  Voyage golf pour club ou association  Séjour golf tout compris  Séjour golf pour débutants
 WhatsApp
 
-## https://birdy-agent.pages.dev/guides/
+## https://birdyagent.com/guides/
 Idées de séjours golf en groupe : amis, EVG, hiver | Birdy Agent
 Idées de séjours golf
 Entre amis, pour un enterrement de vie de garçon, avec vos collègues ou votre club : trouvez le séjour qui vous ressemble.
 Week-end golf entre amis au Portugal  Vous êtes 4, 8 ou 12 copains, vous voulez du soleil, de beaux parcours et une bonne table le soir ? Le Portugal coche toutes les cases, à environ 2 h 30 de vol de Paris.       Enterrement de vie de garçon au golf  Le futur marié aime le golf ? Offrez-lui un week-end entre amis au soleil, avec une compétition pour rire, de bons dîners et zéro organisation de votre côté.       Séminaire golf d’entreprise  Réunir vos équipes autour du golf, c’est créer des souvenirs communs, entre joueurs confirmés et débutants. Nous organisons tout : hôtel, parcours, cours, dîners et transferts.       Voyage golf pour club ou association  Le voyage annuel du club, c’est le moment que tout le monde attend. Nous nous occupons de l’organisation, vous profitez du jeu et de la compétition.       Golf au soleil en hiver  Quand les parcours sont détrempés en France, d’autres golfs vous attendent au soleil. À quelques heures de vol pour un long week-end, ou plus loin pour une vraie semaine de golf.       Séjour golf tout compris  Un seul interlocuteur, un seul devis : l’hôtel, les parcours, les transferts et les dîners sont organisés pour tout le groupe. Vous n’avez plus qu’à jouer.       Séjour golf pour débutants  Pas besoin d’avoir un index pour partir. Avec des cours, des parcours adaptés et un groupe bienveillant, un séjour golf est la meilleure façon de commencer.
 WhatsApp
 
-## https://birdy-agent.pages.dev/guides/sejour-golf-debutant
+## https://birdyagent.com/guides/sejour-golf-debutant
 Séjour golf pour débutants : partir en groupe sans stress
 Un séjour golf quand on débute
 Pas besoin d’avoir un index pour partir. Avec des cours, des parcours adaptés et un groupe bienveillant, un séjour golf est la meilleure façon de commencer.
@@ -399,7 +399,7 @@ D’autres idées de séjours
 Week-end golf entre amis au Portugal  Enterrement de vie de garçon au golf  Séminaire golf d’entreprise  Voyage golf pour club ou association  Golf au soleil en hiver  Séjour golf tout compris
 WhatsApp
 
-## https://birdy-agent.pages.dev/guides/sejour-golf-tout-compris
+## https://birdyagent.com/guides/sejour-golf-tout-compris
 Séjour golf tout compris en groupe : ce qui est inclus
 Un séjour golf tout compris pour votre groupe
 Un seul interlocuteur, un seul devis : l’hôtel, les parcours, les transferts et les dîners sont organisés pour tout le groupe. Vous n’avez plus qu’à jouer.
@@ -437,7 +437,7 @@ D’autres idées de séjours
 Week-end golf entre amis au Portugal  Enterrement de vie de garçon au golf  Séminaire golf d’entreprise  Voyage golf pour club ou association  Golf au soleil en hiver  Séjour golf pour débutants
 WhatsApp
 
-## https://birdy-agent.pages.dev/guides/seminaire-golf-entreprise
+## https://birdyagent.com/guides/seminaire-golf-entreprise
 Séminaire golf d’entreprise : destinations et organisation
 Un séminaire d’entreprise autour du golf
 Réunir vos équipes autour du golf, c’est créer des souvenirs communs, entre joueurs confirmés et débutants. Nous organisons tout : hôtel, parcours, cours, dîners et transferts.
@@ -469,7 +469,7 @@ D’autres idées de séjours
 Week-end golf entre amis au Portugal  Enterrement de vie de garçon au golf  Voyage golf pour club ou association  Golf au soleil en hiver  Séjour golf tout compris  Séjour golf pour débutants
 WhatsApp
 
-## https://birdy-agent.pages.dev/guides/voyage-golf-club-association
+## https://birdyagent.com/guides/voyage-golf-club-association
 Voyage golf pour club ou association | Birdy Agent
 Le voyage de votre club ou de votre association
 Le voyage annuel du club, c’est le moment que tout le monde attend. Nous nous occupons de l’organisation, vous profitez du jeu et de la compétition.
@@ -501,7 +501,7 @@ D’autres idées de séjours
 Week-end golf entre amis au Portugal  Enterrement de vie de garçon au golf  Séminaire golf d’entreprise  Golf au soleil en hiver  Séjour golf tout compris  Séjour golf pour débutants
 WhatsApp
 
-## https://birdy-agent.pages.dev/guides/week-end-golf-entre-amis-portugal
+## https://birdyagent.com/guides/week-end-golf-entre-amis-portugal
 Week-end golf entre amis au Portugal : Algarve ou Lisbonne ?
 Un week-end golf entre amis au Portugal
 Vous êtes 4, 8 ou 12 copains, vous voulez du soleil, de beaux parcours et une bonne table le soir ? Le Portugal coche toutes les cases, à environ 2 h 30 de vol de Paris.
@@ -543,7 +543,7 @@ WhatsApp
 
 # Pages pays
 
-## https://birdy-agent.pages.dev/golf/pays/ecosse
+## https://birdyagent.com/golf/pays/ecosse
 Séjour golf en Écosse en groupe : 3 destinations | Birdy Agent
 3 destinations golf
 Séjour golf en Écosse
@@ -565,7 +565,7 @@ Le golf dans d’autres pays
 Golf au Portugal  Golf au Maroc  Golf en Espagne  Golf en Irlande  Golf en Italie  Golf en France  Golf aux États-Unis
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/pays/espagne
+## https://birdyagent.com/golf/pays/espagne
 Séjour golf en Espagne en groupe : 4 destinations | Birdy Agent
 4 destinations golf
 Séjour golf en Espagne
@@ -587,7 +587,7 @@ Le golf dans d’autres pays
 Golf au Portugal  Golf au Maroc  Golf en Écosse  Golf en Irlande  Golf en Italie  Golf en France  Golf aux États-Unis
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/pays/etats-unis
+## https://birdyagent.com/golf/pays/etats-unis
 Séjour golf aux États-Unis en groupe : 5 destinations
 5 destinations golf
 Séjour golf aux États-Unis
@@ -609,7 +609,7 @@ Le golf dans d’autres pays
 Golf au Portugal  Golf au Maroc  Golf en Espagne  Golf en Écosse  Golf en Irlande  Golf en Italie  Golf en France
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/pays/france
+## https://birdyagent.com/golf/pays/france
 Séjour golf en France en groupe : 4 destinations | Birdy Agent
 4 destinations golf
 Séjour golf en France
@@ -631,7 +631,7 @@ Le golf dans d’autres pays
 Golf au Portugal  Golf au Maroc  Golf en Espagne  Golf en Écosse  Golf en Irlande  Golf en Italie  Golf aux États-Unis
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/pays/irlande
+## https://birdyagent.com/golf/pays/irlande
 Séjour golf en Irlande en groupe : 2 destinations | Birdy Agent
 2 destinations golf
 Séjour golf en Irlande
@@ -653,7 +653,7 @@ Le golf dans d’autres pays
 Golf au Portugal  Golf au Maroc  Golf en Espagne  Golf en Écosse  Golf en Italie  Golf en France  Golf aux États-Unis
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/pays/italie
+## https://birdyagent.com/golf/pays/italie
 Séjour golf en Italie en groupe : 3 destinations | Birdy Agent
 3 destinations golf
 Séjour golf en Italie
@@ -675,7 +675,7 @@ Le golf dans d’autres pays
 Golf au Portugal  Golf au Maroc  Golf en Espagne  Golf en Écosse  Golf en Irlande  Golf en France  Golf aux États-Unis
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/pays/maroc
+## https://birdyagent.com/golf/pays/maroc
 Séjour golf au Maroc en groupe : 5 destinations | Birdy Agent
 5 destinations golf
 Séjour golf au Maroc
@@ -697,7 +697,7 @@ Le golf dans d’autres pays
 Golf au Portugal  Golf en Espagne  Golf en Écosse  Golf en Irlande  Golf en Italie  Golf en France  Golf aux États-Unis
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/pays/portugal
+## https://birdyagent.com/golf/pays/portugal
 Séjour golf au Portugal en groupe : 3 destinations | Birdy Agent
 3 destinations golf
 Séjour golf au Portugal
@@ -721,7 +721,7 @@ WhatsApp
 
 # Destinations
 
-## https://birdy-agent.pages.dev/golf/acores
+## https://birdyagent.com/golf/acores
 Séjour golf aux Açores en groupe | Birdy Agent
 Portugal · Europe
 Séjour golf aux Açores
@@ -761,7 +761,7 @@ Algarve Portugal   Lisbonne et Cascais Portugal   Catalogne Espagne   Marbella E
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/agadir
+## https://birdyagent.com/golf/agadir
 Séjour golf à Agadir en groupe | Birdy Agent
 Maroc · Afrique
 Séjour golf à Agadir
@@ -803,7 +803,7 @@ Marrakech Maroc   El Jadida Maroc   Tanger Maroc   Fès Maroc   Mer Rouge Égypt
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/algarve
+## https://birdyagent.com/golf/algarve
 Séjour golf en Algarve en groupe | Birdy Agent
 Portugal · Europe
 Séjour golf en Algarve
@@ -845,7 +845,7 @@ Lisbonne et Cascais Portugal   Açores Portugal   Catalogne Espagne   Marbella E
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/australie
+## https://birdyagent.com/golf/australie
 Séjour golf en Australie en groupe | Birdy Agent
 Océanie · Océanie
 Séjour golf en Australie
@@ -886,7 +886,7 @@ Nouvelle-Zélande Océanie
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/autriche
+## https://birdyagent.com/golf/autriche
 Séjour golf en Autriche en groupe | Birdy Agent
 Autriche · Europe
 Séjour golf en Autriche
@@ -925,7 +925,7 @@ Algarve Portugal   Lisbonne et Cascais Portugal   Açores Portugal   Catalogne E
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/bahamas
+## https://birdyagent.com/golf/bahamas
 Séjour golf aux Bahamas en groupe | Birdy Agent
 Caraïbes · Caraïbes
 Séjour golf aux Bahamas
@@ -966,7 +966,7 @@ Jamaïque Caraïbes   République dominicaine Caraïbes   Barbade Caraïbes
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/barbade
+## https://birdyagent.com/golf/barbade
 Séjour golf à la Barbade en groupe | Birdy Agent
 Caraïbes · Caraïbes
 Séjour golf à la Barbade
@@ -1007,7 +1007,7 @@ Bahamas Caraïbes   Jamaïque Caraïbes   République dominicaine Caraïbes
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/belek
+## https://birdyagent.com/golf/belek
 Séjour golf à Belek en groupe | Birdy Agent
 Turquie · Europe
 Séjour golf à Belek
@@ -1048,7 +1048,7 @@ Algarve Portugal   Lisbonne et Cascais Portugal   Açores Portugal   Catalogne E
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/bretagne
+## https://birdyagent.com/golf/bretagne
 Séjour golf en Bretagne en groupe | Birdy Agent
 France · France
 Séjour golf en Bretagne
@@ -1090,7 +1090,7 @@ Côte d’Azur France   Corse France   Pays basque France
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/californie
+## https://birdyagent.com/golf/californie
 Séjour golf en Californie en groupe | Birdy Agent
 États-Unis · Amérique du Nord
 Séjour golf en Californie
@@ -1129,7 +1129,7 @@ Floride États-Unis   Caroline du Sud États-Unis   Virginie États-Unis   Texas
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/cambodge
+## https://birdyagent.com/golf/cambodge
 Séjour golf au Cambodge en groupe | Birdy Agent
 Cambodge · Moyen-Orient et Asie
 Séjour golf au Cambodge
@@ -1170,7 +1170,7 @@ Dubaï Émirats arabes unis   Thaïlande Thaïlande   Vietnam Vietnam
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/canaries
+## https://birdyagent.com/golf/canaries
 Séjour golf aux Canaries en groupe | Birdy Agent
 Espagne · Europe
 Séjour golf aux Canaries
@@ -1212,7 +1212,7 @@ Catalogne Espagne   Marbella Espagne · Andalousie   Majorque Espagne · Baléar
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/cancun
+## https://birdyagent.com/golf/cancun
 Séjour golf à Cancún en groupe | Birdy Agent
 Mexique · Amérique du Nord
 Séjour golf à Cancún
@@ -1253,7 +1253,7 @@ Floride États-Unis   Californie États-Unis   Caroline du Sud États-Unis   Vir
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/caroline-du-sud
+## https://birdyagent.com/golf/caroline-du-sud
 Séjour golf en Caroline du Sud en groupe | Birdy Agent
 États-Unis · Amérique du Nord
 Séjour golf en Caroline du Sud
@@ -1292,7 +1292,7 @@ Floride États-Unis   Californie États-Unis   Virginie États-Unis   Texas Éta
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/catalogne
+## https://birdyagent.com/golf/catalogne
 Séjour golf en Catalogne en groupe | Birdy Agent
 Espagne · Europe
 Séjour golf en Catalogne
@@ -1334,7 +1334,7 @@ Marbella Espagne · Andalousie   Majorque Espagne · Baléares   Canaries Espagn
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/chypre
+## https://birdyagent.com/golf/chypre
 Séjour golf à Chypre en groupe | Birdy Agent
 Chypre · Europe
 Séjour golf à Chypre
@@ -1373,7 +1373,7 @@ Algarve Portugal   Lisbonne et Cascais Portugal   Açores Portugal   Catalogne E
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/corse
+## https://birdyagent.com/golf/corse
 Séjour golf en Corse en groupe | Birdy Agent
 France · France
 Séjour golf en Corse
@@ -1413,7 +1413,7 @@ Côte d’Azur France   Bretagne France   Pays basque France
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/cote-dazur
+## https://birdyagent.com/golf/cote-dazur
 Séjour golf sur la Côte d’Azur en groupe | Birdy Agent
 France · France
 Séjour golf sur la Côte d’Azur
@@ -1453,7 +1453,7 @@ Corse France   Bretagne France   Pays basque France
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/djerba
+## https://birdyagent.com/golf/djerba
 Séjour golf à Djerba en groupe | Birdy Agent
 Tunisie · Afrique
 Séjour golf à Djerba
@@ -1494,7 +1494,7 @@ Marrakech Maroc   Agadir Maroc   El Jadida Maroc   Tanger Maroc   Fès Maroc   M
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/dubai
+## https://birdyagent.com/golf/dubai
 Séjour golf à Dubaï en groupe | Birdy Agent
 Émirats arabes unis · Moyen-Orient et Asie
 Séjour golf à Dubaï
@@ -1535,7 +1535,7 @@ Thaïlande Thaïlande   Vietnam Vietnam   Cambodge Cambodge
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/east-lothian
+## https://birdyagent.com/golf/east-lothian
 Séjour golf dans l’East Lothian en groupe | Birdy Agent
 Écosse · Europe
 Séjour golf dans l’East Lothian
@@ -1577,7 +1577,7 @@ Saint-Andrews Écosse   Turnberry Écosse   Algarve Portugal   Lisbonne et Casca
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/el-jadida
+## https://birdyagent.com/golf/el-jadida
 Séjour golf à El Jadida en groupe | Birdy Agent
 Maroc · Afrique
 Séjour golf à El Jadida
@@ -1619,7 +1619,7 @@ Marrakech Maroc   Agadir Maroc   Tanger Maroc   Fès Maroc   Mer Rouge Égypte  
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/fes
+## https://birdyagent.com/golf/fes
 Séjour golf à Fès en groupe | Birdy Agent
 Maroc · Afrique
 Séjour golf à Fès
@@ -1659,7 +1659,7 @@ Marrakech Maroc   Agadir Maroc   El Jadida Maroc   Tanger Maroc   Mer Rouge Égy
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/floride
+## https://birdyagent.com/golf/floride
 Séjour golf en Floride en groupe | Birdy Agent
 États-Unis · Amérique du Nord
 Séjour golf en Floride
@@ -1701,7 +1701,7 @@ Californie États-Unis   Caroline du Sud États-Unis   Virginie États-Unis   Te
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/grece
+## https://birdyagent.com/golf/grece
 Séjour golf en Grèce en groupe | Birdy Agent
 Grèce · Europe
 Séjour golf en Grèce
@@ -1740,7 +1740,7 @@ Algarve Portugal   Lisbonne et Cascais Portugal   Açores Portugal   Catalogne E
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/hongrie
+## https://birdyagent.com/golf/hongrie
 Séjour golf en Hongrie en groupe | Birdy Agent
 Hongrie · Europe
 Séjour golf en Hongrie
@@ -1779,7 +1779,7 @@ Algarve Portugal   Lisbonne et Cascais Portugal   Açores Portugal   Catalogne E
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/ile-maurice
+## https://birdyagent.com/golf/ile-maurice
 Séjour golf à l’île Maurice en groupe | Birdy Agent
 Océan Indien · Océan Indien
 Séjour golf à l’île Maurice
@@ -1820,7 +1820,7 @@ La Réunion Océan Indien   Seychelles Océan Indien
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/irlande-du-nord
+## https://birdyagent.com/golf/irlande-du-nord
 Séjour golf en Irlande du Nord en groupe | Birdy Agent
 Royaume-Uni · Europe
 Séjour golf en Irlande du Nord
@@ -1862,7 +1862,7 @@ Irlande Irlande   Algarve Portugal   Lisbonne et Cascais Portugal   Açores Port
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/irlande
+## https://birdyagent.com/golf/irlande
 Séjour golf en Irlande en groupe | Birdy Agent
 Irlande · Europe
 Séjour golf en Irlande
@@ -1904,7 +1904,7 @@ Irlande du Nord Royaume-Uni   Algarve Portugal   Lisbonne et Cascais Portugal   
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/italie-du-nord
+## https://birdyagent.com/golf/italie-du-nord
 Séjour golf en Italie du Nord en groupe | Birdy Agent
 Italie · Europe
 Séjour golf en Italie du Nord
@@ -1944,7 +1944,7 @@ Sardaigne Italie   Sicile Italie   Algarve Portugal   Lisbonne et Cascais Portug
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/jamaique
+## https://birdyagent.com/golf/jamaique
 Séjour golf en Jamaïque en groupe | Birdy Agent
 Caraïbes · Caraïbes
 Séjour golf en Jamaïque
@@ -1985,7 +1985,7 @@ Bahamas Caraïbes   République dominicaine Caraïbes   Barbade Caraïbes
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/la-reunion
+## https://birdyagent.com/golf/la-reunion
 Séjour golf à La Réunion en groupe | Birdy Agent
 Océan Indien · Océan Indien
 Séjour golf à La Réunion
@@ -2026,7 +2026,7 @@ Autres destinations à découvrir
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/le-cap-et-garden-route
+## https://birdyagent.com/golf/le-cap-et-garden-route
 Séjour golf au Cap et sur la Garden Route | Birdy Agent
 Afrique du Sud · Afrique
 Séjour golf au Cap et sur la Garden Route
@@ -2065,7 +2065,7 @@ Marrakech Maroc   Agadir Maroc   El Jadida Maroc   Tanger Maroc   Fès Maroc   M
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/lisbonne-et-cascais
+## https://birdyagent.com/golf/lisbonne-et-cascais
 Séjour golf à Lisbonne et Cascais en groupe | Birdy Agent
 Portugal · Europe
 Séjour golf à Lisbonne et Cascais
@@ -2107,7 +2107,7 @@ Algarve Portugal   Açores Portugal   Catalogne Espagne   Marbella Espagne · An
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/majorque
+## https://birdyagent.com/golf/majorque
 Séjour golf à Majorque en groupe | Birdy Agent
 Espagne · Baléares · Europe
 Séjour golf à Majorque
@@ -2149,7 +2149,7 @@ Catalogne Espagne   Marbella Espagne · Andalousie   Canaries Espagne   Algarve 
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/marbella
+## https://birdyagent.com/golf/marbella
 Séjour golf à Marbella en groupe | Birdy Agent
 Espagne · Andalousie · Europe
 Séjour golf à Marbella
@@ -2191,7 +2191,7 @@ Catalogne Espagne   Majorque Espagne · Baléares   Canaries Espagne   Algarve P
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/marrakech
+## https://birdyagent.com/golf/marrakech
 Séjour golf à Marrakech en groupe | Birdy Agent
 Maroc · Afrique
 Séjour golf à Marrakech
@@ -2233,7 +2233,7 @@ Agadir Maroc   El Jadida Maroc   Tanger Maroc   Fès Maroc   Mer Rouge Égypte  
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/mer-rouge
+## https://birdyagent.com/golf/mer-rouge
 Séjour golf sur la mer Rouge en groupe | Birdy Agent
 Égypte · Afrique
 Séjour golf sur la mer Rouge
@@ -2274,7 +2274,7 @@ Marrakech Maroc   Agadir Maroc   El Jadida Maroc   Tanger Maroc   Fès Maroc   D
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/nouvelle-zelande
+## https://birdyagent.com/golf/nouvelle-zelande
 Séjour golf en Nouvelle-Zélande en groupe | Birdy Agent
 Océanie · Océanie
 Séjour golf en Nouvelle-Zélande
@@ -2315,7 +2315,7 @@ Australie Océanie
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/ontario
+## https://birdyagent.com/golf/ontario
 Séjour golf en Ontario en groupe | Birdy Agent
 Canada · Amérique du Nord
 Séjour golf en Ontario
@@ -2353,7 +2353,7 @@ Floride États-Unis   Californie États-Unis   Caroline du Sud États-Unis   Vir
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/pays-basque
+## https://birdyagent.com/golf/pays-basque
 Séjour golf au Pays basque en groupe | Birdy Agent
 France · France
 Séjour golf au Pays basque
@@ -2393,7 +2393,7 @@ Côte d’Azur France   Corse France   Bretagne France
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/punta-mita
+## https://birdyagent.com/golf/punta-mita
 Séjour golf à Punta Mita en groupe | Birdy Agent
 Mexique · Amérique du Nord
 Séjour golf à Punta Mita
@@ -2434,7 +2434,7 @@ Floride États-Unis   Californie États-Unis   Caroline du Sud États-Unis   Vir
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/quebec
+## https://birdyagent.com/golf/quebec
 Séjour golf au Québec en groupe | Birdy Agent
 Canada · Amérique du Nord
 Séjour golf au Québec
@@ -2473,7 +2473,7 @@ Floride États-Unis   Californie États-Unis   Caroline du Sud États-Unis   Vir
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/republique-dominicaine
+## https://birdyagent.com/golf/republique-dominicaine
 Séjour golf en République dominicaine en groupe | Birdy Agent
 Caraïbes · Caraïbes
 Séjour golf en République dominicaine
@@ -2514,7 +2514,7 @@ Bahamas Caraïbes   Jamaïque Caraïbes   Barbade Caraïbes
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/saint-andrews
+## https://birdyagent.com/golf/saint-andrews
 Séjour golf à Saint-Andrews en groupe | Birdy Agent
 Écosse · Europe
 Séjour golf à Saint-Andrews
@@ -2556,7 +2556,7 @@ East Lothian Écosse   Turnberry Écosse   Algarve Portugal   Lisbonne et Cascai
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/sardaigne
+## https://birdyagent.com/golf/sardaigne
 Séjour golf en Sardaigne en groupe | Birdy Agent
 Italie · Europe
 Séjour golf en Sardaigne
@@ -2596,7 +2596,7 @@ Italie du Nord Italie   Sicile Italie   Algarve Portugal   Lisbonne et Cascais P
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/seychelles
+## https://birdyagent.com/golf/seychelles
 Séjour golf aux Seychelles en groupe | Birdy Agent
 Océan Indien · Océan Indien
 Séjour golf aux Seychelles
@@ -2637,7 +2637,7 @@ Autres destinations à découvrir
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/sicile
+## https://birdyagent.com/golf/sicile
 Séjour golf en Sicile en groupe | Birdy Agent
 Italie · Europe
 Séjour golf en Sicile
@@ -2677,7 +2677,7 @@ Italie du Nord Italie   Sardaigne Italie   Algarve Portugal   Lisbonne et Cascai
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/sun-city-et-kruger
+## https://birdyagent.com/golf/sun-city-et-kruger
 Séjour golf à Sun City et au Kruger en groupe | Birdy Agent
 Afrique du Sud · Afrique
 Séjour golf à Sun City et au Kruger
@@ -2716,7 +2716,7 @@ Marrakech Maroc   Agadir Maroc   El Jadida Maroc   Tanger Maroc   Fès Maroc   M
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/tanger
+## https://birdyagent.com/golf/tanger
 Séjour golf à Tanger en groupe | Birdy Agent
 Maroc · Afrique
 Séjour golf à Tanger
@@ -2756,7 +2756,7 @@ Marrakech Maroc   Agadir Maroc   El Jadida Maroc   Fès Maroc   Mer Rouge Égypt
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/texas
+## https://birdyagent.com/golf/texas
 Séjour golf au Texas en groupe | Birdy Agent
 États-Unis · Amérique du Nord
 Séjour golf au Texas
@@ -2795,7 +2795,7 @@ Floride États-Unis   Californie États-Unis   Caroline du Sud États-Unis   Vir
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/thailande
+## https://birdyagent.com/golf/thailande
 Séjour golf en Thaïlande en groupe | Birdy Agent
 Thaïlande · Moyen-Orient et Asie
 Séjour golf en Thaïlande
@@ -2836,7 +2836,7 @@ Dubaï Émirats arabes unis   Vietnam Vietnam   Cambodge Cambodge
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/turnberry
+## https://birdyagent.com/golf/turnberry
 Séjour golf à Turnberry en groupe | Birdy Agent
 Écosse · Europe
 Séjour golf à Turnberry
@@ -2878,7 +2878,7 @@ Saint-Andrews Écosse   East Lothian Écosse   Algarve Portugal   Lisbonne et Ca
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/vietnam
+## https://birdyagent.com/golf/vietnam
 Séjour golf au Vietnam en groupe | Birdy Agent
 Vietnam · Moyen-Orient et Asie
 Séjour golf au Vietnam
@@ -2919,7 +2919,7 @@ Dubaï Émirats arabes unis   Thaïlande Thaïlande   Cambodge Cambodge
 Voir les 55 destinations
 WhatsApp
 
-## https://birdy-agent.pages.dev/golf/virginie
+## https://birdyagent.com/golf/virginie
 Séjour golf en Virginie en groupe | Birdy Agent
 États-Unis · Amérique du Nord
 Séjour golf en Virginie
@@ -2960,7 +2960,7 @@ WhatsApp
 
 # Birdy Golf : grandes villes
 
-## https://birdy-agent.pages.dev/parcours/aix-en-provence
+## https://birdyagent.com/parcours/aix-en-provence
 Golf autour de Aix-en-Provence : 6 parcours 18 trous
 Birdy Golf
 Golf autour de Aix-en-Provence
@@ -2984,7 +2984,7 @@ Golf d'Aix-en-Provence
 9 trous  Golf privé    Demander un départ  Site du golf       Golf Country Club de la Salette
 27 km   Marseille 11e Arrondissement (13) · Bouches-du-Rhône
 2 × 18 trous  Golf privé    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Aix-en-Provence ?
 Nous recensons 6 golfs avec au moins un parcours 18 trous à moins de 30 km de Aix-en-Provence, et 8 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -2997,7 +2997,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/annecy
+## https://birdyagent.com/parcours/annecy
 Golf autour de Annecy : 7 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Annecy
@@ -3027,7 +3027,7 @@ Golf du Belvedere
 9 trous  Golf privé    Demander un départ       Golf du Mont d'Arbois
 40 km   Megève (74) · Haute-Savoie
 18 trous  Green fee 65 à 89 €  Golf privé    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Annecy ?
 Nous recensons 7 golfs avec au moins un parcours 18 trous à moins de 40 km de Annecy, et 11 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3040,7 +3040,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/avignon
+## https://birdyagent.com/parcours/avignon
 Golf autour de Avignon : 7 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Avignon
@@ -3066,7 +3066,7 @@ Golf du Grand Avignon
 9 trous  Golf public    Demander un départ       Golf de Pont Royal en Provence
 40 km   Mallemort (13) · Bouches-du-Rhône
 18 trous  Golf privé    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Avignon ?
 Nous recensons 7 golfs avec au moins un parcours 18 trous à moins de 40 km de Avignon, et 9 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3079,7 +3079,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/biarritz
+## https://birdyagent.com/parcours/biarritz
 Golf autour de Biarritz : 9 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Biarritz
@@ -3107,7 +3107,7 @@ Golf d'Ilbarritz
 18 trous  Green fee 88 à 114 €  Golf associatif    Demander un départ  Site du golf       Golf de Seignosse
 27 km   Seignosse (40) · Landes
 18 trous  Golf privé    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Biarritz ?
 Nous recensons 9 golfs avec au moins un parcours 18 trous à moins de 30 km de Biarritz, et 10 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3120,7 +3120,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/bordeaux
+## https://birdyagent.com/parcours/bordeaux
 Golf autour de Bordeaux : 5 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Bordeaux
@@ -3140,7 +3140,7 @@ Golf International de Bordeaux Lac
 18 trous  Green fee 30 à 44 €  Golf associatif    Demander un départ  Site du golf       Golf des Aiguilles Vertes
 39 km   Lanton (33) · Gironde
 9 trous  Golf privé    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Bordeaux ?
 Nous recensons 5 golfs avec au moins un parcours 18 trous à moins de 40 km de Bordeaux, et 6 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3153,7 +3153,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/cannes
+## https://birdyagent.com/parcours/cannes
 Golf autour de Cannes : 14 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Cannes
@@ -3197,7 +3197,7 @@ Royal Mougins Golf Club
 18 trous  9 trous  Green fee 100 €  Golf privé    Demander un départ  Site du golf       Domaine Golf de Terre Blanche
 23 km   Tourrettes (83) · Var
 2 × 18 trous  Green fee 190 €  Golf privé    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Cannes ?
 Nous recensons 14 golfs avec au moins un parcours 18 trous à moins de 30 km de Cannes, et 18 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3210,7 +3210,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/clermont-ferrand
+## https://birdyagent.com/parcours/clermont-ferrand
 Golf autour de Clermont-Ferrand : 3 parcours 18 trous
 Birdy Golf
 Golf autour de Clermont-Ferrand
@@ -3228,7 +3228,7 @@ Golf de Royat-Charade
 9 trous  Golf privé    Demander un départ       Golf Vichy Forêt De Montpensier
 40 km   Serbannes (03) · Allier
 18 trous  Golf privé    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Clermont-Ferrand ?
 Nous recensons 3 golfs avec au moins un parcours 18 trous à moins de 40 km de Clermont-Ferrand, et 5 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3241,7 +3241,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/deauville
+## https://birdyagent.com/parcours/deauville
 Golf autour de Deauville : 10 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Deauville
@@ -3273,7 +3273,7 @@ Golf Hôtel Barrière de Deauville
 18 trous  Golf privé    Demander un départ       Golf d'Etretat
 40 km   Étretat (76) · Seine-Maritime
 18 trous  Green fee 68 à 105 €  Golf associatif    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Deauville ?
 Nous recensons 10 golfs avec au moins un parcours 18 trous à moins de 40 km de Deauville, et 12 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3286,7 +3286,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/dijon
+## https://birdyagent.com/parcours/dijon
 Golf autour de Dijon : 3 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Dijon
@@ -3304,7 +3304,7 @@ Golf de Quetigny - Grand Dijon
 9 trous  Golf privé    Demander un départ  Site du golf       Golf de Beaune-Levernois
 39 km   Levernois (21) · Côte-d'Or
 18 trous  9 trous  Golf privé    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Dijon ?
 Nous recensons 3 golfs avec au moins un parcours 18 trous à moins de 40 km de Dijon, et 5 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3317,7 +3317,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/grenoble
+## https://birdyagent.com/parcours/grenoble
 Golf autour de Grenoble : 3 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Grenoble
@@ -3339,7 +3339,7 @@ Golf Bluegreen Grenoble Seyssins
 9 trous  Golf public    Demander un départ  Site du golf       Golf des 2 alpes
 38 km   Les Deux Alpes (38) · Isère
 9 trous  Golf associatif    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Grenoble ?
 Nous recensons 3 golfs avec au moins un parcours 18 trous à moins de 40 km de Grenoble, et 7 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3352,7 +3352,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/
+## https://birdyagent.com/parcours/
 Réserver un 18 trous en France : 621 golfs | Birdy Agent
 Birdy Golf · Réserver un parcours en France
 Du clic au  tee , en un swing.
@@ -3377,7 +3377,7 @@ Joueurs  1  2  3  4  5  6  7  8
 Rechercher
 Indiquez un lieu pour voir les parcours.
 Voir plus de parcours
-Liste des parcours : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026. Un golf manque ou une information est fausse ? Appelez le 06 16 21 34 47.
+Liste des parcours : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026. Un golf manque ou une information est fausse ? Appelez le 06 16 21 34 47.
 Questions fréquentes
 Comment réserver un parcours de golf avec Birdy Agent ?
 Cherchez un golf par ville, département ou région, ou décrivez votre partie à Birdy. Choisissez le parcours, la date, le créneau et le nombre de joueurs, puis envoyez votre demande de départ. Un conseiller réserve auprès du golf et vous rappelle pour confirmer.
@@ -3396,7 +3396,7 @@ Golfs par région
 Nouvelle-Aquitaine 84 golfs   Auvergne-Rhône-Alpes 76 golfs   Île-de-France 74 golfs   Occitanie 57 golfs   Provence-Alpes-Côte d'Azur 57 golfs   Hauts-de-France 44 golfs   Normandie 43 golfs   Grand Est 39 golfs   Bretagne 37 golfs   Bourgogne-Franche-Comté 32 golfs   Pays de la Loire 32 golfs   Centre-Val de Loire 30 golfs   Corse 3 golfs   La Réunion 3 golfs   Guadeloupe 2 golfs   Nouvelle-Calédonie 2 golfs   Polynésie française 2 golfs   Guyane 1 golfs   Martinique 1 golfs   Mayotte 1 golfs   Wallis-et-Futuna 1 golfs
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/la-rochelle
+## https://birdyagent.com/parcours/la-rochelle
 Golf autour de La Rochelle : 2 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de La Rochelle
@@ -3414,7 +3414,7 @@ Golf de la Prée de la Rochelle
 9 trous  Golf associatif    Demander un départ       Golf de Port Bourgenay
 50 km   Talmont-Saint-Hilaire (85) · Vendée
 2 × 18 trous  Golf privé    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de La Rochelle ?
 Nous recensons 2 golfs avec au moins un parcours 18 trous à moins de 50 km de La Rochelle, et 5 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3427,7 +3427,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/le-touquet-paris-plage
+## https://birdyagent.com/parcours/le-touquet-paris-plage
 Golf autour de Le Touquet-Paris-Plage : 6 parcours 18 trous
 Birdy Golf
 Golf autour de Le Touquet-Paris-Plage
@@ -3447,7 +3447,7 @@ Golf du Touquet
 2 × 18 trous  Golf privé    Demander un départ       Golf de Wimereux
 31 km   Wimereux (62) · Pas-de-Calais
 18 trous  Green fee 50 à 95 €  Golf associatif    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Le Touquet-Paris-Plage ?
 Nous recensons 6 golfs avec au moins un parcours 18 trous à moins de 40 km de Le Touquet-Paris-Plage, et 6 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3460,7 +3460,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/lille
+## https://birdyagent.com/parcours/lille
 Golf autour de Lille : 8 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Lille
@@ -3492,7 +3492,7 @@ Hippodrome de Marcq en Baroeul
 18 trous  9 trous  Golf public    Demander un départ       Golf du Parc d’Olhain
 39 km   Fresnicourt-le-Dolmen (62) · Pas-de-Calais
 9 trous  Golf public    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Lille ?
 Nous recensons 8 golfs avec au moins un parcours 18 trous à moins de 40 km de Lille, et 12 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3505,7 +3505,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/lyon
+## https://birdyagent.com/parcours/lyon
 Golf autour de Lyon : 7 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Lyon
@@ -3529,7 +3529,7 @@ Golf de Lyon Chassieu
 18 trous  Green fee 63 €  Golf privé    Demander un départ  Site du golf       Golf des Trois Vallons Ugolf
 34 km   L'Isle-d'Abeau (38) · Isère
 9 trous  Golf public    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Lyon ?
 Nous recensons 7 golfs avec au moins un parcours 18 trous à moins de 40 km de Lyon, et 8 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3542,7 +3542,7 @@ Golf autour de Paris  Golf autour de Marseille  Golf autour de Bordeaux  Golf au
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/marseille
+## https://birdyagent.com/parcours/marseille
 Golf autour de Marseille : 7 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Marseille
@@ -3572,7 +3572,7 @@ Daily Golf de Marseille Borrely
 18 trous  9 trous  Golf privé    Demander un départ  Site du golf       Golf de la Sainte Baume
 35 km   Nans-les-Pins (83) · Var
 18 trous  Golf privé    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Marseille ?
 Nous recensons 7 golfs avec au moins un parcours 18 trous à moins de 40 km de Marseille, et 11 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3585,7 +3585,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Bordeaux  Golf autour 
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/montpellier
+## https://birdyagent.com/parcours/montpellier
 Golf autour de Montpellier : 4 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Montpellier
@@ -3601,7 +3601,7 @@ Golf Montpellier Fontcaude
 18 trous  9 trous  Golf privé    Demander un départ  Site du golf       Golf de la Grande Motte
 19 km   La Grande-Motte (34) · Hérault
 2 × 18 trous  Golf public    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Montpellier ?
 Nous recensons 4 golfs avec au moins un parcours 18 trous à moins de 40 km de Montpellier, et 4 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3614,7 +3614,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/nantes
+## https://birdyagent.com/parcours/nantes
 Golf autour de Nantes : 5 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Nantes
@@ -3636,7 +3636,7 @@ Golf Nantes Erdre
 18 trous  9 trous  Golf privé    Demander un départ       Golf de Savenay
 30 km   Savenay (44) · Loire-Atlantique
 18 trous  9 trous  Green fee 46 à 68 €  Golf privé    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Nantes ?
 Nous recensons 5 golfs avec au moins un parcours 18 trous à moins de 40 km de Nantes, et 7 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3649,7 +3649,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/nice
+## https://birdyagent.com/parcours/nice
 Golf autour de Nice : 12 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Nice
@@ -3687,7 +3687,7 @@ Golf De La Vanade
 18 trous  Golf privé    Demander un départ  Site du golf       Golf Old Course - CANNES MANDELIEU
 32 km   Mandelieu-la-Napoule (06) · Alpes-Maritimes
 18 trous  Green fee 150 €  Golf privé    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Nice ?
 Nous recensons 12 golfs avec au moins un parcours 18 trous à moins de 40 km de Nice, et 15 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3700,7 +3700,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/paris
+## https://birdyagent.com/parcours/paris
 Golf autour de Paris : 28 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Paris
@@ -3802,7 +3802,7 @@ Golf Parislongchamp
 18 trous  Golf privé    Demander un départ  Site du golf       Golf de l'Isle d'Adam
 30 km   L'Isle-Adam (95) · Val-d'Oise
 18 trous  Green fee 95 à 140 €  Golf privé    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Paris ?
 Nous recensons 28 golfs avec au moins un parcours 18 trous à moins de 30 km de Paris, et 47 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3815,7 +3815,7 @@ Golf autour de Lyon  Golf autour de Marseille  Golf autour de Bordeaux  Golf aut
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/reims
+## https://birdyagent.com/parcours/reims
 Golf autour de Reims : 4 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Reims
@@ -3833,7 +3833,7 @@ Golf de Reims Champagne
 18 trous  Green fee 58 à 70 €  Golf privé    Demander un départ  Site du golf       Golf de l'Ailette
 36 km   Cerny-en-Laonnois (02) · Aisne
 18 trous  9 trous  Green fee 30 à 78 €  Golf public    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Reims ?
 Nous recensons 4 golfs avec au moins un parcours 18 trous à moins de 40 km de Reims, et 5 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3846,7 +3846,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/rennes
+## https://birdyagent.com/parcours/rennes
 Golf autour de Rennes : 4 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Rennes
@@ -3864,7 +3864,7 @@ Golf de la Freslonnière
 18 trous  Golf privé    Demander un départ  Site du golf       Golf des Rochers Sévigné
 39 km   Vitré (35) · Ille-et-Vilaine
 18 trous  Golf privé    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Rennes ?
 Nous recensons 4 golfs avec au moins un parcours 18 trous à moins de 40 km de Rennes, et 5 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3877,7 +3877,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/rouen
+## https://birdyagent.com/parcours/rouen
 Golf autour de Rouen : 7 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Rouen
@@ -3907,7 +3907,7 @@ Golf de Rouen Mont-Saint-Aignan
 9 trous  Golf associatif    Demander un départ       Golf Evasion
 38 km   La Frénaye (76) · Seine-Maritime
 9 trous  Golf associatif    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Rouen ?
 Nous recensons 7 golfs avec au moins un parcours 18 trous à moins de 40 km de Rouen, et 11 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3920,7 +3920,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/strasbourg
+## https://birdyagent.com/parcours/strasbourg
 Golf autour de Strasbourg : 4 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Strasbourg
@@ -3938,7 +3938,7 @@ Golf du Fort
 18 trous  Golf privé    Demander un départ  Site du golf       Golf de Soufflenheim-Baden-baden
 30 km   Soufflenheim (67) · Bas-Rhin
 18 trous  9 trous  Golf privé    Demander un départ  Site du golf
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Strasbourg ?
 Nous recensons 4 golfs avec au moins un parcours 18 trous à moins de 40 km de Strasbourg, et 5 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3951,7 +3951,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/toulouse
+## https://birdyagent.com/parcours/toulouse
 Golf autour de Toulouse : 5 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Toulouse
@@ -3979,7 +3979,7 @@ Golf de Garonne
 18 trous  Green fee 50 à 85 €  Golf associatif    Demander un départ  Site du golf       Ugolf - Las Martines
 27 km   L'Isle-Jourdain (32) · Gers
 9 trous  Golf privé    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Toulouse ?
 Nous recensons 5 golfs avec au moins un parcours 18 trous à moins de 40 km de Toulouse, et 10 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).
@@ -3992,7 +3992,7 @@ Golf autour de Paris  Golf autour de Lyon  Golf autour de Marseille  Golf autour
 Envie de partir à l’étranger ? Nos 55 destinations de voyages golf
 WhatsApp
 
-## https://birdy-agent.pages.dev/parcours/tours
+## https://birdyagent.com/parcours/tours
 Golf autour de Tours : 4 parcours 18 trous | Birdy Agent
 Birdy Golf
 Golf autour de Tours
@@ -4010,7 +4010,7 @@ Golf de la Gloriette
 18 trous  Golf privé    Demander un départ       Golf de Fleuray - Amboise
 30 km   Cangey (37) · Indre-et-Loire
 9 trous  Golf associatif    Demander un départ
-Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 26/11/2026.
+Source : Recensement des équipements sportifs (ministère des Sports), licence ouverte, mise à jour le 17/12/2026.
 Questions fréquentes
 Combien y a-t-il de golfs 18 trous autour de Tours ?
 Nous recensons 4 golfs avec au moins un parcours 18 trous à moins de 40 km de Tours, et 5 golfs en comptant les parcours 9 trous (source : Recensement des équipements sportifs (ministère des Sports), licence ouverte).

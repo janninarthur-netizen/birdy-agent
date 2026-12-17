@@ -9,11 +9,11 @@ import glob
 import re
 from datetime import date
 
-SITE = "https://birdy-agent.pages.dev/"
+SITE = "https://birdyagent.com/"
 
 
 def propre(t):
-    # https://birdy-agent.pages.dev/x/index.html -> /x/ ; /x/y.html -> /x/y
+    # https://birdyagent.com/x/index.html -> /x/ ; /x/y.html -> /x/y
     t = re.sub(r'(https://birdy-agent\.pages\.dev/(?:[\w-]+/)*)index\.html', r'\1', t)
     t = re.sub(r'(https://birdy-agent\.pages\.dev/[\w/-]+)\.html', r'\1', t)
     # liens internes

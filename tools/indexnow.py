@@ -7,7 +7,7 @@ import re
 import subprocess
 
 CLE = "0fb86aa00955a67579e8ca2aa9b0e054"
-HOTE = "birdy-agent.pages.dev"
+HOTE = "birdyagent.com"
 urls = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf8").read())
 corps = {"host": HOTE, "key": CLE, "keyLocation": f"https://{HOTE}/{CLE}.txt", "urlList": urls}
 r = subprocess.run(["curl", "-s", "-m", "60", "-o", "/dev/null", "-w", "%{http_code}", "-X", "POST", "https://api.indexnow.org/indexnow",

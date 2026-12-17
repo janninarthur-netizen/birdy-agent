@@ -25,4 +25,4 @@ Disallow: /functions/
 Disallow: /api/
 Disallow: /suivi/
 
-Sitemap: https://birdy-agent.pages.dev/sitemap.xml
+Sitemap: https://birdyagent.com/sitemap.xml

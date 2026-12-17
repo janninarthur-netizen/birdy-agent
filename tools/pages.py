@@ -15,7 +15,7 @@ from urllib.parse import quote
 sys.path.insert(0, os.path.dirname(__file__))
 from seo_data import PREP, PAYS, PROFILS, TAGS, profils, pays_de  # noqa: E402
 
-SITE = "https://birdy-agent.pages.dev/"
+SITE = "https://birdyagent.com/"
 TEL = "06 16 21 34 47"
 WA = "https://wa.me/33616213447?text="
 REGIONS = [
