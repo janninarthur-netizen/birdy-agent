@@ -122,7 +122,8 @@ else if(/^\\/parcours\\//.test(p))m="je souhaite réserver un départ de golf.";
 else if(/^\\/cours\\//.test(p))m="je souhaite prendre un cours de golf.";
 else if(/^\\/debuter\\//.test(p))m="je souhaite débuter le golf.";
 else if(/^Séjour golf /.test(t))m="je souhaite organiser un séjour golf "+t.slice(12)+".";
-if(m)a.href="https://wa.me/33616213447?text="+encodeURIComponent("Bonjour Birdy Agent, "+m);})();"""
+if(m)a.href="https://wa.me/33616213447?text="+encodeURIComponent("Bonjour Birdy Agent, "+m);
+var c=document.getElementById("ha-chat");if(c&&"IntersectionObserver"in window)new IntersectionObserver(function(e){a.classList.toggle("wa-on",!e[0].isIntersecting)}).observe(c);})();"""
 
 
 def foot():
