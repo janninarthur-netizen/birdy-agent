@@ -41,14 +41,14 @@ export const Conversation: React.FC<{duree: number}> = ({duree}) => {
   const {fps} = useVideoConfig();
   const t = s(f, fps);
   const question = 'Un 18 trous autour de Lyon dimanche matin ?';
-  const nq = Math.floor(interpolate(t, [1.1, 2.6], [0, question.length], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
+  const nq = Math.floor(interpolate(t, [1.4, 3.4], [0, question.length], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
   const reponse = 'Je vous montre les golfs autour de Lyon et je prépare votre demande de départ.';
-  const tape = t > 2.9 && t < 3.6;
-  const nr = Math.floor(interpolate(t, [3.6, 5.0], [0, reponse.length], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
+  const tape = t > 3.7 && t < 4.7;
+  const nr = Math.floor(interpolate(t, [4.7, 6.9], [0, reponse.length], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
   const carte = useEntree(0.5, 60);
   return (
     <AbsoluteFill>
-      <Photo src="green-coucher-soleil.webp" duree={duree} voile={0.55} />
+      <Photo src="golfeur-lumiere.webp" duree={duree} voile={0.55} position="40% center" />
       <AbsoluteFill style={{...centre, justifyContent: 'flex-start', paddingTop: 230}}>
         <div style={{...useEntree(0.1), font: `700 96px/1.02 ${F.display}`, color: C.blanc}}>Écrivez à Birdy,</div>
         <div style={{...useEntree(0.3), font: `italic 700 96px/1.02 ${F.display}`, color: C.sauge, marginTop: 8}}>comme à un ami golfeur.</div>
@@ -64,7 +64,7 @@ export const Conversation: React.FC<{duree: number}> = ({duree}) => {
           {tape && <Bulle de="birdy" style={{letterSpacing: '.3em'}}>{'•••'.slice(0, 1 + (Math.floor(f / 6) % 3))}</Bulle>}
           {nr > 0 && <Bulle de="birdy">{reponse.slice(0, nr)}</Bulle>}
         </div>
-        <div style={{...useEntree(4.9), marginTop: 44, font: `500 36px/1.4 ${F.body}`, color: C.menthe}}>Un conseiller confirme l’horaire et le prix.</div>
+        <div style={{...useEntree(7.2), marginTop: 44, font: `500 36px/1.4 ${F.body}`, color: C.menthe}}>Un conseiller confirme l’horaire et le prix.</div>
       </AbsoluteFill>
     </AbsoluteFill>
   );
@@ -74,10 +74,10 @@ export const Conversation: React.FC<{duree: number}> = ({duree}) => {
 export const Parcours: React.FC<{duree: number}> = ({duree}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const n = Math.round(interpolate(f, [0.5 * fps, 2.2 * fps], [0, 621], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)}));
+  const n = Math.round(interpolate(f, [0.6 * fps, 2.8 * fps], [0, 621], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)}));
   return (
     <AbsoluteFill>
-      <Photo src="6573665-1600.webp" duree={duree} voile={0.5} />
+      <Photo src="parcours-golf.webp" duree={duree} voile={0.5} />
       <AbsoluteFill style={centre}>
         <Etiquette>Réserver un parcours</Etiquette>
         <div style={{...useEntree(0.3), marginTop: 60, font: `700 300px/0.9 ${F.display}`, color: C.blanc, fontVariantNumeric: 'tabular-nums'}}>{n}</div>
@@ -92,10 +92,10 @@ export const Parcours: React.FC<{duree: number}> = ({duree}) => {
 
 /* 4. Voyages : diaporama de destinations */
 const DESTS: [string, string, string][] = [
-  ['18141984-1600.webp', 'Algarve', 'Portugal'],
-  ['30142699-1600.webp', 'Marrakech', 'Maroc'],
-  ['17937827-1600.webp', 'Île Maurice', 'Océan Indien'],
-  ['14504325-1600.webp', 'Côte d’Azur', 'France'],
+  ['algarve.webp', 'Algarve', 'Portugal'],
+  ['marrakech.webp', 'Marrakech', 'Maroc'],
+  ['ile-maurice.webp', 'Île Maurice', 'Océan Indien'],
+  ['cote-azur.webp', 'Côte d’Azur', 'France'],
 ];
 export const Voyages: React.FC<{duree: number}> = ({duree}) => {
   const f = useCurrentFrame();
@@ -161,7 +161,7 @@ export const Cours: React.FC<{duree: number}> = ({duree}) => {
   const types = ['Initiation', 'Cours individuels', 'Stages', 'Parcours accompagné', 'Analyse vidéo', 'Trackman'];
   return (
     <AbsoluteFill>
-      <Photo src="green-coucher-soleil.webp" duree={duree} voile={0.62} position="60% center" />
+      <Photo src="golfeur-swing.webp" duree={duree} voile={0.72} position="70% center" />
       <AbsoluteFill style={centre}>
         <Etiquette>Cours avec un pro</Etiquette>
         <div style={{...useEntree(0.25), marginTop: 50, font: `700 120px/1 ${F.display}`, color: C.blanc}}>Le bon pro,</div>

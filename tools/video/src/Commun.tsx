@@ -2,11 +2,14 @@ import React from 'react';
 import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
 import {C, F} from './theme';
 
+/** Ralentit toutes les apparitions (1 = rythme d'origine). */
+export const RYTHME = 1.3;
+
 /** Apparition douce : monte de 40 px et devient opaque, avec un retard en secondes. */
 export const useEntree = (retard = 0, distance = 40) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const p = spring({frame: f - retard * fps, fps, config: {damping: 200, mass: 0.9}});
+  const p = spring({frame: f - retard * RYTHME * fps, fps, config: {damping: 200, mass: 0.9}});
   return {opacity: p, transform: `translateY(${(1 - p) * distance}px)`};
 };
 

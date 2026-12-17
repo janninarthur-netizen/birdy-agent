@@ -1,6 +1,6 @@
 # Vidéo de lancement Birdy Agent (Remotion)
 
-Vidéo verticale 1080x1920, 30 i/s, environ 44 s, sans musique.
+Vidéo verticale 1080x1920, 30 i/s, environ 59 s, sans musique.
 
 ```bash
 cd tools/video

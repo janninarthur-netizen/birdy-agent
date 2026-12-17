@@ -9,8 +9,8 @@ const FONDU = 12; // chevauchement entre deux scènes (images)
 
 // Durée de chaque scène en secondes
 const PLAN: [string, number][] = [
-  ['ouverture', 4.6], ['conversation', 6.6], ['parcours', 5.4], ['voyages', 7.2],
-  ['debuter', 5.0], ['cours', 5.4], ['etapes', 6.0], ['fin', 6.4],
+  ['ouverture', 5.0], ['conversation', 10.0], ['parcours', 7.0], ['voyages', 10.0],
+  ['debuter', 7.0], ['cours', 7.0], ['etapes', 8.0], ['fin', 7.5],
 ];
 const images = PLAN.map(([, d]) => Math.round(d * FPS));
 const debuts = images.map((_, i) => images.slice(0, i).reduce((a, b) => a + b - FONDU, 0));
