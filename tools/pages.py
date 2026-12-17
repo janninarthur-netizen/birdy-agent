@@ -304,6 +304,13 @@ def page_pays(p, D):
     first = next((d for d in items if d["photo"]), None)
     img = photo_abs(first["photo"]) if first else SITE + "og.jpg"
     guides = {}
+    GUIDE_PAYS = {"espagne": ("voyage-golf-espagne", "Voyage golf en Espagne"), "maroc": ("sejour-golf-maroc", "Séjour golf au Maroc"),
+                  "ecosse": ("voyage-golf-ecosse-irlande", "Voyage golf en Écosse et en Irlande"),
+                  "irlande": ("voyage-golf-ecosse-irlande", "Voyage golf en Écosse et en Irlande"),
+                  "france": ("week-end-golf-france", "Week-end golf en France"),
+                  "portugal": ("week-end-golf-entre-amis-portugal", "Week-end golf entre amis au Portugal")}
+    if s in GUIDE_PAYS:
+        guides[GUIDE_PAYS[s][0]] = GUIDE_PAYS[s][1]
     for d in items:
         for k in profils(d):
             lab, g = PROFILS[k]

@@ -308,6 +308,347 @@ GUIDES = [
         ],
         "liens": ["Algarve", "Marbella", "Marrakech", "Agadir", "Belek"],
     },
+    {
+        "slug": "voyage-golf-espagne",
+        "titre": "Voyage golf en Espagne : Costa del Sol, Catalogne, Majorque",
+        "h1": "Un voyage golf en Espagne",
+        "court": "Voyage golf en Espagne",
+        "desc": "Organiser un voyage golf en Espagne en groupe : Marbella et la Costa del Sol, la Catalogne, Majorque ou les Canaries. "
+                "Où jouer, quand partir et comment tout réserver.",
+        "lead": "Plusieurs centaines de parcours, du soleil, des vols courts depuis la France et des soirées animées : "
+                "l’Espagne est l’une des grandes destinations golf d’Europe.",
+        "photo": DEST["Marbella"]["photo"] or DEST["Catalogne"]["photo"],
+        "dest": "Marbella",
+        "wa": "Bonjour Birdy Agent, nous aimerions organiser un voyage golf en Espagne.",
+        "sections": [
+            ("Où jouer au golf en Espagne ?", "duo", [
+                ("Marbella et la Costa del Sol", "La plus forte concentration de parcours du pays, entre mer et montagne. "
+                                                 "Idéal pour enchaîner plusieurs parcours sans longs trajets.", "/golf/marbella.html"),
+                ("Catalogne", "Barcelone et la Costa Brava, à environ 1 h 45 de vol de Paris. Le golf le jour, la ville le soir.",
+                 "/golf/catalogne.html"),
+                ("Majorque", "Une île, des parcours variés et la mer partout : parfait pour un groupe qui veut aussi en profiter.",
+                 "/golf/majorque.html"),
+                ("Canaries", "Le soleil toute l’année, au large de l’Afrique : la bonne idée quand il fait gris en France.",
+                 "/golf/canaries.html"),
+            ]),
+            ("Pourquoi l’Espagne plaît autant aux groupes", "ul", [
+                "Des vols courts et nombreux depuis la plupart des aéroports français.",
+                "Beaucoup de parcours proches les uns des autres : moins de route, plus de golf.",
+                "Un climat doux au printemps, à l’automne et, dans le sud, une grande partie de l’hiver.",
+                "Des soirées faciles : tapas, terrasses et bord de mer.",
+            ]),
+            ("Le séjour type : 4 jours, 3 nuits", "ol", [
+                "<b>Jour 1</b> : vol le matin, transfert, 9 trous ou practice l’après-midi, dîner de groupe.",
+                "<b>Jour 2</b> : un premier 18 trous, déjeuner au club-house, après-midi libre.",
+                "<b>Jour 3</b> : un second parcours, puis la soirée la plus festive du séjour.",
+                "<b>Jour 4</b> : un dernier parcours tôt le matin selon l’horaire du vol, puis retour.",
+            ]),
+            ("Quand partir ?", "p", [
+                "Le printemps et l’automne sont les meilleures périodes pour jouer partout en Espagne. "
+                "En hiver, privilégiez la Costa del Sol et les Canaries, plus douces. En été, il fait chaud dans le sud : on joue tôt le matin.",
+            ]),
+            ("Combien ça coûte ?", "p", [
+                "Le budget dépend de l’hôtel, du nombre de parcours, des dates et des vols. "
+                "Nous demandons les vrais tarifs aux hôtels et aux golfs pour votre groupe, puis nous vous envoyons une proposition détaillée, sans engagement.",
+            ]),
+        ],
+        "faq": [
+            ("Quelle région choisir pour un premier voyage golf en Espagne ?",
+             "Pour enchaîner les parcours, la Costa del Sol autour de Marbella. Pour mêler golf et ville, la Catalogne. "
+             "Pour le soleil en hiver, les Canaries. Dites-nous ce que vous aimez, nous vous conseillons."),
+            ("Faut-il louer une voiture ?",
+             "Ce n’est pas obligatoire : nous pouvons prévoir des transferts entre l’aéroport, l’hôtel et les golfs pour tout le groupe."),
+            ("Vous vous occupez aussi des vols ?",
+             "Oui, si vous le souhaitez. Vous pouvez aussi réserver vos vols vous-mêmes : nous organisons le reste."),
+            ("On n’a pas tous le même niveau, c’est un problème ?",
+             "Non. Nous choisissons des parcours adaptés à tout le groupe et pouvons prévoir des cours pour les débutants."),
+        ],
+        "liens": ["Marbella", "Catalogne", "Majorque", "Canaries", "Algarve"],
+    },
+    {
+        "slug": "sejour-golf-maroc",
+        "titre": "Séjour golf au Maroc : Marrakech, Agadir ou El Jadida ?",
+        "h1": "Un séjour golf au Maroc",
+        "court": "Séjour golf au Maroc",
+        "desc": "Organiser un séjour golf au Maroc en groupe : Marrakech, Agadir, El Jadida, Tanger ou Fès. "
+                "Où jouer, quand partir et comment préparer le voyage.",
+        "lead": "Des parcours verts au pied de l’Atlas, d’autres face à l’Atlantique, du soleil une grande partie de l’année "
+                "et environ 3 h 30 de vol depuis Paris : le Maroc est une destination golf idéale pour un groupe.",
+        "photo": DEST["Marrakech"]["photo"] or DEST["Agadir"]["photo"],
+        "dest": "Marrakech",
+        "wa": "Bonjour Birdy Agent, nous aimerions organiser un séjour golf au Maroc.",
+        "sections": [
+            ("Où jouer au golf au Maroc ?", "duo", [
+                ("Marrakech", "Des parcours entre palmeraie et Atlas, la médina et ses riads le soir. La destination golf la plus demandée du pays.",
+                 "/golf/marrakech.html"),
+                ("Agadir", "Le golf au bord de l’Atlantique, sous le soleil du sud marocain, avec la plage à côté.", "/golf/agadir.html"),
+                ("El Jadida", "Des parcours face à l’océan, au sud de Casablanca, pour un séjour au calme.", "/golf/el-jadida.html"),
+                ("Tanger et Fès", "Le nord du pays : Tanger entre Méditerranée et Atlantique, Fès et sa médina historique.",
+                 "/golf/tanger.html"),
+            ]),
+            ("Pourquoi le Maroc pour un séjour golf", "ul", [
+                "Du soleil quand il fait froid en France, de l’automne au printemps.",
+                "Des vols directs depuis de nombreuses villes françaises.",
+                "Des resorts qui accueillent facilement les groupes, golf et hôtel au même endroit.",
+                "Une vraie expérience en dehors du golf : médinas, souks, cuisine, hammam.",
+            ]),
+            ("Le séjour type : 5 jours, 4 nuits", "ol", [
+                "<b>Jour 1</b> : vol, transfert, installation, dîner de groupe.",
+                "<b>Jours 2 à 4</b> : un parcours par jour le matin, après-midi libre (piscine, médina, hammam).",
+                "<b>Jour 5</b> : matinée libre ou dernier 9 trous, puis vol retour.",
+            ]),
+            ("Quand partir ?", "p", [
+                "L’automne, l’hiver et le printemps sont les meilleures saisons. "
+                "En été, il fait très chaud, surtout à Marrakech : on joue tôt le matin, ou on préfère la côte atlantique.",
+            ]),
+            ("Avant de partir", "p", [
+                "Prévoyez un passeport en cours de validité et vérifiez les formalités à jour sur le site diplomatie.gouv.fr. "
+                "Nous vous rappelons les points pratiques au moment de la proposition.",
+            ]),
+        ],
+        "faq": [
+            ("Marrakech ou Agadir pour un séjour golf ?",
+             "Marrakech pour l’ambiance, la médina et la variété des parcours. Agadir pour l’océan, la plage et un séjour plus reposant. "
+             "Nous vous aidons à choisir selon votre groupe."),
+            ("Combien coûte un séjour golf au Maroc ?",
+             "Le prix dépend de l’hôtel, du nombre de parcours, des dates et des vols. "
+             "Nous demandons les vrais tarifs pour votre groupe et vous envoyons une proposition détaillée, sans engagement."),
+            ("Peut-on venir avec des non-golfeurs ?",
+             "Oui : spa, hammam, piscine, visite des médinas et excursions occupent très bien ceux qui ne jouent pas."),
+            ("Vous vous occupez aussi des vols ?",
+             "Oui, si vous le souhaitez. Vous pouvez aussi réserver vos vols vous-mêmes : nous organisons le reste."),
+        ],
+        "liens": ["Marrakech", "Agadir", "El Jadida", "Tanger", "Fès"],
+    },
+    {
+        "slug": "voyage-golf-ecosse-irlande",
+        "titre": "Voyage golf en Écosse et en Irlande : jouer les links",
+        "h1": "Un voyage golf en Écosse et en Irlande",
+        "court": "Voyage golf en Écosse et en Irlande",
+        "desc": "Organiser un voyage golf en Écosse ou en Irlande en groupe : Saint-Andrews, East Lothian, Turnberry, Irlande et Irlande du Nord. "
+                "Les links, la saison, le séjour type.",
+        "lead": "Le vent, les dunes, les bunkers profonds et un pub après la partie : jouer les links d’Écosse et d’Irlande, "
+                "là où le golf est né, est un voyage que tout golfeur rêve de faire une fois.",
+        "photo": DEST["Saint-Andrews"]["photo"] or DEST["Irlande"]["photo"],
+        "dest": "Saint-Andrews",
+        "wa": "Bonjour Birdy Agent, nous aimerions organiser un voyage golf en Écosse ou en Irlande.",
+        "sections": [
+            ("C’est quoi, un links ?", "p", [
+                "Un links est un parcours tracé en bord de mer, sur des dunes de sable. Peu d’arbres, beaucoup de vent, "
+                "des balles qui roulent loin : on y joue un golf différent, plus près du sol, et chaque journée est unique selon la météo.",
+            ]),
+            ("Où partir ?", "duo", [
+                ("Saint-Andrews", "Le berceau du golf, l’Old Course et les links de la côte est de l’Écosse.", "/golf/saint-andrews.html"),
+                ("East Lothian", "À l’est d’Édimbourg, une côte qui aligne les links historiques.", "/golf/east-lothian.html"),
+                ("Turnberry", "Sur la côte ouest de l’Écosse, des links face à la mer et au phare.", "/golf/turnberry.html"),
+                ("Irlande et Irlande du Nord", "Druids Glen, The K Club, hôte de la Ryder Cup 2006, et les links de la côte nord.",
+                 "/golf/irlande.html"),
+            ]),
+            ("Le voyage type : 5 jours, 4 nuits", "ol", [
+                "<b>Jour 1</b> : vol vers Édimbourg, Glasgow, Dublin ou Belfast, transfert, premier dîner.",
+                "<b>Jours 2 à 4</b> : un links par jour, déjeuner au club-house, soirée au pub.",
+                "<b>Jour 5</b> : un dernier parcours ou une visite (distillerie, vieille ville), puis vol retour.",
+            ]),
+            ("Quand partir ?", "p", [
+                "De mai à septembre : les journées sont longues et la météo plus clémente. "
+                "Prévoyez quand même la tenue de pluie et le coupe-vent : c’est aussi ça, le golf des links.",
+                "Certains parcours mythiques sont très demandés et ont leurs propres règles de réservation : "
+                "pour un groupe, il faut s’y prendre plusieurs mois à l’avance.",
+            ]),
+        ],
+        "faq": [
+            ("Faut-il un index pour jouer les links célèbres ?",
+             "Certains parcours demandent un index maximum ou un certificat de handicap. Nous vérifions les conditions de chaque golf avant de vous proposer le programme."),
+            ("Peut-on jouer l’Old Course de Saint-Andrews ?",
+             "C’est possible, mais les départs sont très demandés et soumis à des règles particulières. Nous vous expliquons les options au moment de la demande."),
+            ("Écosse ou Irlande pour un premier voyage ?",
+             "Les deux sont magnifiques. L’Écosse pour l’histoire du golf, l’Irlande pour l’accueil et les grands parcours. Nous vous aidons à choisir."),
+            ("Combien coûte un voyage golf en Écosse ou en Irlande ?",
+             "Le prix dépend des parcours choisis, de l’hôtel, des dates et des vols. Nous demandons les vrais tarifs pour votre groupe, sans engagement."),
+        ],
+        "liens": ["Saint-Andrews", "East Lothian", "Turnberry", "Irlande", "Irlande du Nord"],
+    },
+    {
+        "slug": "week-end-golf-france",
+        "titre": "Week-end golf en France : où partir en groupe ?",
+        "h1": "Un week-end golf en France",
+        "court": "Week-end golf en France",
+        "desc": "Où partir pour un week-end golf en France en groupe : Pays basque, Bretagne, Côte d’Azur, Corse, Normandie… "
+                "Destinations, programme type et réservation.",
+        "lead": "Pas besoin de prendre l’avion pour un beau week-end golf : la France compte des centaines de parcours, "
+                "de l’océan à la Méditerranée, souvent à quelques heures de train ou de voiture.",
+        "photo": DEST["Pays basque"]["photo"] or DEST["Côte d’Azur"]["photo"],
+        "dest": "Pays basque",
+        "wa": "Bonjour Birdy Agent, nous aimerions organiser un week-end golf en France.",
+        "sections": [
+            ("Quatre destinations pour un séjour golf", "duo", [
+                ("Pays basque", "Chiberta, Arcangues, Hossegor et les parcours des Landes, entre océan et montagne.", "/golf/pays-basque.html"),
+                ("Bretagne", "Saint-Malo et Dinard, l’un des plus anciens golfs de France, face à la mer.", "/golf/bretagne.html"),
+                ("Côte d’Azur", "Le golf avec vue sur la Méditerranée, et la douceur du climat une grande partie de l’année.",
+                 "/golf/cote-dazur.html"),
+                ("Corse", "Des parcours spectaculaires face à la mer, pour un séjour qui sort de l’ordinaire.", "/golf/corse.html"),
+            ]),
+            ("Ou tout près de chez vous", "ul", [
+                "Un week-end en Normandie : <a href=\"/parcours/deauville.html\">les golfs autour de Deauville</a>.",
+                "Sur la Côte d’Opale : <a href=\"/parcours/le-touquet-paris-plage.html\">les golfs autour du Touquet</a>.",
+                "Près de Paris : <a href=\"/parcours/chantilly.html\">les golfs autour de Chantilly</a> et <a href=\"/parcours/fontainebleau.html\">de Fontainebleau</a>.",
+                "Sur la côte atlantique : <a href=\"/parcours/arcachon.html\">les golfs autour d’Arcachon</a> et <a href=\"/parcours/la-baule-escoublac.html\">de La Baule</a>.",
+                "À la montagne : <a href=\"/parcours/annecy.html\">les golfs autour d’Annecy</a> et <a href=\"/parcours/megeve.html\">de Megève</a>.",
+            ]),
+            ("Le week-end type : 3 jours, 2 nuits", "ol", [
+                "<b>Vendredi</b> : arrivée en train ou en voiture, 9 trous ou practice l’après-midi, dîner tous ensemble.",
+                "<b>Samedi</b> : 18 trous le matin, déjeuner au club-house, second parcours ou balade l’après-midi.",
+                "<b>Dimanche</b> : un dernier parcours le matin, puis retour.",
+            ]),
+            ("Juste un départ, sans hôtel ?", "p", [
+                "Si vous voulez seulement jouer une partie près de chez vous, réservez un départ sur l’un des 621 golfs de France "
+                "dans notre rubrique Réserver un parcours : un conseiller réserve auprès du golf et vous confirme l’horaire.",
+            ]),
+        ],
+        "faq": [
+            ("Quelle est la meilleure région pour un week-end golf en France ?",
+             "Tout dépend d’où vous partez et de la saison. Le Pays basque et la Bretagne pour l’océan, la Côte d’Azur et la Corse pour le soleil. "
+             "Dites-nous d’où vous partez, nous vous proposons les options les plus pratiques."),
+            ("Vous réservez aussi l’hôtel ?",
+             "Oui : pour un week-end, nous organisons l’hôtel, les parcours et les dîners pour tout le groupe."),
+            ("Peut-on simplement réserver un green fee ?",
+             "Oui, depuis la rubrique Réserver un parcours. Vous envoyez une demande de départ gratuite, un conseiller vous confirme l’horaire et le prix."),
+            ("Combien coûte un week-end golf en France ?",
+             "Le prix dépend de l’hôtel, du nombre de parcours et des dates. Nous demandons les vrais tarifs pour votre groupe, sans engagement."),
+        ],
+        "liens": ["Pays basque", "Bretagne", "Côte d’Azur", "Corse"],
+    },
+    {
+        "slug": "voyage-golf-pas-cher",
+        "titre": "Voyage golf pas cher : 8 astuces pour réduire le budget",
+        "h1": "Un voyage golf sans exploser le budget",
+        "court": "Voyage golf pas cher",
+        "desc": "Comment organiser un voyage golf pas cher en groupe : dates, destination, vols, hôtel, green fees, transport. "
+                "Huit astuces concrètes pour payer moins sans sacrifier le golf.",
+        "lead": "Un beau voyage golf n’est pas forcément hors de prix. Les dates, la destination et quelques bons réflexes "
+                "font souvent plus de différence que l’hôtel lui-même.",
+        "photo": DEST["Algarve"]["photo"],
+        "dest": "Algarve",
+        "wa": "Bonjour Birdy Agent, nous cherchons un voyage golf avec un budget maîtrisé.",
+        "sections": [
+            ("8 astuces pour payer moins", "ol", [
+                "<b>Décalez vos dates.</b> En dehors des vacances scolaires et des week-ends les plus demandés, hôtels et golfs sont souvent moins chers.",
+                "<b>Partez en semaine.</b> Beaucoup de golfs pratiquent des tarifs plus doux du lundi au jeudi.",
+                "<b>Restez sur un vol court.</b> Portugal, Espagne ou Maroc : les vols coûtent moins cher et trois jours suffisent.",
+                "<b>Réservez tôt.</b> Pour un groupe, les meilleures options partent en premier, surtout au printemps et à l’automne.",
+                "<b>Choisissez un hôtel proche des golfs.</b> Moins de transferts, moins de frais, plus de temps pour jouer.",
+                "<b>Groupez les parcours.</b> Les forfaits de plusieurs green fees ou les tarifs de groupe reviennent souvent moins cher que des parcours au coup par coup.",
+                "<b>Comparez clubs en soute et location.</b> Selon la compagnie, le bagage golf peut coûter plus cher que la location sur place.",
+                "<b>Ajustez le nombre de parcours.</b> Un 9 trous le jour de l’arrivée ou une demi-journée libre allègent la note sans gâcher le séjour.",
+            ]),
+            ("Les destinations où le budget va le plus loin", "ul", [
+                "<a href=\"/golf/algarve.html\">L’Algarve</a> et <a href=\"/golf/lisbonne-et-cascais.html\">Lisbonne</a> : beaucoup de parcours, vols courts et fréquents.",
+                "<a href=\"/golf/marbella.html\">La Costa del Sol</a> et <a href=\"/golf/catalogne.html\">la Catalogne</a> : du choix pour tous les budgets.",
+                "<a href=\"/golf/marrakech.html\">Marrakech</a> et <a href=\"/golf/agadir.html\">Agadir</a> : des resorts qui accueillent facilement les groupes.",
+                "<a href=\"/guides/week-end-golf-france.html\">Un week-end golf en France</a> : pas d’avion, juste le train ou la voiture.",
+            ]),
+            ("Comment nous vous aidons", "p", [
+                "Donnez-nous votre budget par personne dès la demande. Nous demandons les vrais tarifs aux hôtels et aux golfs, "
+                "puis nous vous proposons le meilleur compromis pour votre groupe, sans engagement. Vous comparez, vous décidez.",
+            ]),
+        ],
+        "faq": [
+            ("Quelle est la destination golf la moins chère depuis la France ?",
+             "Tout dépend des dates, de la taille du groupe et du niveau d’hôtel. Les destinations proches (Portugal, Espagne, Maroc, France) "
+             "limitent le prix des vols. Nous comparons pour vous selon votre budget."),
+            ("Peut-on indiquer un budget maximum ?",
+             "Oui, et c’est même conseillé : indiquez votre budget par personne dans la demande, nous construisons la proposition autour."),
+            ("Un séjour tout compris revient-il moins cher ?",
+             "Souvent plus simple, pas toujours moins cher. Nous vous montrons ce qui est inclus pour que vous puissiez comparer."),
+        ],
+        "liens": ["Algarve", "Lisbonne et Cascais", "Marbella", "Catalogne", "Marrakech", "Agadir"],
+    },
+    {
+        "slug": "voyage-golf-bout-du-monde",
+        "titre": "Voyage golf au bout du monde : île Maurice, Thaïlande, Floride…",
+        "h1": "Un voyage golf au bout du monde",
+        "court": "Voyage golf au bout du monde",
+        "desc": "Organiser un voyage golf lointain en groupe : île Maurice, Thaïlande, Vietnam, Floride, Dubaï, Afrique du Sud, Caraïbes. "
+                "Où partir, combien de temps, quand.",
+        "lead": "Une semaine ou plus, des parcours au bord des lagons, entre les rizières ou sous le soleil de Floride : "
+                "le voyage golf d’une vie se prépare avec soin.",
+        "photo": DEST["Île Maurice"]["photo"] or DEST["Thaïlande"]["photo"],
+        "dest": "Île Maurice",
+        "wa": "Bonjour Birdy Agent, nous rêvons d’un voyage golf au bout du monde.",
+        "sections": [
+            ("Où partir ?", "duo", [
+                ("Île Maurice", "Neuf parcours de 18 trous entre lagon et montagnes, dont Anahita, Tamarina et le Paradis.", "/golf/ile-maurice.html"),
+                ("Thaïlande", "Des circuits golf avec chauffeur privé, des parcours variés et une cuisine qui fait voyager.", "/golf/thailande.html"),
+                ("Floride", "La destination golf phare des États-Unis, avec des parcours à perte de vue.", "/golf/floride.html"),
+                ("Le Cap et la Garden Route", "Des parcours entre océan et montagnes, à combiner avec un safari.",
+                 "/golf/le-cap-et-garden-route.html"),
+            ]),
+            ("D’autres idées", "ul", [
+                "<a href=\"/golf/dubai.html\">Dubaï</a> : des parcours spectaculaires au milieu du désert, à environ 6 h 30 de vol.",
+                "<a href=\"/golf/vietnam.html\">Le Vietnam</a> et <a href=\"/golf/cambodge.html\">le Cambodge</a> : golf et découverte en Asie du Sud-Est.",
+                "<a href=\"/golf/la-reunion.html\">La Réunion</a> et <a href=\"/golf/seychelles.html\">les Seychelles</a> : l’océan Indien autrement.",
+                "Les Caraïbes : <a href=\"/golf/republique-dominicaine.html\">République dominicaine</a>, <a href=\"/golf/bahamas.html\">Bahamas</a>, <a href=\"/golf/barbade.html\">Barbade</a>.",
+                "Le Mexique : <a href=\"/golf/cancun.html\">Cancún</a> et <a href=\"/golf/punta-mita.html\">Punta Mita</a>.",
+            ]),
+            ("Bien préparer un voyage lointain", "ul", [
+                "<b>Comptez au moins une semaine</b> pour profiter du voyage après un long vol.",
+                "<b>Alternez golf et repos</b> : un parcours tous les jours n’est pas obligatoire, surtout sous la chaleur.",
+                "<b>Vérifiez les formalités</b> (passeport, visa, vaccins) sur le site diplomatie.gouv.fr.",
+                "<b>Réservez tôt</b> : les vols et les hôtels pour un groupe se remplissent vite en haute saison.",
+            ]),
+        ],
+        "faq": [
+            ("Quand partir pour un voyage golf lointain ?",
+             "Cela dépend de la destination : chaque région a sa saison sèche et sa saison des pluies. Nous vous indiquons la meilleure période selon vos dates."),
+            ("Peut-on mélanger golf et visites ?",
+             "Oui, c’est même conseillé : safari en Afrique du Sud, temples en Asie, plages dans l’océan Indien. Nous construisons un programme équilibré."),
+            ("Vous vous occupez des vols ?",
+             "Oui, si vous le souhaitez. Vous pouvez aussi réserver vos vols vous-mêmes : nous organisons le reste."),
+            ("Combien coûte un voyage golf lointain ?",
+             "Le prix dépend surtout des vols, de la durée, de l’hôtel et du nombre de parcours. Nous demandons les vrais tarifs pour votre groupe, sans engagement."),
+        ],
+        "liens": ["Île Maurice", "Thaïlande", "Floride", "Le Cap et Garden Route", "Dubaï", "Vietnam"],
+    },
+    {
+        "slug": "sejour-golf-golfeurs-et-non-golfeurs",
+        "titre": "Séjour golf avec des non-golfeurs : faire plaisir à tous",
+        "h1": "Un séjour golf avec des non-golfeurs",
+        "court": "Golfeurs et non-golfeurs",
+        "desc": "Partir en séjour golf avec des conjoints ou amis qui ne jouent pas : destinations, programme et activités "
+                "pour que golfeurs et non-golfeurs profitent tous du voyage.",
+        "lead": "Les uns jouent, les autres pas ? Avec la bonne destination et un programme bien pensé, "
+                "tout le monde rentre ravi, et personne ne passe la journée à attendre au club-house.",
+        "photo": DEST["Lisbonne et Cascais"]["photo"] or DEST["Algarve"]["photo"],
+        "dest": "Lisbonne et Cascais",
+        "wa": "Bonjour Birdy Agent, nous préparons un séjour golf avec des golfeurs et des non-golfeurs.",
+        "sections": [
+            ("Les destinations qui plaisent à tous", "duo", [
+                ("Lisbonne et Cascais", "Le golf le matin, la ville, les musées et la plage l’après-midi.", "/golf/lisbonne-et-cascais.html"),
+                ("Marrakech", "Parcours le matin, médina, souks, spa et hammam pour tout le monde.", "/golf/marrakech.html"),
+                ("Majorque", "Des criques, des villages et Palma pour ceux qui ne jouent pas.", "/golf/majorque.html"),
+                ("Côte d’Azur", "Plages, villages perchés et bonnes tables entre deux parcours.", "/golf/cote-dazur.html"),
+            ]),
+            ("Le bon programme", "ol", [
+                "<b>Le matin</b> : les golfeurs jouent, les autres profitent du spa, de la plage ou d’une visite.",
+                "<b>Le déjeuner</b> : tout le monde se retrouve.",
+                "<b>L’après-midi</b> : activité commune (excursion, bateau, dégustation) ou temps libre.",
+                "<b>Le soir</b> : dîner de groupe.",
+            ]),
+            ("Et pourquoi pas une initiation ?", "p", [
+                "Beaucoup de non-golfeurs se prennent au jeu le temps d’un cours. Nous pouvons prévoir une initiation avec un pro "
+                "pendant que les autres jouent leur parcours : tout le monde se retrouve ensuite au practice ou sur un petit parcours.",
+            ]),
+        ],
+        "faq": [
+            ("Les non-golfeurs paient-ils les green fees ?",
+             "Non : seuls ceux qui jouent paient les parcours. Nous détaillons la proposition pour que chacun sache ce qu’il paie."),
+            ("Quelles activités pour ceux qui ne jouent pas ?",
+             "Selon la destination : spa, plage, visites, excursions en bateau, shopping, dégustations. Dites-nous ce qui leur plaît."),
+            ("Un non-golfeur peut-il essayer le golf pendant le séjour ?",
+             "Oui. Nous pouvons réserver une initiation avec un pro : c’est souvent un des meilleurs souvenirs du voyage."),
+        ],
+        "liens": ["Lisbonne et Cascais", "Marrakech", "Majorque", "Côte d’Azur", "Île Maurice", "Sicile"],
+    },
 ]
 
 
@@ -382,9 +723,9 @@ def page_guide(g):
 
 def page_hub():
     path = "guides/index.html"
-    title = "Idées de séjours golf en groupe : amis, EVG, hiver | Birdy Agent"
-    desc = ("Week-end entre amis, EVG, séminaire, voyage de club, golf au soleil en hiver, tout compris ou débutants : "
-            "nos idées de séjours golf de groupe.")
+    title = "Idées de voyages golf : Espagne, Maroc, Écosse, EVG | Birdy Agent"
+    desc = ("Voyage golf en Espagne, au Maroc, en Écosse, week-end en France, entre amis, EVG, séminaire, au soleil en hiver, "
+            "petit budget : nos idées de séjours golf.")
     out = pages.head(title, desc, "guides/", SITE + "og.jpg", "")
     cards = "".join(
         f'<a class="card" href="/guides/{g["slug"]}.html"><span class="pic"><img src="{pages.photo(g["photo"], 480)}" alt="" loading="lazy" onerror="this.remove()"></span>'
