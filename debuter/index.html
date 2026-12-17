@@ -181,6 +181,17 @@
 <script defer src="/assets/golfeur3d.js?v=18980acd"></script>
 <script defer src="/assets/debuter3d.js?v=9517d44d"></script>
 <a class="wa" href="https://wa.me/33616213447?text=Bonjour%20Birdy%20Agent%2C%20je%20souhaite%20organiser%20un%20s%C3%A9jour%20golf." target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp">WhatsApp</a>
+<script>(function(){var a=document.querySelector("a.wa"),h=document.querySelector("h1");if(!a)return;
+var p=location.pathname,t=h?(h.getAttribute("aria-label")||h.textContent).replace(/\s+/g," ").trim():"",m;
+if(p==="/"||p==="/index.html")m="j’ai un projet golf, pouvez-vous m’aider ?";
+else if(/^\/parcours\/golf\//.test(p)&&t)m="je souhaite réserver un départ : "+t+".";
+else if(/^Golf autour de /.test(t))m="je souhaite réserver un départ de golf autour de "+t.slice(15)+".";
+else if(/^\/parcours\/(departement|region)\//.test(p)&&t)m="je souhaite réserver un départ de golf : "+t.replace(/^Golfs?\s*·?\s*/,"")+".";
+else if(/^\/parcours\//.test(p))m="je souhaite réserver un départ de golf.";
+else if(/^\/cours\//.test(p))m="je souhaite prendre un cours de golf.";
+else if(/^\/debuter\//.test(p))m="je souhaite débuter le golf.";
+else if(/^Séjour golf /.test(t))m="je souhaite organiser un séjour golf "+t.slice(12)+".";
+if(m)a.href="https://wa.me/33616213447?text="+encodeURIComponent("Bonjour Birdy Agent, "+m);})();</script>
 <footer><div class="in">
   <div><strong>BIRDY AGENT</strong><span>Le golf sur mesure · séjours golf de groupe</span></div>
   <div class="links"><a href="/">Accueil</a><a href="/parcours/">Réserver un parcours en France</a><a href="/voyages/">Voyages golf</a><a href="/debuter/">Débuter le golf</a><a href="/cours/">Cours avec un Pro</a><a href="/golf/">Toutes les destinations</a><a href="/guides/">Idées de séjours</a><a href="/a-propos/">À propos</a><a href="/mentions-legales">Mentions légales</a></div>
