@@ -65,6 +65,10 @@ a{color:var(--fairway)}
 .others a small{font-weight:400;color:var(--muted);font-size:12.5px}
 .others a:hover{border-color:var(--fairway);background:var(--mist)}
 .others + .more{margin-top:18px}
+.villes-mini-t{margin:26px 0 10px;font-size:17px}
+.villes-mini{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0;line-height:1.5}
+.villes-mini a{color:var(--pine);font-weight:500;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.villes-mini a:hover{text-decoration-color:var(--fairway)}
 
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
 .card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--white);min-width:0}

@@ -12,7 +12,7 @@ import json
 import pages
 
 S = pages.SITE
-TITLE = "Birdy Agent · Le golf sur mesure"
+TITLE = "Birdy Agent · Voyages golf, parcours et cours de golf sur mesure"
 DESC = ("Birdy Agent, le golf sur mesure : voyages golf en groupe dans 55 destinations, "
         "réservation de parcours et cours avec un pro dans 621 golfs de France.")
 

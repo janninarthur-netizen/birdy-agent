@@ -39,7 +39,22 @@ SIGLES = {"UGOLF", "UCPA", "BLUEGREEN", "PGA", "EPCI", "SNCF", "ASPTT"}
 VILLES_SEO = [("Paris", 30), ("Lyon", 40), ("Marseille", 40), ("Bordeaux", 40), ("Toulouse", 40), ("Nice", 40), ("Nantes", 40),
               ("Lille", 40), ("Strasbourg", 40), ("Montpellier", 40), ("Rennes", 40), ("Grenoble", 40), ("Aix-en-Provence", 30),
               ("Annecy", 40), ("Biarritz", 30), ("Tours", 40), ("Dijon", 40), ("Reims", 40), ("Rouen", 40), ("Deauville", 40),
-              ("Cannes", 30), ("Avignon", 40), ("La Rochelle", 50), ("Clermont-Ferrand", 40), ("Le Touquet-Paris-Plage", 40)]
+              ("Cannes", 30), ("Avignon", 40), ("La Rochelle", 50), ("Clermont-Ferrand", 40), ("Le Touquet-Paris-Plage", 40),
+              # Villes moyennes : au moins 4 golfs (dont 2 en 18 trous) dans le rayon, à plus de 15 km d'une autre page ville
+              ("Toulon", 40), ("Saint-Étienne", 40), ("Angers", 40), ("Nîmes", 40), ("Metz", 40), ("Orléans", 40), ("Caen", 40),
+              ("Mulhouse", 40), ("Nancy", 40), ("Poitiers", 40), ("Béziers", 40), ("Pau", 40), ("Saint-Nazaire", 40), ("Calais", 40),
+              ("Colmar", 40), ("Valence", 40), ("Quimper", 40), ("Bourges", 40), ("Montauban", 40), ("Chambéry", 40), ("Lorient", 40),
+              ("Vannes", 40), ("Beauvais", 40), ("La Roche-sur-Yon", 40), ("Arles", 40), ("Albi", 40), ("Les Sables-d'Olonne", 40),
+              ("Évreux", 40), ("Saint-Malo", 40), ("Belfort", 40), ("Sète", 40), ("Tarbes", 40), ("Saint-Brieuc", 40),
+              ("Valenciennes", 40), ("Arras", 40), ("Thionville", 40), ("Bourg-en-Bresse", 40), ("Chartres", 40),
+              ("Thonon-les-Bains", 40), ("Annemasse", 30), ("Haguenau", 40), ("Villefranche-sur-Saône", 30), ("Mâcon", 40),
+              ("Agen", 40), ("Vienne", 40), ("Compiègne", 40), ("Dreux", 40), ("Cergy", 25), ("Meaux", 30),
+              ("Salon-de-Provence", 30), ("Draguignan", 30), ("Le Havre", 40), ("Le Mans", 50), ("Limoges", 50), ("Besançon", 50),
+              ("Perpignan", 50), ("Laval", 50), ("Vichy", 50), ("Saintes", 40), ("Dax", 40), ("Bergerac", 40),
+              # Lieux de golf recherchés pour eux-mêmes
+              ("Versailles", 20), ("Chantilly", 20), ("Fontainebleau", 30), ("Saint-Tropez", 30), ("Saint-Raphaël", 20),
+              ("Hyères", 40), ("Arcachon", 40), ("Soorts-Hossegor", 40), ("La Baule-Escoublac", 30), ("Megève", 40),
+              ("Divonne-les-Bains", 30)]
 
 
 def maj_source():
@@ -215,14 +230,15 @@ EXTRA_CSS = '<link rel="stylesheet" href="/parcours/parcours.css">\n<link rel="s
 
 def page_app(golfs, maj):
     n18 = sum(1 for g in golfs if g["t18"])
-    title = f"Réserver un 18 trous en France : {len(golfs)} golfs | Birdy Agent"
+    title = f"Golf en France : réserver un parcours, {len(golfs)} golfs | Birdy Agent"
     desc = (f"Trouvez et réservez votre départ sur l’un des {len(golfs)} golfs de France, dont {n18} avec un parcours 18 trous. "
             "Recherche par ville, demande gratuite.")
     extra = EXTRA_CSS + '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">\n'
     extra += pages.ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Accueil", "item": SITE},
         {"@type": "ListItem", "position": 2, "name": "Réserver un parcours", "item": SITE + "parcours/"}]})
-    villes = "".join(f'<a href="/parcours/{pages.slug(v)}.html">Golf autour de {e(v)}</a>' for v, _ in VILLES_SEO)
+    villes = "".join(f'<a href="/parcours/{pages.slug(v)}.html">Golf autour de {e(v)}</a>' for v, _ in VILLES_SEO[:25])
+    villes_mini = "".join(f'<a href="/parcours/{pages.slug(v)}.html">{e(v)}</a>' for v, _ in sorted(VILLES_SEO[25:], key=lambda t: pages.slug(t[0])))
     regs = sorted({g["r"] for g in golfs}, key=lambda r: (-sum(1 for g in golfs if g["r"] == r), r))
     regions = "".join(f'<a href="/parcours/region/{pages.slug(r)}.html">{e(r)}<small>{sum(1 for g in golfs if g["r"] == r)} golfs</small></a>' for r in regs)
     faq = [("Comment réserver un parcours de golf avec Birdy Agent ?",
@@ -317,6 +333,7 @@ def page_app(golfs, maj):
 </div></section>
 
 <section class="band tint"><div class="in"><h2>Golfs autour des grandes villes</h2><div class="others plain">{villes}</div>
+<h3 class="villes-mini-t">Golfs autour d’autres villes</h3><p class="villes-mini">{villes_mini}</p>
 <h2 class="mt">Golfs par région</h2><div class="others">{regions}</div></div></section>
 </main>
 
@@ -401,7 +418,12 @@ def page_ville(nom, rayon, golfs, villes, maj):
     extra += pages.ld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]})
     cartes = "".join(fiche(g, d) for d, g in proches)
-    autres = "".join(f'<a href="/parcours/{pages.slug(x)}.html">Golf autour de {e(x)}</a>' for x, _ in VILLES_SEO if x != nom)
+    # Les 12 pages ville les plus proches (une liste de 100 villes noierait les liens utiles)
+    coords = {}
+    for x in villes:
+        coords.setdefault(x[0], x)
+    voisines = sorted((x for x, _ in VILLES_SEO if x != nom), key=lambda x: km(v[1], v[2], coords[x][1], coords[x][2]))[:12]
+    autres = "".join(f'<a href="/parcours/{pages.slug(x)}.html">Golf autour de {e(x)}</a>' for x in voisines)
     q = urllib.parse.urlencode({"lieu": nom, "rayon": rayon})
     out = pages.head(title, desc, path, SITE + "og.jpg", extra)
     out += f"""<main class="gp">
@@ -459,7 +481,10 @@ def page_golf(g, golfs, villes, maj):
     grandes = [v for v in villes if v[4] >= 40000 and v[0] != g["v"]]
     vd, vv = min(((km(g["la"], g["lo"], v[1], v[2]), v) for v in grandes), key=lambda t: t[0])
     situ = f"à {max(vd, 1):.0f} km de {vv[0]}"
-    title = f"{g['n']} ({g['v']}) : réserver un départ | Birdy Agent"
+    quoi = "green fee et réservation" if (g.get("tf") or {}).get("p") else "réserver un départ"
+    title = f"{g['n']} ({g['v']}) : {quoi} | Birdy Agent"
+    if len(title) > 65:
+        title = f"{g['n']} ({g['v']}) : {quoi}"
     if len(title) > 65:
         title = f"{g['n']} ({g['v']}) : réserver un départ"
     if len(title) > 65:
@@ -496,6 +521,11 @@ def page_golf(g, golfs, villes, maj):
     lignes = "".join(f"<dt>{e(a)}</dt><dd>{e(b)}</dd>" for a, b in infos if b)
     site = f'<a class="btn ghost sm" href="{e(g["u"])}" target="_blank" rel="noopener nofollow">Site du golf</a>' if g["u"] else ""
     voisins = "".join(fiche(x, d) for d, x in proches)
+    coords = {}
+    for x in villes:
+        coords.setdefault(x[0], x)
+    dv, vp = min((km(g["la"], g["lo"], coords[x][1], coords[x][2]) - r, x) for x, r in VILLES_SEO)
+    lien_ville = f' · <a href="/parcours/{pages.slug(vp)}.html">Golf autour de {e(vp)}</a>' if dv <= 0 else ""
     out = pages.head(title, desc, path, SITE + "og.jpg", extra)
     out += f"""<main class="gp">
 <section class="hero short gp-hero"><img class="gp-bg" src="/assets/img/green-coucher-soleil.webp" alt="" fetchpriority="high"><div class="veil"></div><div class="in">
@@ -527,7 +557,7 @@ def page_golf(g, golfs, villes, maj):
 <section class="band"><div class="in">
   <h2>Golfs à proximité</h2>
   <div class="gp-list static">{voisins}</div>
-  <p class="more"><a href="/{chemin_dep(g)}">Tous les golfs : {e(g['dn'])} ({e(g['d'])})</a></p>
+  <p class="more"><a href="/{chemin_dep(g)}">Tous les golfs : {e(g['dn'])} ({e(g['d'])})</a>{lien_ville}</p>
 </div></section>
 </main>
 """
