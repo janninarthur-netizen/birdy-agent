@@ -1,9 +1,12 @@
 import React from 'react';
-import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
+import {AbsoluteFill, Img, interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
 import {C, F} from './theme';
 
 /** Ralentit toutes les apparitions (1 = rythme d'origine). */
-export const RYTHME = 1.3;
+export const RYTHME = 1.25;
+
+/** Tempo de la musique : 120 BPM, un temps = 15 images à 30 i/s. */
+export const TEMPS = 15;
 
 /** Apparition douce : monte de 40 px et devient opaque, avec un retard en secondes. */
 export const useEntree = (retard = 0, distance = 40) => {
@@ -13,24 +16,70 @@ export const useEntree = (retard = 0, distance = 40) => {
   return {opacity: p, transform: `translateY(${(1 - p) * distance}px)`};
 };
 
-/** Fondu d'entrée et de sortie d'une scène (en images). */
+/** Transition de scène : la nouvelle arrive en zoom avant, l'ancienne recule. */
 export const Scene: React.FC<{duree: number; fondu?: number; children: React.ReactNode; fond?: string; sortie?: boolean}> = ({
   duree, fondu = 12, children, fond = C.nuit, sortie = true,
 }) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, fondu, duree - fondu, duree], [0, 1, 1, sortie ? 0 : 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  return <AbsoluteFill style={{background: fond, opacity: o, overflow: 'hidden'}}>{children}</AbsoluteFill>;
+  const entree = interpolate(f, [0, fondu + 6], [1.12, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const recul = sortie ? interpolate(f, [duree - fondu, duree], [1, 0.92], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.in(Easing.cubic)}) : 1;
+  return <AbsoluteFill style={{background: fond, opacity: o, overflow: 'hidden', transform: `scale(${fondu > 1 ? entree * recul : recul})`}}>{children}</AbsoluteFill>;
+};
+
+/** Petit battement sur chaque temps de la musique (0 à 1). */
+export const useBattement = (decalage = 0) => {
+  const f = useCurrentFrame();
+  const x = ((f + decalage) % TEMPS + TEMPS) % TEMPS;
+  return Math.exp(-x / 3.2);
+};
+
+/** Titre qui apparaît mot par mot, chaque mot monte derrière un masque. */
+export const Titre: React.FC<{texte: string; retard?: number; style?: React.CSSProperties; pas?: number}> = ({texte, retard = 0, style, pas = 0.09}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const mots = texte.split(' ');
+  return (
+    <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', columnGap: '0.26em', ...style}}>
+      {mots.map((m, i) => {
+        const p = spring({frame: f - (retard + i * pas) * RYTHME * fps, fps, config: {damping: 15, mass: 0.7}});
+        return (
+          <span key={i} style={{display: 'inline-block', overflow: 'hidden', padding: '0.08em 0.04em 0.14em', margin: '-0.08em -0.04em -0.14em'}}>
+            <span style={{display: 'inline-block', transform: `translateY(${(1 - p) * 110}%) rotate(${(1 - p) * 6}deg)`, opacity: Math.min(1, p * 1.5)}}>{m}</span>
+          </span>
+        );
+      })}
+    </div>
+  );
+};
+
+/** Particules lumineuses qui montent doucement. */
+export const Lucioles: React.FC<{nombre?: number}> = ({nombre = 26}) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      {Array.from({length: nombre}).map((_, i) => {
+        const x = random('x' + i) * 1080;
+        const v = 0.6 + random('v' + i) * 1.6;
+        const y = 1980 - ((random('y' + i) * 2000 + f * v * 2.2) % 2100);
+        const t = 6 + random('t' + i) * 16;
+        const o = (0.25 + 0.55 * random('o' + i)) * (0.6 + 0.4 * Math.sin(f / 14 + i));
+        return <div key={i} style={{position: 'absolute', left: x + Math.sin(f / 40 + i) * 18, top: y, width: t, height: t, borderRadius: '50%',
+          background: 'radial-gradient(circle, rgba(215,231,222,.95) 0%, rgba(163,201,184,.35) 45%, transparent 70%)', opacity: o}} />;
+      })}
+    </AbsoluteFill>
+  );
 };
 
 /** Photo plein écran avec léger zoom lent et voile vert foncé. */
 export const Photo: React.FC<{src: string; duree: number; voile?: number; position?: string; zoom?: [number, number]}> = ({
-  src, duree, voile = 0.55, position = 'center', zoom = [1.06, 1.16],
+  src, duree, voile = 0.55, position = 'center', zoom = [1.08, 1.24],
 }) => {
   const f = useCurrentFrame();
   const s = interpolate(f, [0, duree], zoom, {easing: Easing.inOut(Easing.quad)});
   return (
     <AbsoluteFill>
-      <Img src={staticFile('img/' + src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: position, transform: `scale(${s})`}} />
+      <Img src={staticFile('img/' + src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: position, transform: `scale(${s}) translateX(${interpolate(f, [0, duree], [-1.5, 1.5])}%)`}} />
       <AbsoluteFill style={{background: `linear-gradient(180deg, rgba(8,21,15,${voile + 0.25}) 0%, rgba(11,42,30,${voile * 0.6}) 38%, rgba(8,21,15,${voile + 0.35}) 100%)`}} />
     </AbsoluteFill>
   );
