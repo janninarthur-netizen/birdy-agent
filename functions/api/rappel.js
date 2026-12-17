@@ -12,7 +12,17 @@ function jourParis(decalage = 0) {
   return new Intl.DateTimeFormat("fr-CA", { timeZone: "Europe/Paris" }).format(d); // AAAA-MM-JJ
 }
 
-export async function onRequestGet({ request, env }) {
+// Brevo désactive une clé API restée 90 jours sans servir : un appel de lecture léger,
+// fait à chaque passage du rappel du matin, la garde active même sans demande reçue.
+function garderCleBrevo(env) {
+  if (!env.BREVO_API_KEY) return Promise.resolve();
+  return fetch("https://api.brevo.com/v3/smtp/statistics/aggregatedReport?days=1", {
+    headers: { "api-key": env.BREVO_API_KEY, accept: "application/json" },
+  }).then((r) => { if (!r.ok) console.log("brevo keep-alive", r.status); }, (e) => console.log("brevo keep-alive", String(e)));
+}
+
+export async function onRequestGet({ request, env, waitUntil }) {
+  if (waitUntil) waitUntil(garderCleBrevo(env)); else garderCleBrevo(env);
   if (!env.DEMANDES || !env.NTFY_TOPIC) return json(503, { erreur: "non_configure" });
   const aujourdhui = jourParis(), demain = jourParis(1);
   // Test manuel : ?force=1 avec le code de suivi en en-tête
