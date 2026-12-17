@@ -146,6 +146,13 @@ html.pro main.gp.home .faq p{font-size:14.5px;line-height:1.6;color:rgba(232,241
   html.pro .ha-chat .gp-ask .btn{width:50px;height:50px;font-size:20px}
   .ha-g{grid-template-columns:1fr}.ha-g i{grid-row:auto;grid-column:1;justify-self:start;margin-top:6px}
 }
+.ha-ex-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;text-align:left;margin-top:26px}
+.ha-ex-cols h3{font-size:18px;margin:0 0 10px;color:#FFFFFF}
+.ha-ex-cols ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.ha-ex-cols li a{color:#D7E7DE;text-decoration:underline;text-decoration-color:rgba(215,231,222,.35);text-underline-offset:3px}
+.ha-ex-cols li a:hover{color:#FFFFFF;text-decoration-color:#A3C9B8}
+.ha-ex-cols .more{display:inline-block;margin-top:12px;font-weight:600;color:#A3C9B8}
+@media (max-width:860px){.ha-ex-cols{grid-template-columns:1fr;gap:26px}.ha-ex-cols ul{gap:9px}}
 @media (prefers-reduced-motion:reduce){.ha-logo::before{animation:none}}
 /* Sur mobile, le bouton WhatsApp flottant ne couvre pas la zone de saisie du chat : il apparaît une fois le chat dépassé */
 @media (max-width:560px){main.home ~ a.wa:not(.wa-on){display:none}}

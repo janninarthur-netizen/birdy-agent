@@ -184,8 +184,30 @@ def faq_destination(d):
     return out
 
 
+GUIDE_DEST = [("Espagne", "voyage-golf-espagne", "Voyage golf en Espagne"), ("Maroc", "sejour-golf-maroc", "Séjour golf au Maroc"),
+              ("Écosse", "voyage-golf-ecosse-irlande", "Voyage golf en Écosse et en Irlande"),
+              ("Irlande", "voyage-golf-ecosse-irlande", "Voyage golf en Écosse et en Irlande"),
+              ("Royaume-Uni", "voyage-golf-ecosse-irlande", "Voyage golf en Écosse et en Irlande"),
+              ("France", "week-end-golf-france", "Week-end golf en France"),
+              ("Portugal", "week-end-golf-entre-amis-portugal", "Week-end golf entre amis au Portugal")]
+LOINTAIN = ("asie", "ameriques", "caraibes", "indien", "oceanie", "afrique", "moyen-orient")
+
+
+def guide_dest(d):
+    """Le guide qui correspond au pays (ou au voyage lointain) d'une destination."""
+    for pays, g, lab in GUIDE_DEST:
+        if d["pays"].startswith(pays):
+            return g, lab
+    if d["region"] in LOINTAIN and d["pays"] not in ("Égypte", "Tunisie"):
+        return "voyage-golf-bout-du-monde", "Voyage golf au bout du monde"
+    return None
+
+
 def chips(d):
     out = []
+    gd = guide_dest(d)
+    if gd:
+        out.append(f'<a class="chip" href="/guides/{gd[0]}.html">Guide : {e(gd[1])}</a>')
     for k in profils(d):
         label, guide = PROFILS[k]
         out.append(f'<a class="chip" href="/guides/{guide}.html">{e(label)}</a>' if guide else f'<span class="chip">{e(label)}</span>')

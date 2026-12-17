@@ -64,6 +64,16 @@ SITE_WEB = {"@context": "https://schema.org", "@type": "WebSite", "name": "Birdy
 
 G = json.load(open("data/golfs.json", encoding="utf8"))["golfs"]
 NB, N18, ND = len(G), sum(1 for g in G if g["t18"]), len(json.load(open("data/destinations.json", encoding="utf8")))
+
+# Section « Explorer » : liens directs vers les pages qui répondent aux recherches les plus fréquentes
+from golfs import VILLES_SEO  # noqa: E402
+from guides import GUIDES  # noqa: E402
+_l = lambda h, t: f'<li><a href="{h}">{pages.e(t)}</a></li>'
+EXPL_VILLES = "".join(_l(f"/parcours/{pages.slug(v)}.html", f"Golf autour de {v}") for v, _ in VILLES_SEO[:12])
+EXPL_DEST = "".join(_l(f"/golf/{pages.slug(n)}.html", f"Séjour golf {n}") for n in
+                    ["Algarve", "Marbella", "Marrakech", "Agadir", "Saint-Andrews", "Irlande", "Côte d’Azur", "Pays basque",
+                     "Île Maurice", "Thaïlande", "Floride", "Dubaï"])
+EXPL_GUIDES = "".join(_l(f"/guides/{g['slug']}.html", g["court"]) for g in GUIDES)
 e = pages.e
 
 FAQ = [("Qu’est-ce que Birdy Agent ?",
@@ -150,6 +160,16 @@ out += f"""<main class="gp home" id="accueil">
     <li><i>3</i><div><b>Un conseiller confirme</b><p>Il réserve pour vous et vous donne l’horaire et le vrai prix. Rien n’est réservé sans votre accord.</p></div></li>
   </ol>
   <div class="ha-nums"><div><b>{ND}</b><span>destinations de voyage</span></div><div><b>{NB}</b><span>golfs en France</span></div><div><b>{N18}</b><span>parcours 18 trous</span></div><div><b>0 €</b><span>la demande</span></div></div>
+</div></section>
+
+<section class="ha-sec ha-explore"><div class="in">
+  <p class="ha-k">Explorer</p>
+  <h2 class="ha-h2">Golf en France et voyages golf</h2>
+  <div class="ha-ex-cols">
+    <div><h3>Golf près de chez vous</h3><ul>{EXPL_VILLES}</ul><p><a class="more" href="/parcours/">Les {NB} golfs de France →</a></p></div>
+    <div><h3>Voyages golf</h3><ul>{EXPL_DEST}</ul><p><a class="more" href="/golf/">Les {ND} destinations →</a></p></div>
+    <div><h3>Idées de séjours</h3><ul>{EXPL_GUIDES}</ul><p><a class="more" href="/guides/">Tous les guides →</a></p></div>
+  </div>
 </div></section>
 
 <section class="ha-sec ha-faq"><div class="in">
