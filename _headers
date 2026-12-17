@@ -48,3 +48,5 @@
   Content-Disposition: attachment
 /flyer/affiche-birdy-agent-9x16.jpg
   Content-Disposition: attachment
+/flyer/*.zip
+  Content-Disposition: attachment
