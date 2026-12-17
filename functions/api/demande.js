@@ -4,6 +4,7 @@
 
 import { enregistrer } from "../../lib/demandes.js";
 import { messages, lienWhatsApp } from "../../lib/messages.js";
+import { envoyerConfirmation } from "../../lib/confirmation.js";
 
 function propre(v, max) {
   return String(v == null ? "" : v).replace(/[\u0000-\u001f]+/g, " ").trim().slice(0, max);
@@ -21,7 +22,7 @@ function json(status, body) {
   return new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8" } });
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   let data = {};
   try {
     const type = request.headers.get("content-type") || "";
@@ -54,6 +55,8 @@ export async function onRequestPost({ request, env }) {
 
   // Sauvegarde pour la page /suivi/ (si le stockage est activé) ; n'empêche jamais l'envoi
   const id = await enregistrer(env, { type: "voyage", titre: d.destination + " · " + d.groupe, ...d, tel_e164: tel });
+  // E-mail de confirmation au client (s'il a donné son e-mail et si BREVO_API_KEY est réglé), sans retarder la réponse
+  waitUntil(envoyerConfirmation(env, { type: "voyage", ...d }));
   if (!env.NTFY_TOPIC) {
     console.error("NTFY_TOPIC manquant");
     return id ? json(200, { ok: true }) : json(500, { erreur: "Service indisponible" });

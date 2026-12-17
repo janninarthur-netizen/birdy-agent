@@ -5,12 +5,13 @@ import { normaliserTel } from "./demande.js";
 import { golfs } from "../../lib/golf-providers.js";
 import { enregistrer } from "../../lib/demandes.js";
 import { messages, lienWhatsApp } from "../../lib/messages.js";
+import { envoyerConfirmation } from "../../lib/confirmation.js";
 
 const propre = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f]+/g, " ").trim().slice(0, max);
 const json = (status, body) => Response.json(body, { status });
 const JOURS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   let data;
   try {
     const type = request.headers.get("content-type") || "";
@@ -48,6 +49,7 @@ export async function onRequestPost({ request, env }) {
     type: "depart", titre: golf.n + " · " + quand, golf: { i: golf.i, n: golf.n, v: golf.v, d: golf.d, u: golf.u, s: golf.s, tf: golf.tf ? { p: golf.tf.p, a: golf.tf.a, t: golf.tf.t } : undefined },
     date, ...d, tel_e164: tel,
   });
+  waitUntil(envoyerConfirmation(env, { type: "depart", date, ...d, golf: { n: golf.n, v: golf.v } }));
   if (!env.NTFY_TOPIC) {
     console.error("NTFY_TOPIC manquant");
     return id ? json(200, { ok: true }) : json(500, { erreur: "Service indisponible" });
