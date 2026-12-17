@@ -1,242 +1,304 @@
-"""Musique originale de la vidéo Birdy Agent (libre de droits, générée ici).
+"""Musique originale de la vidéo Birdy Agent : épique, façon bande-annonce.
 
-120 BPM, sol majeur, grille G D Em C. Les changements de scène tombent sur
-les mesures : la structure suit PLAN dans src/Video.tsx.
+Libre de droits (générée ici). 120 BPM, une mesure = 2 s : chaque scène de
+src/Video.tsx commence sur une mesure, les gros impacts tombent sur les scènes.
 
     python3 musique.py   ->  public/musique.mp3
 """
 import subprocess
 import numpy as np
-from scipy.signal import fftconvolve, lfilter
+from scipy.signal import butter, fftconvolve, sosfilt
 
 SR = 44100
-BPM = 120
-BEAT = 60 / BPM
-BAR = 4 * BEAT
-FIN = 29.75 * BAR          # durée de la vidéo
-TOTAL = FIN + 0.2
-N = int(TOTAL * SR)
-rng = np.random.default_rng(7)
+BEAT = 0.5
+BAR = 2.0
+FIN = 29.75 * BAR
+N = int((FIN + 0.3) * SR)
+rng = np.random.default_rng(11)
+
+# Mesures où commencent les scènes : 0 3 8 11 16 19 22 26
+IMPACTS = [0, 3, 8, 11, 19, 22, 26]
+
 
 def hz(m):
     return 440.0 * 2 ** ((m - 69) / 12)
 
-def piste():
+
+def vide():
     return np.zeros(N)
 
-def poser(buf, sig, t):
-    i = int(t * SR)
-    if i >= N:
+
+def poser(buf, sig, t, g=1.0):
+    i = int(round(t * SR))
+    if i >= N or i + len(sig) <= 0:
         return
     j = min(N, i + len(sig))
-    buf[i:j] += sig[: j - i]
+    buf[i:j] += sig[: j - i] * g
 
-def scie(f, dur, harm=14, detune=0.0, clarte=1.0):
-    t = np.arange(int(dur * SR)) / SR
+
+def temps(dur):
+    return np.arange(int(dur * SR)) / SR
+
+
+def scie(f, t, voix=1, ecart=0.0):
     out = np.zeros_like(t)
-    for d in ([0.0] if detune == 0 else [-detune, detune]):
-        ff = f * (1 + d)
-        for k in range(1, harm + 1):
-            if ff * k > 15000:
-                break
-            out += np.sin(2 * np.pi * ff * k * t + k) / (k ** (1.0 + 0.6 / clarte))
-    return out, t
+    for v in range(voix):
+        d = 0 if voix == 1 else (v / (voix - 1) - 0.5) * 2 * ecart
+        ph = rng.random()
+        out += 2 * np.mod(f * (1 + d) * t + ph, 1.0) - 1
+    return out / voix
 
-def enveloppe(t, a, r, dur):
-    e = np.minimum(1, t / max(a, 1e-4))
-    e *= np.clip((dur - t) / r, 0, 1)
-    return e
 
-# ---------- grille ----------
-G = [55, 59, 62, 67]; D = [54, 57, 62, 66]; Em = [55, 59, 64, 67]; Cm = [55, 60, 64, 67]
-ACC = {'G': G, 'D': D, 'Em': Em, 'C': Cm}
-BASSE = {'G': 43, 'D': 38, 'Em': 40, 'C': 36}
-BOUCLE = ['G', 'D', 'Em', 'C']
-def accord(b):            # la boucle démarre au drop (mesure 3)
-    return BOUCLE[(b - 3) % 4]
+def passe_bas(x, fc, ordre=2):
+    return sosfilt(butter(ordre, min(fc, SR / 2 - 100) / (SR / 2), 'low', output='sos'), x)
 
-NB = int(np.ceil(29.75))
 
-# sections
-def plein(b):  return (3 <= b <= 15) or (19 <= b <= 27)
-def pause(b):  return b in (16, 17)
-def montee(b): return b in (2, 18)
-def melodie(b): return (11 <= b <= 15) or (19 <= b <= 27)
+def passe_haut(x, fc, ordre=2):
+    return sosfilt(butter(ordre, fc / (SR / 2), 'high', output='sos'), x)
 
-kick, clap, hat, bass, pad, arp, lead, fx = [piste() for _ in range(8)]
-pompe = np.ones(N)
 
-# ---------- batterie ----------
-def son_kick():
-    t = np.arange(int(0.38 * SR)) / SR
-    f = 46 + 110 * np.exp(-t * 28)
-    ph = 2 * np.pi * np.cumsum(f) / SR
-    return np.sin(ph) * np.exp(-t * 7.5) + 0.25 * np.exp(-t * 300) * rng.standard_normal(len(t))
+def passe_bande(x, lo, hi, ordre=2):
+    return sosfilt(butter(ordre, [lo / (SR / 2), hi / (SR / 2)], 'band', output='sos'), x)
 
-def son_clap():
-    t = np.arange(int(0.25 * SR)) / SR
-    n = rng.standard_normal(len(t))
-    n = lfilter([1, -1], [1, -0.55], n)
-    e = np.exp(-t * 18) + sum(np.exp(-(t - d) * 160) * (t >= d) for d in (0, 0.011, 0.022))
-    return n * e * 0.5
 
-def son_hat(dec=55):
-    t = np.arange(int(0.12 * SR)) / SR
-    n = lfilter([1, -1], [1, 0.2], rng.standard_normal(len(t)))
-    return n * np.exp(-t * dec) * 0.35
+def env(t, a, d):
+    """Attaque linéaire puis décroissance exponentielle."""
+    return np.minimum(1, t / max(a, 1e-4)) * np.exp(-t / d)
 
-K, CL = son_kick(), son_clap()
-for b in range(NB):
-    t0 = b * BAR
-    if t0 >= FIN:
-        break
-    for q in range(4):
-        tb = t0 + q * BEAT
-        if tb >= FIN - 0.05:
-            continue
-        if plein(b):
-            poser(kick, K, tb)
-            i = int(tb * SR)
-            L = int(0.32 * SR)
-            env = 1 - 0.75 * np.exp(-np.arange(L) / SR * 9)
-            j = min(N, i + L)
-            pompe[i:j] = np.minimum(pompe[i:j], env[: j - i])
-        if (plein(b) or pause(b)) and q in (1, 3):
-            poser(clap, CL, tb)
-        if plein(b) or pause(b) or montee(b):
-            poser(hat, son_hat(40), tb + BEAT / 2)
-            if plein(b):
-                for s in (0.25, 0.75):
-                    poser(hat, son_hat(90) * 0.45, tb + s * BEAT)
-    if montee(b):          # roulement de caisse claire
-        for k in range(16):
-            tk = t0 + k * BAR / 16
-            poser(clap, CL * (0.15 + 0.6 * k / 16), tk)
 
-# ---------- basse (contretemps) ----------
-for b in range(NB):
-    if not (plein(b) or b == 28):
-        continue
-    if b * BAR >= FIN:
-        break
-    m = BASSE[accord(b)]
-    for q in range(4):
-        tb = b * BAR + q * BEAT + BEAT / 2
-        dur = BEAT * 0.45
-        sig, t = scie(hz(m), dur, harm=8, clarte=0.6)
-        sig += 0.6 * np.sin(2 * np.pi * hz(m - 12) * t)
-        poser(bass, sig * enveloppe(t, 0.005, 0.05, dur) * np.exp(-t * 3), tb)
+def tenue(t, a, r, dur):
+    return np.minimum(1, t / max(a, 1e-4)) * np.clip((dur - t) / r, 0, 1)
 
-# ---------- nappe ----------
-for b in range(NB):
-    t0 = b * BAR
-    if t0 >= FIN:
-        break
-    dur = min(BAR + 0.15, FIN + 0.2 - t0)
-    if b >= 28:
-        dur = FIN + 0.2 - t0
-    notes = ACC['G'] if b >= 28 else ACC[accord(b)]
-    clar = 0.35 + 0.65 * min(1, b / 3) if b < 3 else (0.6 if pause(b) else 1.0)
+
+# ---------- grille : ré mineur, i VI III VII, puis montée d'un ton ----------
+GRILLE = [(50, 'm'), (46, 'M'), (53, 'M'), (48, 'M')]   # Dm Bb F C (fondamentales)
+
+
+def accord(b):
+    base, q = GRILLE[(b - 3) % 4] if b >= 3 else GRILLE[0]
+    if b >= 22:                       # modulation +2 demi-tons pour le final
+        base += 2
+    tierce = 3 if q == 'm' else 4
+    return base, [base, base + tierce, base + 7]
+
+
+# ---------- sons ----------
+def braam(fond, dur=3.2):
+    t = temps(dur)
+    x = sum(scie(hz(fond + o), t, voix=5, ecart=0.012) * g for o, g in ((-12, 1.0), (0, 0.9), (7, 0.6), (12, 0.4)))
+    sombre = passe_bas(x, 260)
+    clair = passe_bas(x, 1800)
+    ouv = np.exp(-t / 0.35)
+    y = sombre * (1 - ouv) + clair * ouv
+    y = np.tanh(y * 2.5) * tenue(t, 0.02, 1.4, dur) * np.exp(-t / 1.8)
+    return y
+
+
+def boom(dur=3.0):
+    t = temps(dur)
+    f = 30 + 70 * np.exp(-t * 6)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.9)
+    n = passe_bas(rng.standard_normal(len(t)), 900) * np.exp(-t / 0.18) * 0.8
+    c = passe_haut(rng.standard_normal(len(t)), 3000) * np.exp(-t / 0.6) * 0.25   # cymbale inversée courte
+    return np.tanh((s * 1.4 + n + c) * 1.3)
+
+
+def taiko(f0=70, dur=0.9):
+    t = temps(dur)
+    f = f0 * (1 + 0.6 * np.exp(-t * 30))
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.22)
+    n = passe_bande(rng.standard_normal(len(t)), 150, 1200) * np.exp(-t / 0.05) * 0.7
+    return np.tanh((s + n) * 1.6)
+
+
+def caisse(dur=0.3):
+    t = temps(dur)
+    n = passe_bande(rng.standard_normal(len(t)), 900, 6000) * np.exp(-t / 0.07)
+    b = np.sin(2 * np.pi * 190 * t) * np.exp(-t / 0.05) * 0.6
+    return n + b
+
+
+def tic(dur=0.05):
+    t = temps(dur)
+    return passe_haut(rng.standard_normal(len(t)), 4000) * np.exp(-t / 0.008)
+
+
+def corde(m, dur, eclat=2600):
+    t = temps(dur)
+    x = scie(hz(m), t, voix=3, ecart=0.006)
+    return passe_bas(x, eclat) * env(t, 0.006, dur * 0.45)
+
+
+def cuivres(notes, dur):
+    t = temps(dur)
+    x = sum(scie(hz(m), t, voix=3, ecart=0.005) for m in notes)
+    sombre, clair = passe_bas(x, 500), passe_bas(x, 2600)
+    o = np.exp(-t / 0.25)
+    return np.tanh((sombre * (1 - o) + clair * o) * 1.4) * tenue(t, 0.015, 0.35, dur)
+
+
+def choeur(notes, dur):
+    t = temps(dur)
+    vib = 1 + 0.004 * np.sin(2 * np.pi * 5.2 * t)
+    x = np.zeros_like(t)
     for m in notes:
-        sig, t = scie(hz(m), dur, harm=12, detune=0.004, clarte=clar)
-        poser(pad, sig * enveloppe(t, 0.12, 0.25, dur) * 0.13, t0)
-    if b >= 28:
-        break
+        for d in (-0.006, 0, 0.006):
+            ph = 2 * np.pi * np.cumsum(hz(m) * (1 + d) * vib) / SR
+            x += sum(np.sin(k * ph + rng.random() * 6) / k for k in range(1, 18))
+    # formants de la voyelle « aah »
+    y = passe_bande(x, 650, 1000) + 0.6 * passe_bande(x, 1050, 1300) + 0.25 * passe_bande(x, 2600, 3200)
+    return y * tenue(t, 0.6, 0.8, dur)
 
-# ---------- arpège ----------
-MOTIF = [0, 2, 1, 3, 2, 1, 3, 2]
-for b in range(1, NB):
-    t0 = b * BAR
-    if t0 >= FIN - 0.1:
-        break
-    notes = [m + 12 for m in (ACC['G'] if b >= 28 else ACC[accord(b)])]
-    for k, idx in enumerate(MOTIF):
-        tk = t0 + k * BEAT / 2
-        if tk >= FIN - 0.1:
-            break
-        dur = 0.42
-        sig, t = scie(hz(notes[idx]), dur, harm=10, clarte=0.8)
-        sig = sig * np.exp(-t * 9) * enveloppe(t, 0.003, 0.04, dur)
-        vol = 0.13 if b < 3 else 0.17
-        poser(arp, sig * vol * (1.0 if k % 2 == 0 else 0.8), tk)
 
-# ---------- mélodie (cloche douce) ----------
-# (croche de départ, note, durée en croches) pour 4 mesures G D Em C
-PHRASE = [
-    (0, 71, 2), (2, 74, 2), (4, 79, 3), (7, 78, 1),
-    (8, 76, 2), (10, 74, 2), (12, 78, 3), (15, 74, 1),
-    (16, 76, 2), (18, 79, 2), (20, 83, 3), (23, 81, 1),
-    (24, 79, 2), (26, 76, 2), (28, 74, 4),
-]
-def cloche(f, dur):
-    t = np.arange(int(dur * SR)) / SR
-    s = (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 6)
-         + 0.12 * np.sin(2 * np.pi * 3.01 * f * t) * np.exp(-t * 10))
-    return s * np.exp(-t * 2.8) * enveloppe(t, 0.004, 0.08, dur)
+def piano(m, dur=1.6):
+    t = temps(dur)
+    f = hz(m)
+    x = sum(np.sin(2 * np.pi * f * k * t * (1 + 0.0004 * k * k)) * np.exp(-t * (1.6 + k * 0.9)) / k for k in range(1, 9))
+    return x * np.minimum(1, t / 0.003)
 
-debut_phrase = 3
+
+def montee(dur):
+    t = temps(dur)
+    n = passe_haut(rng.standard_normal(len(t)), 1500) * (t / dur) ** 2.2 * 0.5
+    f = 200 * 2 ** (3 * t / dur)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR) * (t / dur) ** 2 * 0.25
+    return n + s
+
+
+# ---------- pistes ----------
+P = {k: vide() for k in ('impact', 'perc', 'cordes', 'cuivres', 'choeur', 'basse', 'piano', 'fx', 'tic')}
+NB = 30
+
+
+def section(b):
+    if b < 3:
+        return 'intro'
+    if b < 8:
+        return 'monte'
+    if b < 16:
+        return 'plein'
+    if b < 18:
+        return 'souffle'
+    if b == 18:
+        return 'tension'
+    if b < 26:
+        return 'final'
+    return 'fin'
+
+
+for b in IMPACTS:
+    poser(P['impact'], boom(), b * BAR, 1.0)
+    fond, _ = accord(b)
+    poser(P['impact'], braam(fond - 12 if fond > 45 else fond), b * BAR, 0.75)
+# dernier coup sur la toute fin
+poser(P['impact'], boom(2.5), 28 * BAR, 0.9)
+poser(P['impact'], braam(accord(28)[0] - 12, 3.5), 28 * BAR, 0.8)
+
 for b in range(NB):
-    if not melodie(b):
-        continue
-    pos = (b - debut_phrase) % 4
     t0 = b * BAR
-    for c, m, l in PHRASE:
-        if c // 8 != pos:
-            continue
-        tc = t0 + (c % 8) * BEAT / 2
-        if tc >= FIN - 0.1:
-            continue
-        poser(lead, cloche(hz(m), l * BEAT / 2 + 0.35) * 0.22, tc)
+    if t0 >= FIN:
+        break
+    sec = section(b)
+    fond, notes = accord(b)
 
-# ---------- effets : montées et crash ----------
-def montee_bruit(dur):
-    t = np.arange(int(dur * SR)) / SR
-    n = rng.standard_normal(len(t))
-    a = 0.2 + 0.75 * (t / dur)
-    n = lfilter([1 - 0.9], [1, -0.9], n) * 0 + n
-    return lfilter([1, -1], [1, -0.3], n) * (t / dur) ** 2 * 0.22 * a
+    # tic-tac de tension
+    if sec in ('intro', 'monte', 'tension'):
+        for k in range(8):
+            poser(P['tic'], tic(), t0 + k * BEAT / 2, 0.5 if k % 2 == 0 else 0.3)
 
-def crash():
-    t = np.arange(int(2.2 * SR)) / SR
-    n = lfilter([1, -1], [1, 0.1], rng.standard_normal(len(t)))
-    return n * np.exp(-t * 2.2) * 0.22
+    # cordes en ostinato (doubles croches)
+    if sec in ('monte', 'plein', 'final', 'tension') or (sec == 'intro' and b == 2):
+        motif = [0, 0, 12, 0, 7, 0, 12, 7, 0, 0, 12, 0, 7, 12, 15 if notes[1] - fond == 3 else 16, 12]
+        vol = {'intro': 0.25, 'monte': 0.35 + 0.08 * (b - 3), 'plein': 0.75, 'tension': 0.6, 'final': 0.85}[sec]
+        for k, o in enumerate(motif):
+            poser(P['cordes'], corde(fond + o, 0.16, 1800 if sec == 'monte' else 3200), t0 + k * BEAT / 4,
+                  vol * (1.0 if k % 4 == 0 else 0.7))
 
-for b in (2, 18):
-    poser(fx, montee_bruit(BAR), b * BAR)
-for b in (3, 11, 19, 26):
-    poser(fx, crash(), b * BAR)
+    # basse tenue
+    if sec in ('monte', 'plein', 'final', 'fin', 'tension'):
+        t = temps(BAR + 0.1)
+        x = passe_bas(scie(hz(fond - 24), t, voix=2, ecart=0.004), 220) + 0.7 * np.sin(2 * np.pi * hz(fond - 24) * t)
+        poser(P['basse'], x * tenue(t, 0.03, 0.15, BAR + 0.1), t0, 0.7)
+
+    # percussions épiques
+    if sec in ('plein', 'final'):
+        motif_t = [(0, 70, 1.0), (1.5, 90, 0.6), (2, 70, 0.9), (3, 110, 0.6), (3.5, 110, 0.7)]
+        for q, f0, g in motif_t:
+            poser(P['perc'], taiko(f0), t0 + q * BEAT, g)
+        for q in (1, 3):
+            poser(P['perc'], caisse(), t0 + q * BEAT, 0.45)
+    elif sec == 'monte':
+        poser(P['perc'], taiko(65), t0, 0.7)
+        poser(P['perc'], taiko(65), t0 + 2 * BEAT, 0.55)
+        if b >= 6:
+            for q in (1, 3):
+                poser(P['perc'], taiko(100), t0 + q * BEAT, 0.4)
+    elif sec == 'tension':     # roulement qui accélère vers le drop
+        n = 0
+        tk = 0.0
+        while tk < BAR - 0.02:
+            poser(P['perc'], caisse(0.12), t0 + tk, 0.2 + 0.7 * tk / BAR)
+            pas = 0.25 if tk < 0.5 else (0.125 if tk < 1.2 else 0.0625)
+            tk += pas
+            n += 1
+
+    # cuivres sur les temps forts
+    if sec in ('plein', 'final'):
+        for q, d in ((0, 0.7), (1.5, 0.25), (2, 0.9)):
+            poser(P['cuivres'], cuivres([fond - 12, fond - 5, fond], d), t0 + q * BEAT, 0.42)
+
+    # chœur
+    if sec in ('plein', 'final', 'fin') or b == 2:
+        poser(P['choeur'], choeur([n + 12 for n in notes], BAR + 0.4), t0, 0.5 if sec != 'fin' else 0.6)
+
+    # piano dans la respiration et au tout début
+    if sec in ('souffle', 'intro') and b > 0:
+        for k, o in enumerate([12, 19, 24, 19, 15 if notes[1] - fond == 3 else 16, 19, 24, 31]):
+            poser(P['piano'], piano(fond + o), t0 + k * BEAT / 2, 0.45)
+
+    # montées avant les gros impacts
+    if b + 1 in IMPACTS and b + 1 not in (0,):
+        poser(P['fx'], montee(BAR), t0, 0.7 if b + 1 in (11, 19, 26) else 0.4)
+
+# accord final tenu
+fond, notes = accord(28)
+poser(P['choeur'], choeur([n + 12 for n in notes], 3.8), 28 * BAR, 0.6)
+
 
 # ---------- mixage ----------
-def reverb(x, dur=1.8, seed=0):
+def reverb(x, dur=2.8, seed=0, couleur=0.6):
     r = np.random.default_rng(seed)
-    t = np.arange(int(dur * SR)) / SR
-    ir = r.standard_normal(len(t)) * np.exp(-t * 3.2)
-    ir = lfilter([0.3], [1, -0.7], ir)
+    t = temps(dur)
+    ir = passe_bas(r.standard_normal(len(t)), 5000) * np.exp(-t * 2.2)
+    ir[: int(0.02 * SR)] *= np.linspace(0, 1, int(0.02 * SR))
     y = fftconvolve(x, ir)[:N]
-    return y / (np.max(np.abs(ir)) * 40)
+    return y / np.sqrt(np.sum(ir ** 2)) * 0.06 * couleur
 
-sec = pad * pompe * 0.9 + bass * pompe * 0.55
-amb = pad * pompe + arp * 0.8 + lead * 0.9 + clap * 0.4
-G_ = sec + kick * 0.95 + clap * 0.45 + hat * 0.5 + arp * pompe * 0.9 + lead + fx
-D_ = G_.copy()
-# un peu de largeur : arpège et charleston légèrement décalés
-dec = int(0.012 * SR)
-D_ += np.concatenate([np.zeros(dec), (arp * 0.25 + hat * 0.15)[:-dec]]) - (arp * 0.25 + hat * 0.15)
-G_ += reverb(amb, seed=1) * 1.0
-D_ += reverb(amb, seed=2) * 1.0
 
-st = np.stack([G_, D_], axis=1)
-st = np.tanh(st / np.max(np.abs(st)) * 1.3)
-# fondu de fin
+def norm(x):
+    m = np.max(np.abs(x))
+    return x / m if m else x
+
+
+mix = {
+    'impact': 0.95, 'perc': 0.8, 'cordes': 0.45, 'cuivres': 0.55, 'choeur': 0.32,
+    'basse': 0.5, 'piano': 0.35, 'fx': 0.45, 'tic': 0.18,
+}
+pistes = {k: norm(v) * g for k, v in P.items() for g in [mix[k]]}
+sec_ = sum(pistes.values())
+envoi = pistes['perc'] * 0.6 + pistes['cordes'] * 0.8 + pistes['cuivres'] * 0.7 + pistes['choeur'] * 1.2 + pistes['piano'] + pistes['impact'] * 0.5
+gauche = sec_ + reverb(envoi, seed=3) + pistes['cordes'] * 0.15 - pistes['piano'] * 0.1
+droite = sec_ + reverb(envoi, seed=4) - pistes['cordes'] * 0.15 + pistes['piano'] * 0.1
+
+st = np.stack([gauche, droite], axis=1)
+st = np.tanh(norm(st) * 1.5)
 fin_i = int(FIN * SR)
-fo = int(2.5 * SR)
-env = np.ones(N)
-env[fin_i - fo:fin_i] = np.linspace(1, 0, fo) ** 1.5
-env[fin_i:] = 0
-st *= env[:, None]
-fi = int(0.05 * SR)
-st[:fi] *= np.linspace(0, 1, fi)[:, None]
-st = st / np.max(np.abs(st)) * 0.89
+fo = int(1.8 * SR)
+e = np.ones(N)
+e[fin_i - fo:fin_i] = np.linspace(1, 0, fo) ** 1.3
+e[fin_i:] = 0
+st *= e[:, None]
+st = norm(st) * 0.89
 
 pcm = (st * 32767).astype('<i2').tobytes()
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-',

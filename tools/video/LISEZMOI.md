@@ -1,6 +1,6 @@
 # Vidéo de lancement Birdy Agent (Remotion)
 
-Vidéo verticale 1080x1920, 30 i/s, 59,5 s, avec une musique originale libre de droits
+Vidéo verticale 1080x1920, 30 i/s, 59,5 s, avec une musique originale épique, libre de droits
 (`musique.py` la génère dans `public/musique.mp3`, 120 BPM, calée sur les scènes).
 
 ```bash
