@@ -39,3 +39,12 @@
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
+
+/flyer/*.pdf
+  Content-Disposition: attachment
+/flyer/*.mp4
+  Content-Disposition: attachment
+/flyer/flyer-birdy-agent.jpg
+  Content-Disposition: attachment
+/flyer/affiche-birdy-agent-9x16.jpg
+  Content-Disposition: attachment
