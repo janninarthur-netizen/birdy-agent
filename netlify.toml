@@ -1,0 +1,4 @@
+# Le site est hébergé sur Cloudflare Pages (birdyagent.com).
+# Ce fichier empêche l'ancien projet Netlify de refaire une mise en ligne à chaque modification.
+[build]
+  ignore = "exit 0"
