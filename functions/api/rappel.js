@@ -53,6 +53,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
 
   const msg = {
     topic: env.NTFY_TOPIC,
+    icon: "https://birdyagent.com/favicon-192.png",
     title: "Bonjour ! " + ouvertes.length + " demande" + (ouvertes.length > 1 ? "s" : "") + " à traiter",
     message: lignes.join("\n"), tags: ["sunrise", "golf"], priority: urgents.length ? 4 : 3,
     actions: [{ action: "view", label: "Ouvrir le suivi", url: new URL("/suivi/", request.url).href }],

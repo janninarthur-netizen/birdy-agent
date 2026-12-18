@@ -34,7 +34,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     const actions = [{ action: "view", label: "Appeler " + d.prenom, url: "tel:+" + tel }];
     if (id) actions.push({ action: "view", label: "Suivi", url: new URL("/suivi/?id=" + id, request.url).href });
     await fetch("https://ntfy.sh/", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({
-      topic: env.NTFY_TOPIC, title: "Nouveau pro candidat : " + d.prenom + " " + d.nom,
+      topic: env.NTFY_TOPIC, icon: "https://birdyagent.com/favicon-192.png", click: "https://birdyagent.com/suivi/", title: "Nouveau pro candidat : " + d.prenom + " " + d.nom,
       message: [d.golf_attache, d.diplome, d.specialites, d.tel + (d.email ? " · " + d.email : "")].filter(Boolean).join("\n"),
       tags: ["golf", "star"], priority: 3, actions }) }).catch(() => {});
   }

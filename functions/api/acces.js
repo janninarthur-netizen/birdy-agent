@@ -19,7 +19,7 @@ export async function onRequestPost({ request, env }) {
     await env.DEMANDES.put("jeton:" + j, "1", { expirationTtl: 900 });
     const lien = new URL("/suivi/#jeton=" + j, request.url).href;
     await fetch("https://ntfy.sh/", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({
-      topic: env.NTFY_TOPIC, title: "Connexion au suivi Birdy", priority: 4, tags: ["key"],
+      topic: env.NTFY_TOPIC, icon: "https://birdyagent.com/favicon-192.png", title: "Connexion au suivi Birdy", priority: 4, tags: ["key"],
       message: "Appuyez sur « Me connecter » pour ouvrir le suivi des demandes sans code. Lien valable 15 minutes, une seule fois. " +
         "Si vous n’avez rien demandé, ignorez ce message.",
       actions: [{ action: "view", label: "Me connecter", url: lien }],

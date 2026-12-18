@@ -54,7 +54,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (id) actions.push({ action: "view", label: "Suivi", url: new URL("/suivi/?id=" + id, request.url).href });
   waitUntil(envoyerAlerte(env, { titre: "Demande de cours : " + d.prenom, texte, actions, email: d.email, prenom: d.prenom }));
   if (!env.NTFY_TOPIC) return id ? json(200, { ok: true }) : json(500, { erreur: "Service indisponible" });
-  const msg = { topic: env.NTFY_TOPIC, title: "Demande de cours : " + d.prenom, message: texte, tags: ["golf", "mortar_board"], priority: 4, actions };
+  const msg = { topic: env.NTFY_TOPIC, title: "Demande de cours : " + d.prenom, message: texte, tags: ["golf", "mortar_board"], priority: 4, actions, icon: "https://birdyagent.com/favicon-192.png", click: id ? new URL("/suivi/?id=" + id, request.url).href : "https://birdyagent.com/suivi/" };
   if (env.NTFY_EMAIL) msg.email = env.NTFY_EMAIL;
   const r = await fetch("https://ntfy.sh/", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(msg) });
   if (!r.ok && !id) return json(502, { erreur: "Envoi impossible" });
