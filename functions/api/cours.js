@@ -5,6 +5,7 @@ import { normaliserTel } from "./demande.js";
 import { golfs } from "../../lib/golf-providers.js";
 import { enregistrer } from "../../lib/demandes.js";
 import { messages, lienWhatsApp } from "../../lib/messages.js";
+import { envoyerAlerte } from "../../lib/alerte.js";
 import { envoyerConfirmation } from "../../lib/confirmation.js";
 
 const propre = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f]+/g, " ").trim().slice(0, max);
@@ -48,10 +49,11 @@ export async function onRequestPost({ request, env, waitUntil }) {
     d.dispos ? "Disponibilités : " + d.dispos : "", [d.budget ? "budget " + d.budget : "", d.objectif].filter(Boolean).join(" · "),
     d.prenom + " · " + d.tel + (d.email ? " · " + d.email : ""), d.note ? "Note : " + d.note : "",
   ].filter(Boolean).join("\n");
-  if (!env.NTFY_TOPIC) return id ? json(200, { ok: true }) : json(500, { erreur: "Service indisponible" });
   const actions = [{ action: "view", label: "WhatsApp " + d.prenom, url: lienWhatsApp(tel, messages({ type: "cours", ...d, golf: golf ? { n: golf.n, v: golf.v } : null }).client) },
     { action: "view", label: "Appeler", url: "tel:+" + tel }];
   if (id) actions.push({ action: "view", label: "Suivi", url: new URL("/suivi/?id=" + id, request.url).href });
+  waitUntil(envoyerAlerte(env, { titre: "Demande de cours : " + d.prenom, texte, actions, email: d.email, prenom: d.prenom }));
+  if (!env.NTFY_TOPIC) return id ? json(200, { ok: true }) : json(500, { erreur: "Service indisponible" });
   const msg = { topic: env.NTFY_TOPIC, title: "Demande de cours : " + d.prenom, message: texte, tags: ["golf", "mortar_board"], priority: 4, actions };
   if (env.NTFY_EMAIL) msg.email = env.NTFY_EMAIL;
   const r = await fetch("https://ntfy.sh/", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(msg) });

@@ -6,6 +6,7 @@ import { golfs } from "../../lib/golf-providers.js";
 import { enregistrer } from "../../lib/demandes.js";
 import { messages, lienWhatsApp } from "../../lib/messages.js";
 import { envoyerConfirmation } from "../../lib/confirmation.js";
+import { envoyerAlerte } from "../../lib/alerte.js";
 
 const propre = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f]+/g, " ").trim().slice(0, max);
 const json = (status, body) => Response.json(body, { status });
@@ -50,15 +51,16 @@ export async function onRequestPost({ request, env, waitUntil }) {
     date, ...d, tel_e164: tel,
   });
   waitUntil(envoyerConfirmation(env, { type: "depart", date, ...d, golf: { n: golf.n, v: golf.v } }));
-  if (!env.NTFY_TOPIC) {
-    console.error("NTFY_TOPIC manquant");
-    return id ? json(200, { ok: true }) : json(500, { erreur: "Service indisponible" });
-  }
   // Boutons de la notification : WhatsApp avec le message déjà écrit, appel, fiche de suivi
   const m = messages({ type: "depart", date, ...d, golf: { n: golf.n, v: golf.v, tf: golf.tf } });
   const actions = [{ action: "view", label: "WhatsApp " + d.prenom, url: lienWhatsApp(tel, m.client) },
     { action: "view", label: "Appeler", url: "tel:+" + tel }];
   if (id) actions.push({ action: "view", label: "Suivi", url: new URL("/suivi/?id=" + id, request.url).href });
+  waitUntil(envoyerAlerte(env, { titre: "Demande de départ : " + golf.n + " · " + d.prenom, texte, actions, email: d.email, prenom: d.prenom }));
+  if (!env.NTFY_TOPIC) {
+    console.error("NTFY_TOPIC manquant");
+    return id ? json(200, { ok: true }) : json(500, { erreur: "Service indisponible" });
+  }
   const msg = { topic: env.NTFY_TOPIC, title: "Demande de départ : " + golf.n, message: texte, tags: ["golf", "calendar"], priority: 4, actions };
   if (env.NTFY_EMAIL) msg.email = env.NTFY_EMAIL;
   const r = await fetch("https://ntfy.sh/", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(msg) });

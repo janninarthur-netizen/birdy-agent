@@ -5,6 +5,7 @@
 import { enregistrer } from "../../lib/demandes.js";
 import { messages, lienWhatsApp } from "../../lib/messages.js";
 import { envoyerConfirmation } from "../../lib/confirmation.js";
+import { envoyerAlerte } from "../../lib/alerte.js";
 
 function propre(v, max) {
   return String(v == null ? "" : v).replace(/[\u0000-\u001f]+/g, " ").trim().slice(0, max);
@@ -57,20 +58,17 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const id = await enregistrer(env, { type: "voyage", titre: d.destination + " · " + d.groupe, ...d, tel_e164: tel });
   // E-mail de confirmation au client (s'il a donné son e-mail et si BREVO_API_KEY est réglé), sans retarder la réponse
   waitUntil(envoyerConfirmation(env, { type: "voyage", ...d }));
+  const actions = [{ action: "view", label: "WhatsApp " + d.prenom, url: lienWhatsApp(tel, messages({ type: "voyage", ...d }).client) },
+    { action: "view", label: "Appeler", url: "tel:+" + tel }];
+  if (id) actions.push({ action: "view", label: "Suivi", url: new URL("/suivi/?id=" + id, request.url).href });
+  const titre = "Nouvelle demande Birdy : " + d.prenom;
+  // E-mail d'alerte au conseiller (contact@birdyagent.com)
+  waitUntil(envoyerAlerte(env, { titre, texte, actions, email: d.email, prenom: d.prenom }));
   if (!env.NTFY_TOPIC) {
     console.error("NTFY_TOPIC manquant");
     return id ? json(200, { ok: true }) : json(500, { erreur: "Service indisponible" });
   }
-  const msg = {
-    topic: env.NTFY_TOPIC,
-    title: "Nouvelle demande Birdy : " + d.prenom,
-    message: texte,
-    tags: ["golf"],
-    priority: 4,
-    actions: [{ action: "view", label: "WhatsApp " + d.prenom, url: lienWhatsApp(tel, messages({ type: "voyage", ...d }).client) },
-      { action: "view", label: "Appeler", url: "tel:+" + tel }],
-  };
-  if (id) msg.actions.push({ action: "view", label: "Suivi", url: new URL("/suivi/?id=" + id, request.url).href });
+  const msg = { topic: env.NTFY_TOPIC, title: titre, message: texte, tags: ["golf"], priority: 4, actions };
   if (env.NTFY_EMAIL) msg.email = env.NTFY_EMAIL;
   const r = await fetch("https://ntfy.sh/", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(msg) });
   if (!r.ok) { console.error("ntfy " + r.status + " " + (await r.text()).slice(0, 200)); if (!id) return json(502, { erreur: "Envoi impossible" }); }
