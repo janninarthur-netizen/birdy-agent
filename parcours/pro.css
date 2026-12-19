@@ -152,7 +152,7 @@ html.pro .gp-viz{height:min(640px,74vh)}
 /* Outil sur fond photo vert profond (plus de blanc pur) */
 html.pro .gp-band{background:
   linear-gradient(180deg,rgba(10,30,23,1) 0%,rgba(10,30,23,.86) 18%,rgba(14,48,38,.82) 70%,rgba(10,30,23,.94) 100%),
-  url(/assets/img/parcours-vue-aerienne.webp) center/cover!important;padding-bottom:70px!important}
+  url(/assets/img/parcours-vue-aerienne.webp?v=604326a9) center/cover!important;padding-bottom:70px!important}
 html.pro .gp-band .gp-src{color:rgba(232,241,236,.6)!important}
 html.pro .gp-app{box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
 html.pro .gp-res{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
@@ -193,7 +193,7 @@ html.pro .gp-band .gp-map{height:min(560px,calc(100vh - 120px))}
 html.pro .gp-regions{padding:56px 0 40px;background:linear-gradient(180deg,#0A1E17 0%,#0A1E17 70%,rgba(10,30,23,.96) 100%)}
 html.pro .gp-band{padding-top:30px!important;background:
   linear-gradient(180deg,#0A1E17 0%,rgba(10,30,23,.78) 22%,rgba(14,48,38,.74) 70%,#0A1E17 100%),
-  url(/assets/img/parcours-vue-aerienne.webp) center/cover!important}
+  url(/assets/img/parcours-vue-aerienne.webp?v=604326a9) center/cover!important}
 html.pro .gp-app{margin-top:0!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
 html.pro .gp-app-h h2{color:#FFFFFF!important}
 html.pro .gp-k{color:#A3C9B8}
@@ -229,7 +229,7 @@ html.pro .gp-cap{bottom:24px}
 /* ===== Un seul fond photo continu (green au coucher du soleil, fondu vert) derrière en-tête, régions et outil ===== */
 html.pro main.gp{background:
   linear-gradient(180deg,rgba(10,30,23,.70) 0%,rgba(10,30,23,.78) 45%,rgba(10,30,23,.86) 100%),
-  url(/assets/img/green-coucher-soleil.webp) center top/cover fixed;background-color:#0A1E17}
+  url(/assets/img/green-coucher-soleil.webp?v=0381a5b3) center top/cover fixed;background-color:#0A1E17}
 html.pro main.gp .gp-hero,html.pro main.gp .gp-regions,html.pro main.gp .gp-band{background:transparent!important}
 html.pro main.gp .gp-hero .gp-bg{display:none}
 html.pro main.gp .gp-hero .veil{background:linear-gradient(90deg,rgba(10,30,23,.45) 0%,rgba(10,30,23,.15) 50%,rgba(10,30,23,0) 100%)!important}

@@ -22,7 +22,7 @@ html.pro main.gp.db{color:#E8F1EC}
   border:1px solid rgba(208,228,220,.22);box-shadow:0 40px 90px -44px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.12)}
 .dh-scene.tourne{cursor:grabbing}
 .dh-scene canvas,.sw-scene canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
-.dh-scene.sans3d{background:linear-gradient(180deg,rgba(10,30,23,.2),rgba(10,30,23,.75)),url(/assets/img/green-coucher-soleil.webp) center/cover;cursor:default}
+.dh-scene.sans3d{background:linear-gradient(180deg,rgba(10,30,23,.2),rgba(10,30,23,.75)),url(/assets/img/green-coucher-soleil.webp?v=0381a5b3) center/cover;cursor:default}
 .dh-pins{position:absolute;inset:0;pointer-events:none}
 .dh-pins>*{position:absolute;left:0;top:0;translate:-50% -50%;pointer-events:auto;cursor:pointer;will-change:transform}
 .dh-num{width:34px;height:34px;border-radius:50%;border:2px solid #fff;background:rgba(10,30,23,.7);color:#fff;font:700 14px/1 var(--body);display:grid;place-items:center;transition:background .25s,color .25s,width .25s,height .25s}

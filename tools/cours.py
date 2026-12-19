@@ -82,7 +82,7 @@ def page():
 <div class="in cp-grid">
   <aside class="cp-side">
     <div class="gp-chat cp-chat">
-      <div class="gp-chat-h"><img src="/favicon-96.png" alt="" width="44" height="44"><div><b>Birdy</b><span><i class="gp-dot"></i>Votre conseiller cours · répond tout de suite</span></div></div>
+      <div class="gp-chat-h"><img src="/logo.webp" alt="" width="44" height="44"><div><b>Birdy</b><span><i class="gp-dot"></i>Votre conseiller cours · répond tout de suite</span></div></div>
       <div class="gp-log" id="cp-say" aria-live="polite"><div class="gm b">Bonjour ! Je vous aide à trouver le bon cours. Quel est votre niveau, et près de quelle ville souhaitez-vous apprendre ?</div></div>
       <div class="gp-sugg" id="cp-sugg"><button type="button">Je débute, près de Lyon</button><button type="button">Stage de 3 jours en avril</button><button type="button">Analyser mon swing à Paris</button></div>
       <form class="gp-ask" id="cp-ask" autocomplete="off"><label class="sr" for="cp-q">Votre message à Birdy</label>

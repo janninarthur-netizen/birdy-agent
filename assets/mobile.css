@@ -17,7 +17,7 @@
     background:
       radial-gradient(120% 55% at 50% 0%,rgba(91,192,138,.16),rgba(91,192,138,0) 70%),
       linear-gradient(180deg,rgba(10,30,23,.88) 0%,rgba(13,46,34,.62) 34%,rgba(10,32,24,.72) 66%,rgba(8,24,18,.94) 100%),
-      url(/assets/img/green-coucher-soleil.webp) 58% 72%/cover no-repeat;
+      url(/assets/img/green-coucher-soleil.webp?v=0381a5b3) 58% 72%/cover no-repeat;
     background-color:#0A1E17}
 
   /* ---------- 1. Carrousels horizontaux au pouce (au lieu des longues piles de cartes) ---------- */

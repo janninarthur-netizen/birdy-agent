@@ -28,7 +28,7 @@ _H = {}
 
 
 def version(t):
-    """Ajoute ?v=<empreinte> à chaque script et feuille de style du site.
+    """Ajoute ?v=<empreinte> à chaque script, feuille de style et image du site.
     Les navigateurs gardent ces fichiers en mémoire : avec l'empreinte, toute modification change l'adresse et la nouvelle version est chargée."""
     import hashlib
     import os
@@ -40,7 +40,9 @@ def version(t):
         if f not in _H:
             _H[f] = hashlib.md5(open(f, "rb").read()).hexdigest()[:8]
         return f'{m.group(1)}="{m.group(2)}?v={_H[f]}"'
-    return re.sub(r'(src|href)="(/(?:assets|parcours|cours|debuter|golf)/[\w./-]+\.(?:js|css))(?:\?v=\w+)?"', rep, t)
+    t = re.sub(r'(src|href)="(/(?:assets|parcours|cours|debuter|golf)/[\w./-]+\.(?:js|css))(?:\?v=\w+)?"', rep, t)
+    # images aussi : une image remplacée (par exemple en meilleure qualité) change d'adresse et n'est plus servie depuis le cache
+    return re.sub(r'(src|href)="(/(?:logo\.webp|assets/img/[\w.-]+\.(?:webp|jpg|png)))(?:\?v=\w+)?"', rep, t)
 
 
 if __name__ == "__main__":

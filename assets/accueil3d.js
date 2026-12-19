@@ -15,7 +15,7 @@
   // au doigt, le premier toucher choisit le pôle (le second ouvre la page)
   addEventListener("pointerdown", function (e) { if (e.pointerType === "touch") tactile = true; else if (e.pointerType === "mouse") tactile = matchMedia("(hover: none)").matches; }, true);
   box.hidden = false; sec.classList.add("en3d");
-  var DPR = Math.min(window.devicePixelRatio || 1, tactile ? 1.75 : 2), qualite = DPR;      // résolution du rendu, abaissée toute seule si l'appareil peine
+  var DPR = Math.min(window.devicePixelRatio || 1, 2), qualite = DPR, PLANCHER = Math.min(DPR, 1.25);      // résolution du rendu, abaissée toute seule si l'appareil peine
   r.setPixelRatio(DPR); r.outputEncoding = T.sRGBEncoding; r.toneMapping = T.ACESFilmicToneMapping; r.toneMappingExposure = 1.12;
   var halo = document.getElementById("h3-halo");
   box.insertBefore(r.domElement, halo ? halo.nextSibling : box.firstChild);
@@ -103,7 +103,7 @@
   var piece = mesh(new T.CylinderGeometry(1.22, 1.22, 0.14, 96), [DORE, face, DORE], 0, 0, 0, medaillon); piece.rotation.x = Math.PI / 2;
   mesh(new T.TorusGeometry(1.24, 0.07, 20, 120), DORE, 0, 0, 0.0, medaillon);
   mesh(new T.TorusGeometry(1.1, 0.012, 8, 120), DORE, 0, 0, 0.072, medaillon);
-  new T.TextureLoader().load("/logo.webp", function (t) { t.encoding = T.sRGBEncoding; t.anisotropy = 8; t.center.set(0.5, 0.5); t.rotation = Math.PI / 2; face.map = t; face.color.set(0xffffff); face.needsUpdate = true; });
+  new T.TextureLoader().load("/assets/img/logo-1024.webp?v=2", function (t) { t.encoding = T.sRGBEncoding; t.anisotropy = r.capabilities.getMaxAnisotropy(); t.center.set(0.5, 0.5); t.rotation = Math.PI / 2; face.map = t; face.color.set(0xffffff); face.needsUpdate = true; });
   var anneaux = [[1.72, mb(MENTHE, { transparent: true, opacity: 0.9, fog: false }), 0.012, 0.5], [2.02, DORE, 0.018, -0.35], [2.32, mb(MENTHE, { transparent: true, opacity: 0.5, fog: false }), 0.01, 0.2]].map(function (a, i) {
     var t = mesh(new T.TorusGeometry(a[0], a[2], 10, 140), a[1], 0, 0, 0, centre); t.rotation.set(1.1 + i * 0.5, i * 0.9, 0); t.userData.v = a[3]; return t;
   });
@@ -257,8 +257,8 @@
     requestAnimationFrame(boucle);
     if (!visible || document.hidden) return;
     var t = ((now || t0) - t0) / 1000, brut = t - dernier, dt = Math.min(0.05, brut); dernier = t;
-    // fluidité : si les images mettent trop de temps, on baisse la résolution par paliers (jamais sous 0,6)
-    if (brut < 1) { lent = lent * 0.8 + brut * 0.2; if (++vues > 12 && lent > 0.04 && qualite > 0.6) { qualite = Math.max(0.6, qualite - 0.3); r.setPixelRatio(qualite); r.setSize(W, H, false); vues = 0; lent = 0.016; } }
+    // fluidité : si les images mettent trop de temps, on baisse la résolution par paliers (jamais sous 1,25 pour rester net)
+    if (brut < 1) { lent = lent * 0.8 + brut * 0.2; if (++vues > 12 && lent > 0.04 && qualite > PLANCHER) { qualite = Math.max(PLANCHER, qualite - 0.25); r.setPixelRatio(qualite); r.setSize(W, H, false); vues = 0; lent = 0.016; } }
     // orbite : tourne doucement ; si un pôle est choisi, il vient devant par le plus court chemin
     if (actif >= 0 && !bas) { var d = AV - (rot + actif * Math.PI / 2); d = Math.atan2(Math.sin(d), Math.cos(d)); rot += d * Math.min(1, dt * 3.2); }
     else if (!bas && !calme) rot += dt * 0.11;

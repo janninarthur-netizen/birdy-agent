@@ -280,7 +280,7 @@ def page_app(golfs, maj):
   <p class="tag">Birdy Golf · Réserver un parcours en France</p>
   <h1 class="gp-slogan">Du clic au <em>tee</em>, en un swing.</h1>
   <div class="gp-chat" id="gp-chat">
-    <div class="gp-chat-h"><img src="/favicon-96.png" alt="" width="44" height="44"><div><b>Birdy</b><span><i class="gp-dot"></i>Votre concierge golf · répond tout de suite</span></div></div>
+    <div class="gp-chat-h"><img src="/logo.webp" alt="" width="44" height="44"><div><b>Birdy</b><span><i class="gp-dot"></i>Votre concierge golf · répond tout de suite</span></div></div>
     <div class="gp-log" id="gp-say" aria-live="polite"><div class="gm b">Bonjour ! Dites-moi où et quand vous voulez jouer, et à combien : je vous trouve les parcours 18 trous et je transmets votre demande de départ.</div></div>
     <div class="gp-sugg" id="gp-sugg"><button type="button">Samedi matin près de Paris</button><button type="button">Un 18 trous à Bordeaux pour 4</button><button type="button">Jouer près de Nice demain</button></div>
     <form class="gp-ask" id="gp-ask" autocomplete="off">

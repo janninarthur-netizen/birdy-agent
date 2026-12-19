@@ -209,7 +209,7 @@ def page():
   <div class="bc-place" id="bc-place">
     <div class="bc-pan" id="bc-pan" aria-label="Birdy, votre coach pour débuter">
       <div class="gp-chat">
-        <div class="gp-chat-h"><img src="/favicon-96.png" alt="" width="48" height="48"><div><b>Birdy</b><span><i class="gp-dot"></i>Votre coach pour débuter · répond tout de suite</span></div><button type="button" class="bc-x" id="bc-x" aria-label="Replacer Birdy en haut de la page">×</button></div>
+        <div class="gp-chat-h"><img src="/logo.webp" alt="" width="48" height="48"><div><b>Birdy</b><span><i class="gp-dot"></i>Votre coach pour débuter · répond tout de suite</span></div><button type="button" class="bc-x" id="bc-x" aria-label="Replacer Birdy en haut de la page">×</button></div>
         <div class="gp-log" id="db-say" aria-live="polite"><div class="gm b">Bonjour ! Je suis Birdy, votre coach pour débuter. Ici, aucune question n’est bête : posez la vôtre.</div></div>
         <div class="gp-sugg" id="db-sugg"><button type="button">Par où commencer ?</button><button type="button">C’est quoi la carte verte ?</button><button type="button">Combien de temps pour savoir jouer ?</button><button type="button">Je suis gaucher, ça change quoi ?</button><button type="button">Quels clubs pour débuter ?</button></div>
         <form class="gp-ask" id="db-form" autocomplete="off"><label class="sr" for="db-q">Votre question à Birdy</label>
@@ -330,7 +330,7 @@ def page():
 </div></section>
 </main>
 
-<button type="button" class="bc-btn" id="bc-btn" aria-expanded="false" aria-controls="bc-pan"><img src="/favicon-96.png" alt="" width="44" height="44"><span><b>Birdy</b><small>Une question ?</small></span></button>
+<button type="button" class="bc-btn" id="bc-btn" aria-expanded="false" aria-controls="bc-pan"><img src="/logo.webp" alt="" width="44" height="44"><span><b>Birdy</b><small>Une question ?</small></span></button>
 <script id="db-data" type="application/json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script defer src="/assets/parcours.js"></script>
