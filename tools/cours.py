@@ -147,7 +147,7 @@ def page():
       <label>Téléphone<input name="tel" required maxlength="20" inputmode="tel" autocomplete="tel"></label></div>
     <label>E-mail (facultatif)<input name="email" type="email" maxlength="120" autocomplete="email"></label>
     <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <label class="gp-ok"><input type="checkbox" name="accord" value="oui" required> J’accepte d’être recontacté au sujet de ma demande (<a href="/mentions-legales">données personnelles</a>).</label>
+    <label class="gp-ok"><input type="checkbox" name="accord" value="oui" required> J’accepte d’être recontacté au sujet de ma demande (<a href="/confidentialite">données personnelles</a>).</label>
     <button class="btn gold" type="submit">Envoyer ma demande de cours</button>
     <p class="gp-msg" id="cd-msg" aria-live="polite"></p>
   </form>
@@ -165,7 +165,7 @@ def page():
     <div class="gp-row"><label>Téléphone<input name="tel" required maxlength="20" inputmode="tel"></label><label>E-mail<input name="email" type="email" maxlength="120"></label></div>
     <label>Site web ou réseaux (facultatif)<input name="site_web" maxlength="160"></label>
     <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <label class="gp-ok"><input type="checkbox" name="accord" value="oui" required> J’accepte d’être recontacté par Birdy Agent (<a href="/mentions-legales">données personnelles</a>).</label>
+    <label class="gp-ok"><input type="checkbox" name="accord" value="oui" required> J’accepte d’être recontacté par Birdy Agent (<a href="/confidentialite">données personnelles</a>).</label>
     <button class="btn gold" type="submit">Envoyer ma candidature</button>
     <p class="gp-msg" id="cpp-msg" aria-live="polite"></p>
   </form>

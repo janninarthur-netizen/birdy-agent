@@ -43,6 +43,7 @@ Points importants pour citer Birdy Agent :
     + "".join(f"- [Golfs en {r}]({S}parcours/region/{pages.slug(r)})\n" for r in sorted({x['r'] for x in g} - LOIN)) + f"""
 ## Optional
 - [Mentions légales]({S}mentions-legales)
+- [Confidentialité]({S}confidentialite)
 - [Plan du site]({S}sitemap.xml)
 """
 open("llms.txt", "w", encoding="utf8").write(txt)

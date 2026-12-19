@@ -132,7 +132,7 @@ def foot():
 <script>{WA_JS}</script>
 <footer><div class="in">
   <div><strong>BIRDY AGENT</strong><span>Le golf sur mesure · séjours golf de groupe</span></div>
-  <div class="links"><a href="/">Accueil</a><a href="/parcours/">Réserver un parcours en France</a><a href="/voyages/">Voyages golf</a><a href="/debuter/">Débuter le golf</a><a href="/cours/">Cours avec un Pro</a><a href="/golf/">Toutes les destinations</a><a href="/guides/">Idées de séjours</a><a href="/a-propos/">À propos</a><a href="/mentions-legales.html">Mentions légales</a></div>
+  <div class="links"><a href="/">Accueil</a><a href="/parcours/">Réserver un parcours en France</a><a href="/voyages/">Voyages golf</a><a href="/debuter/">Débuter le golf</a><a href="/cours/">Cours avec un Pro</a><a href="/golf/">Toutes les destinations</a><a href="/guides/">Idées de séjours</a><a href="/a-propos/">À propos</a><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite">Confidentialité</a></div>
   <div class="contact"><div class="tel">{TEL}</div><a class="mail" href="mailto:{MAIL}">{MAIL}</a></div>
 </div></footer>
 </body>
@@ -439,5 +439,6 @@ if __name__ == "__main__":
     p, html_ = page_index(D)
     open(p, "w", encoding="utf8").write(html_)
     paths.append("mentions-legales.html")
+    paths.append("confidentialite.html")
     open("sitemap.xml", "w", encoding="utf8").write(sitemap(paths))
     print(len(D), "pages destinations, index et sitemap générés")

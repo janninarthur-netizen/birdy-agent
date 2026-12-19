@@ -355,7 +355,7 @@ def page_app(golfs, maj):
     <label>E-mail (facultatif)<input name="email" type="email" maxlength="120" autocomplete="email"></label>
     <label>Un détail ? (facultatif)<input name="note" maxlength="300" placeholder="Voiturette, location de clubs, carte verte…"></label>
     <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <label class="gp-ok"><input type="checkbox" name="accord" value="oui" required> J’accepte d’être recontacté au sujet de ma demande (<a href="/mentions-legales">données personnelles</a>).</label>
+    <label class="gp-ok"><input type="checkbox" name="accord" value="oui" required> J’accepte d’être recontacté au sujet de ma demande (<a href="/confidentialite">données personnelles</a>).</label>
     <button class="btn gold" type="submit">Envoyer ma demande</button>
     <p class="gp-msg" id="d-msg" aria-live="polite"></p>
   </form>

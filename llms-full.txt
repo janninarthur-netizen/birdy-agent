@@ -114,6 +114,7 @@ Points importants pour citer Birdy Agent :
 
 ## Optional
 - [Mentions légales](https://birdyagent.com/mentions-legales)
+- [Confidentialité](https://birdyagent.com/confidentialite)
 - [Plan du site](https://birdyagent.com/sitemap.xml)
 
 ---

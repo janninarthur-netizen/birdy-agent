@@ -20,6 +20,7 @@ def propre(t):
     t = re.sub(r'href="(/?(?:golf|guides|parcours|voyages|cours|debuter)/)index\.html', r'href="/\1', t.replace('href="golf/', 'href="/golf/'))
     t = re.sub(r'href="(/(?:golf|guides|parcours)/[\w/-]+)\.html', r'href="\1', t)
     t = re.sub(r'href="/?mentions-legales\.html"', 'href="/mentions-legales"', t)
+    t = re.sub(r'href="/?confidentialite\.html"', 'href="/confidentialite"', t)
     t = t.replace('href="//', 'href="/')
     return t
 
@@ -46,7 +47,7 @@ def version(t):
 
 
 if __name__ == "__main__":
-    for f in ["index.html", "voyages/index.html", "404.html", "mentions-legales.html", "suivi/index.html"] + glob.glob("golf/*.html") + glob.glob("golf/pays/*.html") + glob.glob("guides/*.html") + glob.glob("parcours/**/*.html", recursive=True) + ["a-propos/index.html", "cours/index.html", "debuter/index.html"]:
+    for f in ["index.html", "voyages/index.html", "404.html", "mentions-legales.html", "confidentialite.html", "suivi/index.html"] + glob.glob("golf/*.html") + glob.glob("golf/pays/*.html") + glob.glob("guides/*.html") + glob.glob("parcours/**/*.html", recursive=True) + ["a-propos/index.html", "cours/index.html", "debuter/index.html"]:
         try:
             s = open(f, encoding="utf8").read()
         except FileNotFoundError:

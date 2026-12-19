@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Confidentialité · Birdy Agent</title>
+<meta name="description" content="Comment Birdy Agent utilise vos données : ce que nous recevons quand vous faites une demande, pourquoi, avec qui, combien de temps, et comment exercer vos droits.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<style>
+:root{--pine:#0E3A31;--ink:#10261E;--muted:#51675D;--line:#D5E3DA;--mist:#EEF5F0}
+body{margin:0;background:#FFFFFF;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px max(16px,env(safe-area-inset-left,0px)) 64px}
+a{color:#2F7A55}
+h1{font:700 40px/1.1 Georgia,serif;color:var(--pine);margin:12px 0 12px}
+h2{font:600 20px/1.3 system-ui,sans-serif;color:var(--pine);margin:32px 0 8px}
+.maj{color:var(--muted);margin:0 0 24px}
+.top{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--pine);font-weight:600}
+.top img{width:48px;height:48px}
+.resume{background:var(--mist);border-radius:14px;padding:16px 20px;margin:0 0 8px}
+.resume p{margin:0}
+ul{padding-left:22px}
+li{margin:4px 0}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--pine);font-weight:600}
+@media (max-width:560px){table,thead,tbody,tr,th,td{display:block}thead{display:none}tr{border-bottom:1px solid var(--line);padding:6px 0}td{border:0;padding:2px 0}td:first-child{font-weight:600;color:var(--pine)}}
+</style>
+<script defer src="/assets/menu.js?v=06b9712a"></script>
+<link rel="canonical" href="https://birdyagent.com/confidentialite">
+<meta property="og:image" content="https://birdyagent.com/og.jpg">
+</head>
+<body>
+<main>
+  <a class="top" href="/"><img src="/logo.webp?v=c396dba2" alt="">Retour au site</a>
+  <h1>Confidentialité</h1>
+  <p class="maj">Dernière mise à jour : 19 décembre 2026</p>
+
+  <div class="resume"><p><b>En bref :</b> nous ne recevons vos coordonnées que si vous faites une demande. Elles servent uniquement à vous recontacter au sujet de cette demande. Nous ne les vendons pas, nous ne faisons pas de publicité avec, et le site n’utilise aucun cookie publicitaire.</p></div>
+
+  <h2>Qui s’occupe de vos données</h2>
+  <p>Birdy Agent, joignable à <a href="mailto:contact@birdyagent.com">contact@birdyagent.com</a> ou au 06 16 21 34 47. C’est à cette adresse que vous pouvez poser toutes vos questions sur vos données.</p>
+
+  <h2>Ce que nous recevons</h2>
+  <p><b>Quand vous faites une demande</b> (voyage golf, départ sur un parcours, cours avec un pro) : votre prénom, votre téléphone, votre e-mail si vous le donnez, et le détail de votre demande. Selon le cas : destination, période, taille du groupe, budget, golf, date, créneau, nombre de joueurs, niveau, type de cours, disponibilités et votre message.</p>
+  <p><b>Quand un professionnel propose ses cours</b> : nom, prénom, téléphone, e-mail, golf de rattachement, diplôme, spécialités, site internet et message.</p>
+  <p><b>Quand vous écrivez à Birdy</b> (le chat du site) : vos messages sont envoyés à un service d’intelligence artificielle pour obtenir la réponse. Nous ne les enregistrons pas. Évitez d’y écrire des informations personnelles : pour être recontacté, utilisez le formulaire de demande.</p>
+  <p><b>Ce que nous ne recevons pas</b> : le bouton « Près de moi » utilise la position de votre téléphone seulement dans votre navigateur, pour trier les golfs. Votre position ne nous est pas envoyée. De même, la progression enregistrée sur la page « Débuter » reste sur votre appareil.</p>
+
+  <h2>Pourquoi</h2>
+  <p>Pour répondre à votre demande : vous rappeler, préparer une proposition (séjour, départ, cours) et suivre votre demande jusqu’au bout. Nous le faisons parce que vous nous l’avez demandé, en cochant la case du formulaire.</p>
+  <p>Si vous donnez votre e-mail, vous recevez un seul e-mail qui récapitule votre demande. Nous ne vous inscrivons à aucune lettre d’information sans votre accord.</p>
+
+  <h2>Qui y a accès</h2>
+  <p>Seule l’équipe Birdy Agent lit vos demandes. Pour faire fonctionner le site, nous passons par ces services :</p>
+  <table>
+    <thead><tr><th>Service</th><th>À quoi il sert</th></tr></thead>
+    <tbody>
+      <tr><td>Cloudflare</td><td>Héberge le site et enregistre les demandes. Fournit aussi les statistiques de visite, sans cookie.</td></tr>
+      <tr><td>Brevo (France)</td><td>Envoie l’e-mail de confirmation et nous prévient par e-mail de chaque nouvelle demande.</td></tr>
+      <tr><td>Google (Gmail)</td><td>Notre messagerie, qui reçoit ces e-mails et vos messages à contact@birdyagent.com.</td></tr>
+      <tr><td>ntfy</td><td>Nous envoie une notification sur téléphone à chaque nouvelle demande.</td></tr>
+      <tr><td>Cloudflare Workers AI ou Anthropic</td><td>Génèrent les réponses du chat Birdy.</td></tr>
+    </tbody>
+  </table>
+  <p>Certains de ces services sont situés aux États-Unis. Ils encadrent ces transferts par les garanties prévues par le droit européen.</p>
+  <p>Si un jour une agence de voyages partenaire organise votre séjour, votre demande lui sera transmise pour cela uniquement. Cette page sera alors mise à jour avec son nom.</p>
+  <p>En consultant le site, votre navigateur charge aussi des éléments d’autres services : les polices d’écriture (Google Fonts), les cartes (OpenStreetMap) et la recherche de ville (geo.api.gouv.fr, un service de l’État). Ils reçoivent alors l’adresse IP de votre appareil, comme pour n’importe quelle page web. Si vous cliquez sur WhatsApp, c’est WhatsApp qui traite votre message.</p>
+
+  <h2>Combien de temps</h2>
+  <p>Nous conservons votre demande 3 ans après notre dernier échange, puis elle est effacée automatiquement. Vous pouvez demander à la supprimer avant, à tout moment.</p>
+
+  <h2>Cookies</h2>
+  <p>Le site n’utilise aucun cookie publicitaire ni de suivi. C’est pour cela qu’il n’y a pas de bandeau cookies.</p>
+
+  <h2>Vos droits</h2>
+  <p>Vous pouvez à tout moment :</p>
+  <ul>
+    <li>savoir quelles données nous avons sur vous et en recevoir une copie ;</li>
+    <li>les faire corriger ou supprimer ;</li>
+    <li>vous opposer à leur utilisation ou la faire limiter.</li>
+  </ul>
+  <p>Écrivez à <a href="mailto:contact@birdyagent.com">contact@birdyagent.com</a> ou appelez le 06 16 21 34 47. Nous répondons au plus tard dans un mois. Si vous n’êtes pas satisfait de notre réponse, vous pouvez vous adresser à la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>).</p>
+
+  <h2>Sécurité</h2>
+  <p>Le site est entièrement en connexion sécurisée (https). Les demandes sont consultables uniquement depuis un espace privé protégé par un code.</p>
+
+  <p style="margin-top:40px"><a href="/mentions-legales">Mentions légales</a></p>
+</main>
+</body>
+</html>
