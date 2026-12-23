@@ -1,11 +1,12 @@
-# Rappel du matin : chaque jour en matinée (heure de Paris), le site envoie au conseiller le récapitulatif
-# des demandes encore ouvertes (voir functions/api/rappel.js). Une seule notification par jour.
+# Rappel du matin, en secours : le site envoie déjà le récapitulatif des demandes ouvertes tout seul,
+# à la première visite après 8 h (heure de Paris), voir lib/rappel.js. Cette tâche le déclenche si personne
+# n'est passé sur le site. Une seule notification par jour, entre 8 h et 20 h (heure de Paris).
 name: Rappel du matin
 on:
   schedule:
-    # GitHub retarde souvent ces tâches de plusieurs heures : on tente six fois dans la matinée.
-    # Le premier appel arrivé entre 7 h et 13 h (heure de Paris) envoie le rappel ; les suivants ne font rien.
-    - cron: "17 5,6,7,8,9,10 * * *"   # 5 h 17 → 10 h 17 UTC = 6 h 17 → 11 h 17 l’hiver (heure de Paris)
+    # GitHub retarde souvent ces tâches de plusieurs heures (et n'en lance parfois qu'une par jour) :
+    # plusieurs tentatives dans la journée, les suivantes ne font rien une fois le rappel parti.
+    - cron: "17 7,9,11,13,15,17 * * *"   # 7 h 17 → 17 h 17 UTC = 8 h 17 → 18 h 17 l’hiver (heure de Paris)
   workflow_dispatch: {}
 permissions: {}
 jobs:
